@@ -1,0 +1,3145 @@
+stateabbr,statedesc,countyfips,countyname,diabetes_crudeprev,obesity_crudeprev,mhlth_crudeprev,chd_crudeprev,casthma_crudeprev
+SD,South Dakota,46135,Yankton,9.9,34.8,12.7,7.7,9.1
+OK,Oklahoma,40061,Haskell,16.5,43.4,20.9,10.7,13.2
+IL,Illinois,17097,Lake,11.9,31.8,15.1,6.2,9.1
+KS,Kansas,20005,Atchison,11.9,38.5,17.0,7.7,11.0
+AK,Alaska,02020,Anchorage,8.0,29.6,14.8,5.1,10.2
+OK,Oklahoma,40133,Seminole,16.0,42.2,20.4,10.3,13.2
+WV,West Virginia,54055,Mercer,15.9,42.0,20.9,9.7,12.5
+MN,Minnesota,27013,Blue Earth,9.3,38.9,20.4,6.1,11.2
+NE,Nebraska,31019,Buffalo,10.5,41.6,16.5,6.9,9.9
+KY,Kentucky,21083,Graves,14.7,40.5,17.8,8.8,11.1
+VA,Virginia,51001,Accomack,17.8,43.3,18.1,9.6,11.2
+TX,Texas,48211,Hemphill,13.2,36.0,17.1,7.5,9.4
+MO,Missouri,29205,Shelby,14.7,41.2,18.4,10.4,10.8
+MO,Missouri,29033,Carroll,13.1,38.5,17.8,9.4,10.5
+TN,Tennessee,47045,Dyer,15.1,41.2,21.5,8.2,11.9
+IA,Iowa,19037,Chickasaw,12.1,37.4,14.0,8.4,9.7
+NY,New York,36099,Seneca,11.3,37.5,16.8,8.1,10.9
+MN,Minnesota,27043,Faribault,12.2,37.2,14.5,8.6,10.0
+NE,Nebraska,31125,Nance,12.8,40.5,14.5,8.4,9.4
+OH,Ohio,39099,Mahoning,15.4,39.2,18.9,9.3,11.3
+MS,Mississippi,28017,Chickasaw,17.7,46.9,18.5,9.6,10.9
+IL,Illinois,17065,Hamilton,13.3,37.4,17.2,8.9,10.6
+TX,Texas,48175,Goliad,17.0,38.9,16.2,9.6,9.5
+KY,Kentucky,21059,Daviess,13.3,35.4,17.1,8.4,10.9
+MS,Mississippi,28133,Sunflower,18.3,47.3,18.6,8.2,11.1
+FL,Florida,12087,Monroe,12.6,30.0,14.9,8.6,8.9
+TX,Texas,48439,Tarrant,12.7,37.8,16.9,5.8,9.4
+MN,Minnesota,27107,Norman,11.4,37.1,14.6,7.8,10.0
+AR,Arkansas,05053,Grant,13.2,35.4,19.6,8.6,10.7
+VA,Virginia,51141,Patrick,17.1,40.9,17.6,10.7,10.8
+NM,New Mexico,35049,Santa Fe,11.9,22.9,13.7,8.0,10.0
+ME,Maine,23023,Sagadahoc,10.7,30.7,15.6,8.6,11.4
+LA,Louisiana,22107,Tensas,24.6,46.1,21.3,12.8,12.0
+PA,Pennsylvania,42099,Perry,11.2,35.1,16.8,8.1,10.6
+PA,Pennsylvania,42121,Venango,13.3,35.8,16.5,9.6,10.8
+WI,Wisconsin,55009,Brown,10.0,36.4,16.0,6.2,10.9
+IN,Indiana,18123,Perry,12.8,40.7,16.7,8.4,10.6
+ND,North Dakota,38007,Billings,10.9,35.8,12.8,8.1,9.8
+SC,South Carolina,45047,Greenwood,14.3,39.9,17.9,8.2,10.6
+AZ,Arizona,04009,Graham,12.9,39.8,19.3,7.0,10.8
+SC,South Carolina,45037,Edgefield,15.3,39.2,17.4,8.1,10.8
+WV,West Virginia,54029,Hancock,16.8,45.3,20.0,10.2,12.1
+OH,Ohio,39129,Pickaway,12.6,42.9,19.2,8.0,10.9
+OH,Ohio,39173,Wood,11.1,34.3,19.4,7.2,11.2
+MS,Mississippi,28103,Noxubee,19.5,46.5,18.1,9.3,11.5
+ND,North Dakota,38079,Rolette,16.7,45.2,20.3,9.5,14.2
+MT,Montana,30067,Park,9.7,28.1,14.9,7.3,10.3
+TX,Texas,48507,Zavala,21.0,47.0,20.3,8.6,9.9
+OH,Ohio,39055,Geauga,12.9,36.1,16.4,8.6,10.3
+NH,New Hampshire,33003,Carroll,10.6,28.8,15.3,8.9,11.1
+PA,Pennsylvania,42035,Clinton,10.8,33.7,19.3,7.6,11.2
+GA,Georgia,13183,Long,11.9,41.7,19.4,5.9,10.9
+MO,Missouri,29149,Oregon,15.3,43.9,19.5,10.7,11.0
+KY,Kentucky,21221,Trigg,17.1,40.6,16.6,10.8,11.5
+FL,Florida,12053,Hernando,14.8,33.3,16.8,10.5,10.0
+NE,Nebraska,31147,Richardson,14.3,43.8,14.7,10.1,10.1
+SD,South Dakota,46099,Minnehaha,8.0,34.1,12.2,6.2,9.2
+VA,Virginia,51111,Lunenburg,18.5,43.0,18.4,9.7,11.0
+MI,Michigan,26009,Antrim,11.8,34.9,14.1,8.5,10.7
+IA,Iowa,19111,Lee,13.5,41.0,15.1,8.6,10.2
+KS,Kansas,20039,Decatur,14.6,37.9,14.9,9.9,10.3
+VA,Virginia,51550,Chesapeake,13.4,41.4,17.4,5.9,10.6
+FL,Florida,12023,Columbia,14.2,38.1,19.2,9.7,10.9
+IL,Illinois,17063,Grundy,10.2,35.3,15.5,6.0,9.7
+KY,Kentucky,21073,Franklin,13.1,37.5,15.8,7.8,10.7
+CO,Colorado,08009,Baca,12.9,30.2,19.0,9.6,12.3
+TN,Tennessee,47067,Hancock,19.4,42.7,23.9,12.1,13.1
+NC,North Carolina,37015,Bertie,19.0,43.2,16.7,9.9,11.1
+KS,Kansas,20007,Barber,14.5,41.4,15.5,9.4,10.7
+NY,New York,36021,Columbia,10.9,32.7,14.3,8.1,10.3
+MI,Michigan,26165,Wexford,12.1,38.2,17.5,8.4,11.4
+UT,Utah,49017,Garfield,12.7,35.7,15.9,8.0,11.0
+TX,Texas,48141,El Paso,15.8,38.8,18.3,6.5,9.4
+GA,Georgia,13263,Talbot,19.8,43.6,17.2,10.2,11.3
+NY,New York,36041,Hamilton,14.6,37.6,15.5,11.1,11.3
+TN,Tennessee,47139,Polk,15.8,38.1,20.3,9.4,11.8
+SD,South Dakota,46129,Walworth,11.9,34.3,12.9,9.4,9.5
+TN,Tennessee,47101,Lewis,16.4,39.0,22.4,10.0,12.4
+KY,Kentucky,21177,Muhlenberg,15.3,41.3,18.3,9.4,11.4
+KS,Kansas,20145,Pawnee,12.7,41.5,14.9,7.9,10.1
+NC,North Carolina,37181,Vance,16.2,41.0,17.3,8.0,11.1
+GA,Georgia,13161,Jeff Davis,15.6,41.2,20.6,9.1,11.7
+TX,Texas,48069,Castro,16.4,39.5,17.5,8.3,9.3
+CA,California,06095,Solano,12.5,32.7,16.5,5.9,10.0
+TX,Texas,48039,Brazoria,13.2,40.1,16.5,5.8,9.1
+KS,Kansas,20103,Leavenworth,11.2,40.5,15.5,6.2,10.1
+AL,Alabama,01001,Autauga,13.0,38.9,17.3,7.4,10.0
+ME,Maine,23001,Androscoggin,11.1,36.1,17.7,7.6,12.3
+SC,South Carolina,45027,Clarendon,17.6,45.1,16.6,9.4,10.8
+IN,Indiana,18157,Tippecanoe,10.0,31.1,17.8,5.8,10.4
+ID,Idaho,16005,Bannock,10.1,36.4,17.7,6.5,11.1
+IL,Illinois,17139,Moultrie,11.1,35.2,17.1,7.3,10.2
+NM,New Mexico,35039,Rio Arriba,16.6,38.7,16.8,9.2,11.1
+MI,Michigan,26125,Oakland,9.3,29.8,14.3,5.9,10.3
+NC,North Carolina,37129,New Hanover,10.2,31.6,15.0,6.2,9.6
+NC,North Carolina,37117,Martin,18.2,38.5,17.1,10.4,11.2
+AK,Alaska,02188,Northwest Arctic,13.0,37.9,22.2,8.2,13.6
+MO,Missouri,29129,Mercer,13.9,42.2,17.4,10.0,10.7
+PA,Pennsylvania,42069,Lackawanna,11.5,32.8,16.3,7.7,10.4
+MO,Missouri,29139,Montgomery,13.3,41.3,18.7,9.1,10.9
+KY,Kentucky,21231,Wayne,18.2,42.3,19.6,11.7,12.0
+NE,Nebraska,31061,Franklin,13.9,41.3,13.7,10.4,9.5
+GA,Georgia,13187,Lumpkin,10.9,32.8,18.4,7.1,10.2
+FL,Florida,12063,Jackson,15.6,42.4,19.6,9.8,10.8
+PA,Pennsylvania,42009,Bedford,12.6,34.9,16.6,9.5,10.6
+SC,South Carolina,45091,York,10.6,31.6,15.8,5.9,10.0
+NY,New York,36051,Livingston,10.3,31.4,17.4,7.3,10.9
+MD,Maryland,24013,Carroll,10.4,31.9,15.3,6.6,10.2
+AR,Arkansas,05117,Prairie,16.0,37.8,19.8,10.3,11.4
+OH,Ohio,39065,Hardin,14.0,43.7,23.1,8.8,11.9
+NV,Nevada,32003,Clark,11.2,32.8,16.3,6.5,10.4
+GA,Georgia,13039,Camden,11.8,37.3,19.0,6.7,10.7
+KS,Kansas,20175,Seward,14.0,44.7,17.5,6.4,10.2
+MD,Maryland,24035,Queen Anne's,11.0,32.7,15.9,7.1,10.8
+GA,Georgia,13273,Terrell,19.6,46.8,19.0,9.9,11.9
+LA,Louisiana,22087,St. Bernard,14.9,44.6,22.2,7.5,11.3
+PA,Pennsylvania,42127,Wayne,13.5,35.2,16.3,9.8,10.7
+AR,Arkansas,05007,Benton,11.4,34.3,17.0,6.5,9.8
+TN,Tennessee,47165,Sumner,12.1,38.7,18.3,6.7,10.8
+ID,Idaho,16059,Lemhi,13.0,32.5,14.8,10.0,10.8
+WA,Washington,53043,Lincoln,12.3,34.9,16.6,8.8,11.9
+IN,Indiana,18127,Porter,11.4,36.9,16.7,7.1,10.9
+WI,Wisconsin,55047,Green Lake,13.8,41.5,17.1,10.3,11.6
+NC,North Carolina,37065,Edgecombe,17.5,40.2,16.8,8.5,11.1
+KY,Kentucky,21021,Boyle,13.3,37.1,16.8,8.1,11.0
+OR,Oregon,41001,Baker,13.1,34.2,17.7,10.1,11.8
+OH,Ohio,39145,Scioto,15.1,43.3,21.7,9.8,11.9
+VA,Virginia,51710,Norfolk,12.8,38.6,19.6,5.5,10.9
+MO,Missouri,29225,Webster,11.9,38.9,17.8,8.0,10.5
+MS,Mississippi,28007,Attala,17.7,44.2,17.7,9.3,10.9
+OH,Ohio,39119,Muskingum,14.1,41.1,19.0,8.3,11.1
+IL,Illinois,17173,Shelby,13.0,36.7,17.1,8.7,10.4
+IN,Indiana,18063,Hendricks,11.5,39.3,16.4,6.2,10.2
+MI,Michigan,26115,Monroe,12.1,38.2,17.3,7.7,11.5
+NY,New York,36105,Sullivan,12.8,34.9,15.9,8.0,10.8
+CA,California,06061,Placer,10.6,25.9,15.5,6.5,10.1
+CO,Colorado,08061,Kiowa,12.1,29.1,17.6,9.8,11.7
+OR,Oregon,41043,Linn,10.8,34.6,18.5,7.2,11.5
+TX,Texas,48195,Hansford,13.7,36.2,17.0,7.4,9.5
+KY,Kentucky,21147,McCreary,17.0,43.8,20.5,10.9,12.2
+VT,Vermont,50001,Addison,7.7,25.4,14.0,6.3,11.1
+MO,Missouri,29075,Gentry,12.9,37.6,19.1,9.0,10.8
+TX,Texas,48239,Jackson,16.2,39.1,18.4,9.4,10.0
+TN,Tennessee,47131,Obion,15.9,40.6,20.5,9.0,11.7
+SD,South Dakota,46037,Day,12.6,37.4,12.6,10.0,9.5
+SD,South Dakota,46065,Hughes,9.0,35.0,12.5,6.6,9.3
+VA,Virginia,51181,Surry,18.0,39.9,16.7,8.8,11.0
+OH,Ohio,39035,Cuyahoga,12.9,37.3,17.5,7.5,11.8
+MS,Mississippi,28081,Lee,14.1,40.7,17.3,7.7,10.2
+TX,Texas,48503,Young,14.6,38.4,18.5,8.8,10.1
+NM,New Mexico,35021,Harding,17.9,33.8,14.1,12.6,10.5
+TX,Texas,48269,King,19.0,41.2,19.0,12.0,10.5
+MT,Montana,30037,Golden Valley,14.3,34.1,16.6,11.3,12.0
+KS,Kansas,20209,Wyandotte,16.0,41.6,17.8,7.4,10.9
+TX,Texas,48005,Angelina,16.1,40.8,20.2,8.6,11.0
+WV,West Virginia,54093,Tucker,16.0,38.4,18.2,10.3,11.8
+VA,Virginia,51830,Williamsburg,10.1,31.8,20.7,5.7,10.9
+TX,Texas,48131,Duval,18.6,41.4,18.9,8.0,9.2
+MN,Minnesota,27171,Wright,9.6,38.0,14.9,5.8,9.7
+MS,Mississippi,28039,George,13.6,40.8,17.7,8.4,10.4
+CO,Colorado,08125,Yuma,10.7,27.6,17.3,7.8,11.4
+VA,Virginia,51770,Roanoke,15.2,36.4,19.4,7.5,11.3
+MO,Missouri,29169,Pulaski,8.3,33.3,20.4,4.7,10.0
+NC,North Carolina,37095,Hyde,17.0,39.5,17.3,10.0,10.6
+PA,Pennsylvania,42005,Armstrong,12.3,37.9,17.0,8.8,10.9
+WI,Wisconsin,55097,Portage,9.6,34.7,17.5,6.7,10.9
+IN,Indiana,18085,Kosciusko,12.3,39.0,16.5,7.8,10.5
+KY,Kentucky,21157,Marshall,14.1,38.4,16.0,9.2,11.0
+TX,Texas,48293,Limestone,17.8,39.6,19.4,10.3,10.7
+MO,Missouri,29119,McDonald,14.8,41.5,20.4,9.5,11.6
+TX,Texas,48303,Lubbock,11.5,34.1,18.4,6.0,10.1
+ND,North Dakota,38045,LaMoure,11.6,37.3,12.7,9.0,9.7
+AL,Alabama,01011,Bullock,22.4,49.6,21.5,10.3,11.9
+NE,Nebraska,31145,Red Willow,11.2,38.7,13.1,7.5,9.3
+WI,Wisconsin,55117,Sheboygan,10.6,40.9,14.7,7.4,10.3
+IA,Iowa,19165,Shelby,13.1,34.9,14.2,8.7,9.9
+WV,West Virginia,54037,Jefferson,13.8,35.2,18.0,7.5,11.7
+MD,Maryland,24023,Garrett,13.7,37.4,16.3,8.8,11.1
+GA,Georgia,13123,Gilmer,14.1,37.1,15.4,9.6,9.8
+AR,Arkansas,05017,Chicot,22.0,44.4,20.4,11.2,11.7
+OH,Ohio,39109,Miami,13.0,40.1,17.8,8.1,10.7
+PA,Pennsylvania,42073,Lawrence,12.5,35.5,17.0,8.8,10.7
+CO,Colorado,08005,Arapahoe,8.2,25.7,16.0,5.1,10.6
+MO,Missouri,29215,Texas,14.0,40.7,18.2,9.8,10.7
+OH,Ohio,39139,Richland,14.5,39.8,19.4,9.3,11.3
+VA,Virginia,51031,Campbell,14.2,42.1,18.5,7.7,10.7
+LA,Louisiana,22055,Lafayette,12.9,35.0,19.9,6.9,10.2
+FL,Florida,12115,Sarasota,12.6,27.7,13.7,10.4,8.8
+MI,Michigan,26073,Isabella,9.3,34.9,20.4,6.2,12.2
+IA,Iowa,19175,Union,11.8,37.2,15.4,7.9,10.1
+IL,Illinois,17035,Cumberland,12.2,37.6,16.5,8.1,10.2
+GA,Georgia,13105,Elbert,15.6,42.1,18.2,8.9,11.1
+IL,Illinois,17117,Macoupin,13.2,38.1,17.1,8.8,10.3
+GA,Georgia,13249,Schley,14.5,38.2,17.5,8.0,10.8
+SD,South Dakota,46035,Davison,11.1,36.4,14.7,8.6,9.9
+HI,Hawaii,15005,Kalawao,16.4,31.0,12.2,10.1,10.8
+NC,North Carolina,37159,Rowan,13.2,33.7,15.6,8.0,10.0
+NJ,New Jersey,34035,Somerset,9.2,27.2,12.7,5.4,8.3
+VA,Virginia,51067,Franklin,15.4,33.9,16.1,9.3,10.0
+MO,Missouri,29097,Jasper,11.7,35.3,18.8,7.5,10.8
+NE,Nebraska,31073,Gosper,11.8,38.5,12.9,8.3,9.1
+CO,Colorado,08047,Gilpin,9.5,26.5,14.7,6.7,10.8
+IL,Illinois,17161,Rock Island,12.8,36.9,15.6,7.4,10.0
+MI,Michigan,26145,Saginaw,13.2,42.4,18.6,8.2,11.9
+AR,Arkansas,05061,Howard,15.6,39.2,18.7,8.9,10.9
+CA,California,06031,Kings,12.1,31.6,19.5,6.0,10.5
+IL,Illinois,17001,Adams,11.7,38.6,16.3,7.7,10.0
+MS,Mississippi,28069,Kemper,17.5,45.4,16.9,8.9,10.4
+KY,Kentucky,21093,Hardin,13.5,39.1,16.4,7.5,11.0
+IA,Iowa,19141,O'Brien,13.3,38.3,14.5,8.8,9.7
+LA,Louisiana,22117,Washington,17.7,43.1,20.7,9.4,11.0
+MO,Missouri,29003,Andrew,11.8,42.3,16.7,8.1,9.9
+MO,Missouri,29025,Caldwell,13.6,40.2,17.9,9.2,10.7
+AL,Alabama,01021,Chilton,13.7,36.7,18.2,8.4,10.1
+OK,Oklahoma,40125,Pottawatomie,13.8,42.4,20.6,8.7,12.9
+NE,Nebraska,31099,Kearney,12.1,38.2,14.3,8.4,9.5
+WV,West Virginia,54047,McDowell,22.8,44.7,23.2,13.6,13.4
+KY,Kentucky,21167,Mercer,14.1,39.2,16.7,8.6,11.0
+NJ,New Jersey,34025,Monmouth,9.8,29.2,14.2,6.4,9.5
+MS,Mississippi,28047,Harrison,13.9,34.4,17.2,7.8,9.9
+NE,Nebraska,31031,Cherry,13.8,41.8,15.2,9.3,10.0
+MT,Montana,30017,Custer,9.9,35.8,16.5,7.1,10.9
+FL,Florida,12127,Volusia,12.5,32.9,16.3,8.3,9.5
+FL,Florida,12125,Union,13.7,42.5,19.1,8.6,9.9
+AL,Alabama,01113,Russell,17.5,47.1,20.7,8.4,11.6
+MT,Montana,30111,Yellowstone,9.3,34.3,17.8,6.3,11.7
+WI,Wisconsin,55141,Wood,11.4,40.5,16.2,8.3,10.6
+WI,Wisconsin,55001,Adams,15.5,39.4,14.8,10.9,10.6
+LA,Louisiana,22045,Iberia,16.5,43.5,21.5,8.6,11.4
+TX,Texas,48165,Gaines,13.1,40.0,19.9,6.3,9.9
+TX,Texas,48323,Maverick,19.2,44.3,20.0,7.9,9.7
+NV,Nevada,32015,Lander,11.9,33.9,17.4,7.8,11.1
+MI,Michigan,26155,Shiawassee,11.6,36.3,17.6,7.8,11.8
+GA,Georgia,13293,Upson,15.5,41.7,18.8,8.9,11.5
+WV,West Virginia,54021,Gilmer,14.0,39.5,20.5,8.4,11.2
+ND,North Dakota,38087,Slope,12.5,36.5,12.4,9.5,9.8
+WY,Wyoming,56029,Park,10.2,32.5,14.0,7.6,9.9
+TX,Texas,48431,Sterling,12.2,36.5,17.2,6.4,9.3
+VA,Virginia,51520,Bristol,15.0,40.8,18.6,9.4,11.0
+WV,West Virginia,54101,Webster,18.6,37.9,20.5,12.1,12.5
+NE,Nebraska,31159,Seward,9.2,40.5,12.9,6.3,8.8
+NY,New York,36075,Oswego,10.9,38.3,17.5,7.5,11.2
+GA,Georgia,13227,Pickens,12.5,36.9,16.0,8.0,10.2
+OK,Oklahoma,40103,Noble,14.1,40.2,18.1,9.5,12.1
+LA,Louisiana,22099,St. Martin,15.3,41.0,20.5,8.1,10.6
+ND,North Dakota,38015,Burleigh,9.4,38.6,13.5,6.3,10.2
+IA,Iowa,19013,Black Hawk,11.4,37.5,16.4,6.9,10.7
+RI,Rhode Island,44007,Providence,11.6,32.1,16.3,6.3,12.6
+IN,Indiana,18033,DeKalb,11.5,37.6,17.3,7.2,10.8
+TN,Tennessee,47037,Davidson,12.0,32.1,20.4,5.9,11.4
+VA,Virginia,51670,Hopewell,17.9,45.5,21.8,8.1,12.4
+MI,Michigan,26085,Lake,16.2,41.6,17.9,10.8,11.8
+OK,Oklahoma,40017,Canadian,11.5,42.9,17.1,6.7,11.2
+TN,Tennessee,47009,Blount,13.6,33.3,19.0,8.1,11.7
+NY,New York,36085,Richmond,11.3,29.4,13.9,6.3,9.5
+TX,Texas,48375,Potter,16.0,38.3,20.3,8.1,10.4
+GA,Georgia,13169,Jones,14.1,40.2,17.7,7.9,10.9
+MI,Michigan,26001,Alcona,15.8,35.8,16.0,12.0,11.4
+IA,Iowa,19047,Crawford,14.5,43.9,15.0,8.3,9.5
+MN,Minnesota,27023,Chippewa,11.7,41.0,14.4,8.4,10.0
+TN,Tennessee,47093,Knox,12.2,36.8,18.9,6.9,11.1
+TX,Texas,48205,Hartley,12.3,35.3,15.5,6.9,8.8
+OK,Oklahoma,40071,Kay,14.0,43.4,18.5,9.2,11.8
+MI,Michigan,26055,Grand Traverse,10.1,31.0,15.0,7.2,10.5
+IL,Illinois,17203,Woodford,11.7,34.3,16.6,7.8,10.3
+NC,North Carolina,37055,Dare,11.4,30.1,13.1,7.8,9.1
+NC,North Carolina,37193,Wilkes,13.7,35.0,17.1,9.5,10.6
+TN,Tennessee,47059,Greene,15.8,37.6,20.8,9.5,11.9
+NV,Nevada,32027,Pershing,11.5,35.0,16.5,7.5,10.1
+MN,Minnesota,27053,Hennepin,8.5,27.3,14.1,5.5,10.1
+WY,Wyoming,56001,Albany,7.6,31.3,19.4,5.0,10.8
+IN,Indiana,18097,Marion,13.2,39.0,18.1,6.8,11.9
+KS,Kansas,20047,Edwards,14.5,42.1,15.7,8.6,10.5
+MT,Montana,30081,Ravalli,10.1,32.9,14.4,7.7,10.7
+TX,Texas,48111,Dallam,14.7,39.9,19.1,7.4,9.7
+VA,Virginia,51167,Russell,16.5,39.7,19.3,10.2,11.0
+KS,Kansas,20111,Lyon,11.4,36.8,18.2,6.8,10.7
+KY,Kentucky,21137,Lincoln,15.3,40.3,18.2,9.5,11.6
+NC,North Carolina,37125,Moore,12.1,32.1,13.9,8.2,9.4
+VA,Virginia,51045,Craig,14.5,36.2,18.7,9.1,10.7
+FL,Florida,12039,Gadsden,16.9,44.2,18.7,9.0,11.1
+ND,North Dakota,38101,Ward,8.9,36.5,15.6,5.8,10.4
+GA,Georgia,13303,Washington,16.7,43.3,18.1,8.2,11.3
+MN,Minnesota,27077,Lake of the Woods,13.0,38.5,15.0,8.9,10.2
+AR,Arkansas,05083,Logan,15.7,38.0,20.4,10.3,11.4
+OK,Oklahoma,40027,Cleveland,11.4,35.6,18.7,6.8,11.6
+MO,Missouri,29045,Clark,14.6,40.5,19.3,10.8,11.1
+MA,Massachusetts,25007,Dukes,11.6,29.2,14.5,8.9,11.4
+KS,Kansas,20081,Haskell,13.6,40.0,17.1,7.5,10.6
+SC,South Carolina,45085,Sumter,14.5,40.2,16.7,6.6,10.3
+MS,Mississippi,28111,Perry,17.0,41.9,18.9,10.4,10.9
+IL,Illinois,17147,Piatt,11.0,33.9,14.6,7.2,9.6
+TX,Texas,48101,Cottle,19.6,41.8,19.2,11.1,10.8
+IA,Iowa,19077,Guthrie,11.7,39.1,13.8,7.6,9.5
+AR,Arkansas,05125,Saline,12.6,37.4,18.0,7.7,10.0
+VA,Virginia,51135,Nottoway,16.9,44.1,19.9,8.3,11.5
+KY,Kentucky,21201,Robertson,17.4,40.7,18.5,11.4,11.8
+GA,Georgia,13031,Bulloch,10.8,36.3,19.4,5.6,10.9
+MD,Maryland,24003,Anne Arundel,9.8,34.8,14.9,5.8,10.4
+NE,Nebraska,31181,Webster,13.2,39.6,14.3,8.7,9.5
+WI,Wisconsin,55107,Rusk,13.8,37.2,15.5,10.2,11.0
+KS,Kansas,20017,Chase,13.9,38.4,15.8,9.4,10.4
+AR,Arkansas,05147,Woodruff,19.0,40.9,19.9,11.3,11.6
+NY,New York,36011,Cayuga,11.7,40.7,18.0,8.5,11.7
+OR,Oregon,41013,Crook,12.5,32.9,17.7,9.0,11.5
+SC,South Carolina,45061,Lee,19.0,48.6,19.2,9.0,11.7
+KY,Kentucky,21013,Bell,17.4,44.3,19.6,11.2,12.0
+TX,Texas,48397,Rockwall,10.6,35.4,16.0,5.7,9.4
+WA,Washington,53035,Kitsap,9.4,31.6,16.2,6.3,11.2
+OH,Ohio,39003,Allen,15.2,46.6,20.3,9.2,11.6
+TN,Tennessee,47005,Benton,16.9,39.9,19.9,10.2,11.6
+NC,North Carolina,37045,Cleveland,13.6,37.6,18.1,8.1,10.7
+TN,Tennessee,47123,Monroe,16.2,36.2,20.8,9.9,12.0
+MI,Michigan,26021,Berrien,12.5,39.9,16.8,8.2,11.3
+LA,Louisiana,22025,Catahoula,16.5,42.9,19.6,9.0,10.6
+TX,Texas,48477,Washington,14.8,36.0,17.0,8.6,9.9
+TX,Texas,48047,Brooks,20.1,43.6,18.7,8.7,9.3
+NJ,New Jersey,34013,Essex,11.0,29.3,15.3,5.5,10.1
+AL,Alabama,01085,Lowndes,22.7,49.4,20.2,10.5,12.0
+WA,Washington,53061,Snohomish,10.2,33.3,16.5,5.3,11.0
+OR,Oregon,41035,Klamath,12.9,38.3,19.2,8.8,12.0
+MN,Minnesota,27151,Swift,12.4,38.9,14.6,8.7,10.0
+MO,Missouri,29183,St. Charles,9.9,36.3,16.8,6.1,10.2
+IN,Indiana,18167,Vigo,12.5,39.2,19.6,7.6,11.2
+MS,Mississippi,28077,Lawrence,17.9,43.4,18.6,10.2,11.0
+IN,Indiana,18021,Clay,12.6,42.3,18.2,8.0,11.1
+ND,North Dakota,38057,Mercer,12.1,36.1,14.2,8.5,10.6
+IA,Iowa,19101,Jefferson,13.7,37.1,13.7,9.1,9.3
+GA,Georgia,13059,Clarke,10.7,33.6,20.0,5.6,10.7
+AL,Alabama,01049,DeKalb,16.4,39.0,21.1,10.5,11.2
+KS,Kansas,20167,Russell,13.3,36.5,15.1,8.8,10.4
+IA,Iowa,19189,Winnebago,11.0,38.3,13.2,7.0,9.2
+WI,Wisconsin,55078,Menominee,16.0,42.8,21.1,8.8,14.2
+KY,Kentucky,21103,Henry,15.5,41.1,17.1,9.6,11.2
+CO,Colorado,08085,Montrose,11.0,33.0,15.9,7.9,10.9
+MT,Montana,30027,Fergus,10.7,32.4,14.8,8.2,10.4
+ND,North Dakota,38037,Grant,15.2,39.9,14.1,11.6,10.7
+SD,South Dakota,46085,Lyman,14.3,39.5,16.4,10.2,11.1
+NC,North Carolina,37087,Haywood,12.4,31.7,13.9,8.8,9.5
+MT,Montana,30101,Toole,9.9,35.0,17.9,7.5,10.8
+MT,Montana,30091,Sheridan,10.2,32.8,13.9,8.0,10.5
+NC,North Carolina,37059,Davie,12.5,33.9,15.8,8.1,10.0
+MN,Minnesota,27087,Mahnomen,15.6,43.6,20.7,9.8,12.7
+MT,Montana,30003,Big Horn,13.6,41.3,20.6,8.5,13.5
+MN,Minnesota,27141,Sherburne,9.1,38.2,16.0,5.5,10.0
+CO,Colorado,08111,San Juan,10.1,27.8,15.3,7.3,10.5
+OH,Ohio,39075,Holmes,13.3,42.1,23.2,8.8,12.3
+WY,Wyoming,56039,Teton,7.9,22.6,13.0,5.1,8.9
+NE,Nebraska,31137,Phelps,10.7,41.9,13.4,7.6,9.0
+MS,Mississippi,28145,Union,13.6,40.1,16.4,8.4,10.1
+DE,Delaware,10005,Sussex,14.2,38.0,14.0,9.5,10.4
+OK,Oklahoma,40081,Lincoln,14.4,42.2,19.5,9.5,12.3
+ID,Idaho,16025,Camas,11.1,32.9,13.9,7.6,10.3
+MN,Minnesota,27101,Murray,13.4,40.1,15.3,9.7,10.2
+TN,Tennessee,47173,Union,14.8,38.2,20.6,8.8,11.7
+SD,South Dakota,46075,Jones,11.8,35.7,11.1,9.4,9.0
+OH,Ohio,39045,Fairfield,13.1,39.0,19.3,7.8,11.3
+VA,Virginia,51007,Amelia,15.8,42.9,17.9,8.2,10.7
+CO,Colorado,08023,Costilla,17.7,33.6,16.3,10.3,10.9
+MO,Missouri,29089,Howard,12.0,38.6,18.1,8.1,10.5
+NC,North Carolina,37151,Randolph,13.1,32.5,17.8,8.4,10.6
+VT,Vermont,50023,Washington,8.2,26.6,16.0,6.9,12.2
+GA,Georgia,13097,Douglas,13.7,43.3,17.1,6.0,10.9
+NM,New Mexico,35011,De Baca,15.6,32.3,16.1,10.3,10.8
+OK,Oklahoma,40007,Beaver,13.6,38.6,16.7,8.6,11.1
+AL,Alabama,01075,Lamar,15.7,38.4,18.7,10.1,10.4
+NC,North Carolina,37025,Cabarrus,10.8,35.1,15.0,5.8,9.7
+MO,Missouri,29067,Douglas,15.1,38.9,17.3,11.0,10.6
+MI,Michigan,26065,Ingham,8.8,32.1,18.7,5.4,11.7
+NE,Nebraska,31095,Jefferson,13.5,39.9,13.8,9.7,9.4
+TX,Texas,48013,Atascosa,15.9,42.8,17.6,7.4,9.2
+MA,Massachusetts,25019,Nantucket,8.8,28.8,13.7,5.8,10.5
+MT,Montana,30047,Lake,12.0,33.7,17.6,8.8,12.1
+MS,Mississippi,28159,Winston,17.7,44.5,17.1,9.5,10.8
+AL,Alabama,01051,Elmore,12.9,36.4,18.2,7.3,10.3
+MI,Michigan,26043,Dickinson,11.1,32.0,15.1,8.0,10.6
+VA,Virginia,51097,King and Queen,17.4,41.8,18.2,9.2,11.1
+NY,New York,36115,Washington,11.3,36.1,16.3,7.9,10.6
+IL,Illinois,17109,McDonough,11.8,36.2,19.0,7.8,10.7
+WA,Washington,53005,Benton,10.3,39.9,17.4,6.0,11.9
+TX,Texas,48259,Kendall,11.8,32.8,14.0,7.0,8.8
+GA,Georgia,13001,Appling,15.1,40.6,18.3,8.7,10.8
+MT,Montana,30057,Madison,10.4,26.9,14.4,8.2,10.5
+AL,Alabama,01105,Perry,22.0,48.3,21.4,10.7,12.2
+KY,Kentucky,21121,Knox,15.8,41.0,19.9,10.0,12.2
+MS,Mississippi,28013,Calhoun,17.5,41.7,18.3,10.3,11.0
+IN,Indiana,18051,Gibson,13.3,40.2,19.6,8.5,12.0
+MI,Michigan,26109,Menominee,13.0,37.1,16.7,9.3,11.5
+AL,Alabama,01029,Cleburne,15.4,39.6,19.9,10.1,10.7
+NE,Nebraska,31107,Knox,13.9,43.0,13.9,10.1,9.6
+TX,Texas,48157,Fort Bend,12.6,33.7,14.5,5.1,8.6
+SC,South Carolina,45021,Cherokee,13.6,32.4,18.2,7.8,10.7
+VA,Virginia,51199,York,11.5,33.6,15.4,6.1,9.3
+WV,West Virginia,54071,Pendleton,17.5,37.9,18.7,11.2,11.9
+ID,Idaho,16035,Clearwater,13.0,32.3,14.9,9.8,10.6
+NJ,New Jersey,34033,Salem,10.7,36.1,15.6,7.2,10.1
+MS,Mississippi,28055,Issaquena,15.7,44.4,18.5,7.8,10.1
+TX,Texas,48421,Sherman,14.2,37.4,18.1,7.8,9.6
+VT,Vermont,50013,Grand Isle,8.7,27.2,14.7,7.0,11.5
+NC,North Carolina,37187,Washington,18.9,40.4,16.7,10.4,11.3
+ND,North Dakota,38095,Towner,14.8,36.5,14.8,11.2,11.1
+AR,Arkansas,05145,White,14.4,40.1,21.6,8.9,11.3
+TX,Texas,48347,Nacogdoches,13.2,38.4,20.0,7.3,10.7
+NV,Nevada,32023,Nye,15.4,31.5,16.0,10.8,11.2
+VA,Virginia,51159,Richmond,16.7,38.4,19.1,9.3,10.9
+WY,Wyoming,56021,Laramie,9.5,34.0,16.3,6.1,10.9
+NE,Nebraska,31009,Blaine,13.6,40.2,14.4,9.2,9.8
+MI,Michigan,26131,Ontonagon,15.8,38.0,15.7,11.6,11.4
+WI,Wisconsin,55133,Waukesha,9.5,32.7,13.6,6.5,10.0
+TX,Texas,48285,Lavaca,15.1,36.7,17.4,9.1,10.0
+IN,Indiana,18041,Fayette,15.5,41.0,19.7,10.2,11.8
+SC,South Carolina,45043,Georgetown,15.4,33.2,14.9,9.5,10.2
+IN,Indiana,18173,Warrick,11.3,40.3,15.2,7.0,10.2
+WV,West Virginia,54105,Wirt,19.0,42.1,22.0,11.9,12.7
+PA,Pennsylvania,42047,Elk,12.7,38.3,16.3,9.3,10.6
+TX,Texas,48461,Upton,17.3,41.3,19.2,8.8,10.0
+FL,Florida,12101,Pasco,12.3,34.4,16.5,8.1,9.6
+SD,South Dakota,46115,Spink,11.2,36.5,12.8,9.1,9.4
+GA,Georgia,13235,Pulaski,15.6,43.0,19.1,8.7,11.7
+NY,New York,36083,Rensselaer,10.1,34.5,15.7,6.7,10.8
+WI,Wisconsin,55025,Dane,8.3,30.8,15.6,5.2,10.2
+AZ,Arizona,04025,Yavapai,13.8,27.1,15.2,10.0,11.1
+TX,Texas,48367,Parker,11.5,37.1,16.9,6.7,9.5
+NC,North Carolina,37031,Carteret,13.1,31.7,14.2,9.3,9.9
+TN,Tennessee,47143,Rhea,16.5,39.6,21.4,10.3,12.1
+MN,Minnesota,27029,Clearwater,12.1,38.7,15.6,8.4,10.3
+TN,Tennessee,47029,Cocke,17.2,41.9,21.7,10.6,12.2
+NY,New York,36061,New York,9.1,20.9,15.2,6.1,9.4
+MI,Michigan,26063,Huron,13.2,38.4,16.8,9.6,11.3
+OR,Oregon,41015,Curry,15.8,31.9,17.4,12.0,11.8
+IL,Illinois,17083,Jersey,11.7,37.5,16.8,7.6,10.1
+ID,Idaho,16069,Nez Perce,11.5,35.0,15.3,7.7,11.0
+MN,Minnesota,27015,Brown,11.5,39.0,15.9,7.6,10.2
+IL,Illinois,17045,Edgar,13.6,37.3,16.7,9.3,10.3
+IA,Iowa,19095,Iowa,11.5,36.0,13.1,7.5,9.3
+MO,Missouri,29053,Cooper,12.6,40.8,18.3,8.3,10.4
+PA,Pennsylvania,42057,Fulton,11.6,35.6,16.4,8.4,10.4
+KS,Kansas,20055,Finney,13.9,42.9,18.0,6.5,10.9
+IN,Indiana,18007,Benton,14.2,40.3,18.8,9.4,11.5
+IN,Indiana,18105,Monroe,9.1,34.0,19.1,5.9,11.0
+IA,Iowa,19023,Butler,12.9,39.9,13.6,8.3,9.5
+AR,Arkansas,05027,Columbia,15.1,38.5,20.4,8.3,11.2
+FL,Florida,12047,Hamilton,16.2,38.9,20.3,10.4,10.9
+ND,North Dakota,38065,Oliver,12.5,39.9,13.8,9.2,10.3
+TX,Texas,48315,Marion,18.4,40.9,17.7,10.9,10.4
+WY,Wyoming,56009,Converse,11.3,37.3,16.1,7.5,10.6
+NM,New Mexico,35055,Taos,14.7,28.7,14.9,8.9,10.2
+MI,Michigan,26161,Washtenaw,8.3,28.2,16.3,5.4,10.8
+MI,Michigan,26093,Livingston,9.6,35.4,15.8,6.7,10.6
+OK,Oklahoma,40105,Nowata,15.4,41.1,19.3,9.9,12.9
+MO,Missouri,29185,St. Clair,15.2,40.4,18.1,11.2,10.9
+MS,Mississippi,28105,Oktibbeha,11.1,36.0,20.9,5.6,10.5
+TX,Texas,48075,Childress,13.3,39.8,19.3,7.5,9.6
+WI,Wisconsin,55079,Milwaukee,11.5,39.0,16.5,6.0,11.7
+TN,Tennessee,47117,Marshall,14.8,40.6,22.0,8.2,11.9
+NY,New York,36005,Bronx,16.0,37.1,18.2,7.1,12.0
+KS,Kansas,20089,Jewell,15.5,39.1,14.3,11.2,10.2
+FL,Florida,12073,Leon,10.0,30.8,20.0,5.8,11.0
+ME,Maine,23025,Somerset,12.2,37.8,17.7,10.1,12.4
+ND,North Dakota,38001,Adams,13.2,37.1,13.9,9.9,10.5
+PA,Pennsylvania,42111,Somerset,12.1,36.5,16.4,8.7,10.4
+TN,Tennessee,47073,Hawkins,14.7,37.6,19.9,9.1,11.7
+OH,Ohio,39163,Vinton,16.0,41.8,22.1,10.8,12.1
+CA,California,06019,Fresno,13.1,38.6,18.7,6.3,10.8
+MS,Mississippi,28119,Quitman,21.6,50.3,19.1,9.9,12.0
+KY,Kentucky,21129,Lee,18.9,44.3,21.0,11.5,12.1
+LA,Louisiana,22035,East Carroll,21.1,50.9,23.8,9.8,12.0
+WV,West Virginia,54099,Wayne,17.1,45.4,22.4,10.1,12.9
+KS,Kansas,20119,Meade,13.2,40.0,16.6,8.3,10.7
+TX,Texas,48441,Taylor,12.2,34.9,19.2,6.7,10.2
+TX,Texas,48093,Comanche,16.4,38.8,18.0,10.3,10.1
+SC,South Carolina,45077,Pickens,10.9,34.8,19.7,6.8,10.5
+GA,Georgia,13311,White,12.3,35.2,16.4,8.4,10.1
+GA,Georgia,13145,Harris,12.8,33.2,15.7,7.2,10.1
+AR,Arkansas,05091,Miller,15.9,43.7,21.4,9.0,11.6
+TX,Texas,48357,Ochiltree,14.3,38.3,18.6,7.2,9.6
+MO,Missouri,29121,Macon,13.0,36.8,17.5,9.1,10.4
+NC,North Carolina,37061,Duplin,15.3,39.1,16.9,8.6,10.5
+IA,Iowa,19053,Decatur,11.4,35.6,16.4,7.4,10.3
+TX,Texas,48333,Mills,14.9,33.8,15.9,9.5,9.5
+KS,Kansas,20025,Clark,12.1,38.2,15.4,7.8,10.3
+ID,Idaho,16013,Blaine,10.4,25.9,12.8,7.1,9.8
+WI,Wisconsin,55099,Price,13.5,42.1,15.4,9.8,11.0
+NM,New Mexico,35006,Cibola,15.6,38.1,20.5,9.1,12.6
+TX,Texas,48377,Presidio,24.3,42.6,19.0,12.6,9.9
+IA,Iowa,19125,Marion,10.2,37.8,13.7,6.6,9.4
+NC,North Carolina,37001,Alamance,12.7,37.3,16.9,7.4,10.2
+MN,Minnesota,27127,Redwood,11.6,38.3,15.1,7.9,10.1
+VA,Virginia,51073,Gloucester,13.2,37.1,16.7,7.4,10.3
+OK,Oklahoma,40073,Kingfisher,12.7,41.2,18.0,8.1,11.8
+SD,South Dakota,46081,Lawrence,9.9,33.9,13.2,7.6,9.5
+KY,Kentucky,21185,Oldham,10.2,34.4,14.0,5.8,9.6
+MO,Missouri,29059,Dallas,14.0,40.7,18.5,9.8,11.1
+CA,California,06005,Amador,12.4,27.5,15.2,8.6,10.5
+AL,Alabama,01041,Crenshaw,15.8,40.3,19.1,9.2,10.7
+LA,Louisiana,22065,Madison,21.3,47.3,22.6,10.3,12.2
+MI,Michigan,26029,Charlevoix,12.8,36.6,16.8,9.0,11.2
+OH,Ohio,39009,Athens,11.3,35.1,19.6,6.9,11.1
+TX,Texas,48055,Caldwell,15.7,38.8,18.4,7.4,9.8
+MN,Minnesota,27007,Beltrami,11.5,39.9,17.0,7.5,11.4
+NE,Nebraska,31097,Johnson,11.2,40.2,12.8,7.1,8.4
+GA,Georgia,13067,Cobb,9.7,29.0,13.8,5.0,9.3
+IA,Iowa,19159,Ringgold,13.4,41.0,14.8,8.6,10.0
+NY,New York,36121,Wyoming,10.8,35.8,16.6,7.6,10.5
+TX,Texas,48485,Wichita,13.1,37.8,19.2,7.1,10.0
+MS,Mississippi,28153,Wayne,16.1,45.0,17.1,8.7,10.5
+AL,Alabama,01093,Marion,15.9,39.7,19.2,10.8,10.7
+MT,Montana,30019,Daniels,11.0,31.5,15.3,8.9,10.7
+KS,Kansas,20159,Rice,12.3,35.9,16.3,7.6,10.5
+AK,Alaska,02240,Southeast Fairbanks,10.3,38.0,16.0,7.9,10.4
+SD,South Dakota,46021,Campbell,12.3,33.7,11.4,10.7,8.9
+IL,Illinois,17019,Champaign,9.3,32.5,18.1,5.2,9.9
+MN,Minnesota,27063,Jackson,11.0,39.8,13.6,7.5,9.4
+NY,New York,36091,Saratoga,8.9,32.6,13.5,6.5,9.9
+MO,Missouri,29175,Randolph,12.4,41.6,18.8,7.9,10.5
+KY,Kentucky,21037,Campbell,12.0,35.8,15.7,7.1,10.4
+CO,Colorado,08077,Mesa,9.4,29.9,17.1,6.6,11.0
+IN,Indiana,18143,Scott,14.2,40.0,19.6,9.4,12.1
+NE,Nebraska,31171,Thomas,12.5,36.3,12.4,9.1,9.1
+MN,Minnesota,27165,Watonwan,12.7,38.5,15.8,8.0,9.9
+IA,Iowa,19181,Warren,11.0,42.2,15.1,6.6,9.9
+WI,Wisconsin,55071,Manitowoc,11.5,43.6,15.4,8.1,10.4
+GA,Georgia,13057,Cherokee,11.2,35.9,15.6,6.7,9.9
+LA,Louisiana,22001,Acadia,14.3,36.8,20.9,8.4,10.9
+TX,Texas,48221,Hood,12.7,33.5,14.6,8.4,9.4
+VA,Virginia,51630,Fredericksburg,11.5,36.2,20.3,5.4,10.8
+FL,Florida,12007,Bradford,14.1,38.6,20.2,9.3,10.6
+NC,North Carolina,37079,Greene,15.3,41.1,17.9,8.1,10.6
+AR,Arkansas,05081,Little River,15.8,38.6,19.0,9.4,10.9
+MO,Missouri,29167,Polk,13.2,41.0,20.4,8.9,11.3
+WV,West Virginia,54041,Lewis,16.0,40.5,21.2,10.0,12.4
+TN,Tennessee,47181,Wayne,15.6,40.4,21.4,9.4,11.6
+TX,Texas,48411,San Saba,14.7,38.1,17.8,8.8,9.3
+CA,California,06083,Santa Barbara,10.4,30.1,16.6,5.9,9.9
+OK,Oklahoma,40051,Grady,12.9,41.2,18.9,7.9,11.9
+MT,Montana,30083,Richland,9.3,36.2,15.9,6.8,10.9
+CO,Colorado,08087,Morgan,9.9,30.9,16.8,6.4,10.9
+NH,New Hampshire,33015,Rockingham,9.4,31.8,15.7,6.4,11.1
+GA,Georgia,13121,Fulton,10.0,30.0,14.4,4.8,9.5
+NM,New Mexico,35033,Mora,19.0,36.4,14.6,10.6,10.1
+MO,Missouri,29019,Boone,8.8,30.7,16.9,5.3,9.8
+AL,Alabama,01115,St. Clair,12.6,33.4,17.8,7.6,9.9
+WA,Washington,53069,Wahkiakum,13.4,39.7,15.9,9.7,11.9
+CT,Connecticut,09180,Southeastern Connecticut,10.8,33.6,16.7,6.6,12.0
+MN,Minnesota,27093,Meeker,11.1,40.6,14.2,7.5,9.6
+NC,North Carolina,37143,Perquimans,15.1,33.9,14.3,9.6,10.0
+AK,Alaska,02105,Hoonah-Angoon,14.1,32.2,15.4,10.4,11.3
+NJ,New Jersey,34005,Burlington,10.1,33.0,14.5,6.1,9.9
+VA,Virginia,51063,Floyd,14.1,37.2,16.6,8.6,10.1
+SD,South Dakota,46051,Grant,10.9,32.8,12.6,8.6,9.2
+TX,Texas,48017,Bailey,14.6,37.3,17.0,7.4,9.1
+VA,Virginia,51800,Suffolk,13.6,41.8,17.3,6.3,10.4
+KY,Kentucky,21211,Shelby,12.3,36.4,15.9,7.1,10.4
+CO,Colorado,08031,Denver,7.2,23.6,17.9,4.6,10.8
+MA,Massachusetts,25027,Worcester,10.7,32.8,16.9,6.9,12.2
+NY,New York,36035,Fulton,12.3,36.5,18.2,8.8,12.0
+OR,Oregon,41055,Sherman,12.9,33.0,18.3,9.8,11.7
+AL,Alabama,01059,Franklin,15.8,39.4,19.9,9.9,10.6
+VA,Virginia,51015,Augusta,13.2,37.6,16.7,8.0,9.8
+TN,Tennessee,47053,Gibson,15.6,40.2,21.3,8.6,12.0
+ND,North Dakota,38031,Foster,11.1,39.4,14.0,8.2,10.3
+IL,Illinois,17053,Ford,11.6,37.7,17.2,7.3,10.3
+OK,Oklahoma,40091,McIntosh,17.9,41.6,19.7,12.0,13.1
+OR,Oregon,41025,Harney,13.6,34.5,18.6,10.0,11.9
+CA,California,06059,Orange,11.1,25.7,15.0,5.7,9.0
+MO,Missouri,29009,Barry,13.7,38.2,18.1,9.4,10.6
+MS,Mississippi,28025,Clay,18.8,42.0,18.2,9.2,11.2
+GA,Georgia,13175,Laurens,15.3,41.2,18.6,8.3,11.6
+KS,Kansas,20069,Gray,11.0,39.2,16.9,6.8,10.5
+TX,Texas,48183,Gregg,14.4,39.4,19.3,7.6,10.6
+NC,North Carolina,37109,Lincoln,12.2,33.5,16.4,8.0,10.2
+GA,Georgia,13211,Morgan,12.4,36.0,15.4,7.3,10.0
+AR,Arkansas,05105,Perry,15.5,37.7,19.3,10.0,10.9
+MS,Mississippi,28125,Sharkey,24.1,49.6,18.8,11.6,12.0
+MI,Michigan,26139,Ottawa,8.8,34.6,16.3,5.8,10.2
+IN,Indiana,18115,Ohio,13.7,38.4,16.3,9.3,10.9
+NE,Nebraska,31017,Brown,12.7,40.0,13.4,9.2,9.4
+UT,Utah,49031,Piute,16.6,34.5,17.4,11.6,11.9
+SC,South Carolina,45013,Beaufort,12.5,26.9,14.7,7.7,9.0
+NE,Nebraska,31117,McPherson,13.7,40.0,14.2,9.6,9.7
+ND,North Dakota,38071,Ramsey,11.3,35.3,13.9,8.1,10.4
+IN,Indiana,18181,White,13.4,39.2,17.6,8.8,11.2
+OH,Ohio,39121,Noble,18.9,44.6,17.9,13.1,10.4
+WI,Wisconsin,55053,Jackson,12.2,44.9,16.5,8.3,10.9
+NM,New Mexico,35027,Lincoln,14.5,30.3,15.2,10.3,10.7
+AR,Arkansas,05135,Sharp,16.2,37.3,19.8,11.1,11.1
+MS,Mississippi,28095,Monroe,16.6,40.8,17.1,9.4,10.4
+OH,Ohio,39091,Logan,14.4,39.1,19.6,9.2,11.1
+ID,Idaho,16077,Power,12.2,37.3,16.9,7.8,10.9
+MN,Minnesota,27115,Pine,12.7,39.4,15.3,8.4,10.2
+WV,West Virginia,54005,Boone,17.5,41.8,21.3,10.9,12.5
+GA,Georgia,13111,Fannin,15.6,38.5,16.5,10.7,10.4
+NC,North Carolina,37039,Cherokee,15.6,31.5,15.6,11.4,10.4
+UT,Utah,49007,Carbon,12.9,34.9,18.2,7.6,12.3
+KY,Kentucky,21091,Hancock,13.6,38.3,16.7,8.7,10.8
+KY,Kentucky,21229,Washington,14.6,37.5,16.3,9.0,10.9
+VA,Virginia,51149,Prince George,12.3,39.8,19.6,6.1,10.4
+MT,Montana,30065,Musselshell,11.7,33.6,15.8,9.1,11.1
+DC,District of Columbia,11001,District of Columbia,7.9,24.7,14.4,4.3,10.4
+TN,Tennessee,47079,Henry,17.4,39.5,20.2,10.6,12.0
+FL,Florida,12109,St. Johns,9.8,26.7,13.7,6.9,8.6
+PA,Pennsylvania,42027,Centre,8.7,31.5,18.1,6.0,10.3
+NY,New York,36057,Montgomery,12.5,35.9,18.1,8.8,11.8
+TX,Texas,48251,Johnson,13.0,41.7,18.8,7.0,10.1
+MS,Mississippi,28031,Covington,16.0,41.3,17.6,8.9,10.9
+TN,Tennessee,47043,Dickson,13.2,35.3,20.1,7.5,11.5
+OR,Oregon,41053,Polk,11.3,33.5,18.9,7.7,11.6
+MN,Minnesota,27037,Dakota,10.2,33.3,13.9,5.8,9.7
+CA,California,06049,Modoc,14.1,29.7,16.4,10.2,10.9
+IL,Illinois,17099,LaSalle,12.6,36.7,16.7,7.9,10.1
+CO,Colorado,08015,Chaffee,10.6,25.7,15.3,8.1,10.9
+VA,Virginia,51119,Middlesex,17.0,39.1,15.6,10.3,10.4
+NE,Nebraska,31053,Dodge,11.5,37.9,14.1,7.9,9.2
+GA,Georgia,13195,Madison,13.9,39.3,18.5,8.7,10.7
+LA,Louisiana,22043,Grant,14.3,39.1,20.6,8.4,10.3
+IA,Iowa,19087,Henry,12.0,40.0,15.5,7.4,9.7
+NY,New York,36069,Ontario,10.5,33.5,16.4,7.2,10.9
+OH,Ohio,39155,Trumbull,16.1,44.2,21.1,10.1,12.0
+AZ,Arizona,04017,Navajo,16.0,38.1,22.2,10.2,12.9
+CA,California,06103,Tehama,12.2,31.9,18.6,7.8,11.0
+NM,New Mexico,35059,Union,15.0,35.0,17.7,9.8,11.0
+VA,Virginia,51595,Emporia,20.2,46.5,20.3,9.0,12.4
+NC,North Carolina,37173,Swain,14.3,36.7,18.8,9.0,11.5
+AR,Arkansas,05019,Clark,14.1,37.1,21.5,8.2,11.6
+PA,Pennsylvania,42017,Bucks,11.1,30.4,15.5,7.4,10.2
+GA,Georgia,13255,Spalding,14.8,40.0,18.7,8.0,11.1
+LA,Louisiana,22073,Ouachita,14.5,41.9,20.6,8.0,11.1
+KS,Kansas,20095,Kingman,12.8,40.9,16.1,8.1,10.6
+PA,Pennsylvania,42091,Montgomery,10.3,31.5,14.6,6.7,9.9
+CO,Colorado,08069,Larimer,6.9,20.4,16.2,5.0,10.4
+MN,Minnesota,27135,Roseau,11.2,33.7,14.3,7.6,9.6
+KY,Kentucky,21051,Clay,16.3,43.9,20.7,10.0,12.2
+FL,Florida,12055,Highlands,17.3,34.0,15.8,13.1,9.8
+ID,Idaho,16043,Fremont,11.1,33.7,16.0,7.7,10.7
+NE,Nebraska,31043,Dakota,13.6,45.3,15.4,7.0,9.4
+TX,Texas,48031,Blanco,15.0,35.0,15.9,9.2,9.8
+ND,North Dakota,38085,Sioux,19.1,49.0,24.8,10.7,15.8
+NC,North Carolina,37137,Pamlico,15.8,36.2,14.3,10.4,9.8
+TX,Texas,48061,Cameron,20.5,46.4,19.8,8.4,9.6
+IA,Iowa,19031,Cedar,11.5,38.1,14.1,7.2,9.6
+AK,Alaska,02164,Lake and Peninsula,13.3,39.0,18.9,8.6,12.5
+WI,Wisconsin,55087,Outagamie,10.1,39.8,17.2,6.6,10.8
+MO,Missouri,29195,Saline,12.2,37.5,18.1,7.9,10.5
+FL,Florida,12065,Jefferson,15.4,38.3,17.1,9.3,10.1
+SC,South Carolina,45035,Dorchester,12.2,36.9,16.6,6.4,9.9
+KS,Kansas,20153,Rawlins,15.1,40.7,14.9,10.3,10.4
+TX,Texas,48505,Zapata,22.0,45.4,21.4,9.6,10.4
+ME,Maine,23009,Hancock,10.5,28.5,15.3,9.0,11.5
+MI,Michigan,26101,Manistee,12.0,37.1,15.7,8.5,10.9
+OH,Ohio,39057,Greene,12.2,38.7,18.1,7.5,10.8
+KY,Kentucky,21113,Jessamine,12.1,36.6,15.7,7.4,10.5
+IA,Iowa,19061,Dubuque,11.3,40.6,15.9,7.0,10.2
+ND,North Dakota,38051,McIntosh,14.5,40.1,14.0,11.6,10.9
+KS,Kansas,20031,Coffey,14.3,39.6,17.5,9.3,11.2
+GA,Georgia,13185,Lowndes,12.2,37.6,19.1,6.5,11.0
+IL,Illinois,17011,Bureau,14.4,37.5,17.3,9.6,10.4
+TN,Tennessee,47157,Shelby,16.0,42.6,20.4,6.8,12.4
+KS,Kansas,20183,Smith,14.0,40.4,14.5,10.1,10.3
+IN,Indiana,18135,Randolph,14.2,38.9,18.7,9.6,11.5
+WA,Washington,53019,Ferry,15.4,36.2,18.1,10.5,12.9
+AR,Arkansas,05071,Johnson,16.3,38.9,21.7,10.3,11.3
+NY,New York,36027,Dutchess,10.1,34.1,14.8,6.6,10.9
+IL,Illinois,17191,Wayne,13.1,37.0,16.6,8.7,10.3
+OH,Ohio,39027,Clinton,14.2,41.2,21.0,9.0,11.6
+LA,Louisiana,22109,Terrebonne,13.9,40.8,20.2,8.0,10.6
+GA,Georgia,13017,Ben Hill,17.3,41.9,20.0,9.4,11.9
+IL,Illinois,17181,Union,13.2,37.0,16.2,8.6,10.0
+SD,South Dakota,46009,Bon Homme,11.1,35.7,12.9,8.5,8.9
+TN,Tennessee,47015,Cannon,14.3,36.6,21.0,8.5,11.8
+NC,North Carolina,37073,Gates,15.4,37.6,16.1,8.9,10.4
+WI,Wisconsin,55039,Fond du Lac,11.0,41.6,16.5,7.6,10.9
+MN,Minnesota,27123,Ramsey,10.5,32.3,16.5,6.1,9.7
+TX,Texas,48187,Guadalupe,13.2,39.6,16.7,6.5,9.3
+VA,Virginia,51023,Botetourt,13.7,36.2,16.6,8.3,10.3
+PA,Pennsylvania,42071,Lancaster,10.6,35.1,16.5,7.4,10.6
+VA,Virginia,51081,Greensville,16.9,46.6,18.7,7.1,10.7
+MD,Maryland,24043,Washington,12.9,42.2,17.6,7.3,12.2
+AL,Alabama,01123,Tallapoosa,16.9,41.8,17.8,10.1,10.7
+IL,Illinois,17075,Iroquois,13.5,38.3,16.0,8.8,10.1
+NC,North Carolina,37009,Ashe,13.4,33.8,15.4,9.5,9.9
+IA,Iowa,19173,Taylor,13.3,40.0,14.7,8.7,9.7
+OK,Oklahoma,40115,Ottawa,16.1,43.3,21.4,10.3,13.3
+IN,Indiana,18071,Jackson,13.5,43.3,18.9,8.6,11.4
+CA,California,06069,San Benito,10.9,29.0,16.2,5.2,9.8
+MS,Mississippi,28089,Madison,12.0,37.3,14.4,6.0,9.8
+TN,Tennessee,47107,McMinn,14.3,40.3,19.0,8.3,11.2
+CO,Colorado,08095,Phillips,11.6,29.7,17.6,8.5,11.4
+KS,Kansas,20133,Neosho,13.7,42.4,16.9,8.4,10.5
+IA,Iowa,19151,Pocahontas,12.7,36.9,13.4,8.2,9.5
+NY,New York,36113,Warren,11.0,34.7,17.0,8.0,11.2
+TN,Tennessee,47187,Williamson,10.5,29.6,15.1,5.6,9.8
+NJ,New Jersey,34041,Warren,9.7,29.6,14.5,6.7,9.5
+KY,Kentucky,21155,Marion,15.2,41.2,18.7,9.0,11.6
+WV,West Virginia,54085,Ritchie,19.1,41.3,22.2,11.7,12.9
+TX,Texas,48011,Armstrong,13.4,34.6,16.7,8.4,9.7
+GA,Georgia,13131,Grady,16.2,41.6,18.5,9.2,11.6
+LA,Louisiana,22009,Avoyelles,17.3,45.6,22.7,9.9,11.7
+AR,Arkansas,05041,Desha,21.5,45.1,22.1,11.1,12.7
+MT,Montana,30045,Judith Basin,11.6,33.4,14.9,9.5,10.8
+SD,South Dakota,46123,Tripp,13.6,40.2,15.4,10.9,10.5
+IN,Indiana,18151,Steuben,12.3,33.8,15.6,8.1,10.5
+SD,South Dakota,46017,Buffalo,15.7,43.7,22.5,9.5,13.6
+WA,Washington,53049,Pacific,14.9,36.8,16.4,9.9,11.9
+MN,Minnesota,27157,Wabasha,10.9,33.1,14.3,7.5,9.7
+TX,Texas,48495,Winkler,15.2,39.5,18.8,6.8,9.7
+GA,Georgia,13015,Bartow,11.7,38.0,17.6,6.8,10.5
+MO,Missouri,29083,Henry,13.9,40.2,17.9,9.7,10.7
+OK,Oklahoma,40009,Beckham,12.8,42.4,19.2,7.9,11.8
+AK,Alaska,02195,Petersburg,10.4,31.0,14.3,8.0,9.9
+MN,Minnesota,27071,Koochiching,13.4,37.1,15.2,9.5,10.4
+AR,Arkansas,05043,Drew,15.3,40.4,20.8,8.6,11.3
+IL,Illinois,17127,Massac,14.4,38.4,16.9,9.1,10.6
+ND,North Dakota,38021,Dickey,11.5,37.4,14.6,8.2,10.5
+KY,Kentucky,21007,Ballard,15.4,39.5,17.6,9.7,11.5
+VT,Vermont,50003,Bennington,9.6,28.0,14.4,7.7,12.0
+OR,Oregon,41065,Wasco,11.8,32.7,18.1,8.1,11.5
+GA,Georgia,13047,Catoosa,11.3,36.7,16.9,7.1,10.1
+MN,Minnesota,27059,Isanti,10.3,39.1,15.8,6.8,10.0
+KS,Kansas,20197,Wabaunsee,12.7,41.3,15.2,8.0,10.2
+UT,Utah,49041,Sevier,11.3,35.0,18.4,7.1,11.8
+PA,Pennsylvania,42081,Lycoming,11.4,35.5,16.2,8.0,10.4
+TX,Texas,48229,Hudspeth,16.5,42.2,21.6,7.1,9.6
+MS,Mississippi,28061,Jasper,18.3,43.6,16.2,9.6,10.5
+AR,Arkansas,05009,Boone,13.9,39.0,19.7,9.0,11.0
+OH,Ohio,39117,Morrow,15.6,43.2,20.8,9.6,11.8
+TX,Texas,48451,Tom Green,14.1,36.7,18.5,7.6,9.8
+CA,California,06113,Yolo,9.7,26.2,18.9,5.4,10.6
+MS,Mississippi,28005,Amite,20.5,44.6,17.1,11.8,10.7
+NC,North Carolina,37103,Jones,16.5,38.4,16.7,9.5,10.8
+GA,Georgia,13081,Crisp,16.3,44.3,18.1,8.8,11.3
+MD,Maryland,24015,Cecil,12.8,38.0,17.1,7.4,11.5
+UT,Utah,49051,Wasatch,8.6,26.2,13.6,5.2,9.9
+WA,Washington,53021,Franklin,11.2,39.4,19.5,5.7,12.0
+AL,Alabama,01003,Baldwin,13.1,36.8,16.2,8.2,9.7
+MT,Montana,30001,Beaverhead,9.9,30.2,16.6,7.9,10.9
+KY,Kentucky,21219,Todd,16.3,39.8,19.2,10.1,11.8
+NE,Nebraska,31083,Harlan,12.7,36.0,12.4,9.1,9.0
+MI,Michigan,26019,Benzie,12.7,35.0,15.3,9.2,11.1
+CO,Colorado,08039,Elbert,9.1,25.7,15.8,6.4,11.1
+IA,Iowa,19117,Lucas,14.4,41.6,15.4,9.5,10.3
+SD,South Dakota,46059,Hand,10.8,33.8,12.3,9.0,9.2
+OK,Oklahoma,40043,Dewey,14.4,40.7,18.7,9.5,11.9
+MO,Missouri,29073,Gasconade,12.9,38.4,16.7,9.0,10.3
+GA,Georgia,13241,Rabun,14.5,36.5,15.7,9.6,10.2
+GA,Georgia,13281,Towns,15.0,36.0,14.0,11.1,9.7
+CT,Connecticut,09140,Naugatuck Valley,11.0,31.5,16.4,6.8,12.4
+AK,Alaska,02068,Denali,8.4,32.1,14.5,6.0,9.7
+TX,Texas,48387,Red River,17.6,39.9,18.5,10.5,10.4
+OK,Oklahoma,40145,Wagoner,12.2,43.6,18.1,7.6,11.9
+NE,Nebraska,31081,Hamilton,11.3,41.6,13.2,7.7,9.3
+CA,California,06039,Madera,13.5,34.9,19.1,7.0,10.9
+TX,Texas,48123,DeWitt,16.4,40.7,17.2,8.9,9.6
+WA,Washington,53055,San Juan,11.7,25.9,13.4,9.0,10.8
+VA,Virginia,51131,Northampton,18.1,41.3,15.8,9.7,10.7
+NC,North Carolina,37167,Stanly,12.2,34.2,16.5,7.9,10.0
+MO,Missouri,29159,Pettis,12.1,38.7,18.6,8.1,10.8
+TX,Texas,48475,Ward,15.3,40.8,19.3,7.2,9.8
+NY,New York,36067,Onondaga,10.9,34.7,17.3,7.4,11.5
+VA,Virginia,51840,Winchester,13.6,37.2,17.8,7.0,10.4
+CO,Colorado,08123,Weld,8.8,31.4,16.7,5.4,11.1
+MT,Montana,30103,Treasure,11.6,30.3,14.0,9.4,10.4
+KY,Kentucky,21159,Martin,17.0,43.6,21.4,10.7,12.3
+MT,Montana,30009,Carbon,10.6,29.4,14.5,8.1,10.5
+VA,Virginia,51570,Colonial Heights,13.2,38.8,17.5,7.2,10.4
+ND,North Dakota,38039,Griggs,12.7,36.2,12.9,10.0,10.0
+WI,Wisconsin,55095,Polk,11.7,39.9,16.8,8.2,11.1
+CO,Colorado,08093,Park,9.5,25.9,14.8,6.7,10.7
+WV,West Virginia,54035,Jackson,16.0,37.7,19.6,9.8,12.0
+IL,Illinois,17129,Menard,11.5,35.2,16.4,7.5,10.2
+MD,Maryland,24025,Harford,10.8,35.1,14.7,6.0,10.5
+CA,California,06093,Siskiyou,13.4,32.6,16.9,9.3,11.1
+GA,Georgia,13129,Gordon,13.8,40.1,19.3,8.5,11.0
+AL,Alabama,01013,Butler,18.2,45.0,19.5,9.9,11.2
+KS,Kansas,20061,Geary,9.6,35.0,19.8,5.0,11.0
+CO,Colorado,08007,Archuleta,10.9,25.1,13.7,8.0,10.5
+AL,Alabama,01121,Talladega,16.9,42.6,19.4,9.0,11.4
+FL,Florida,12117,Seminole,11.2,31.5,16.1,6.5,9.3
+AR,Arkansas,05011,Bradley,18.1,41.5,20.6,9.9,11.5
+GA,Georgia,13251,Screven,16.7,42.5,18.5,8.8,11.6
+KS,Kansas,20105,Lincoln,14.4,41.2,14.9,9.5,10.6
+GA,Georgia,13103,Effingham,10.2,39.3,17.1,5.5,10.3
+VA,Virginia,51185,Tazewell,15.7,40.7,18.3,9.3,10.4
+OK,Oklahoma,40143,Tulsa,12.5,36.7,17.4,7.7,11.5
+IL,Illinois,17163,St. Clair,12.8,38.1,16.1,6.7,10.5
+TN,Tennessee,47087,Jackson,17.0,36.4,20.5,10.9,12.0
+CO,Colorado,08049,Grand,8.5,25.4,14.7,6.2,10.4
+SD,South Dakota,46003,Aurora,10.4,33.1,12.9,8.0,9.1
+GA,Georgia,13285,Troup,14.2,41.7,17.5,7.1,10.9
+NE,Nebraska,31071,Garfield,12.2,36.3,12.0,9.2,8.8
+TX,Texas,48099,Coryell,11.2,36.8,21.5,5.8,10.6
+MS,Mississippi,28071,Lafayette,10.9,37.6,18.8,6.4,10.2
+GA,Georgia,13319,Wilkinson,17.1,43.2,18.6,9.2,11.2
+IA,Iowa,19005,Allamakee,13.2,38.0,14.3,8.8,9.7
+TX,Texas,48243,Jeff Davis,21.1,39.0,15.0,12.8,9.6
+KS,Kansas,20071,Greeley,11.6,36.5,14.1,7.2,9.9
+AK,Alaska,02170,Matanuska-Susitna,9.3,32.0,17.8,6.8,11.4
+MI,Michigan,26147,St. Clair,12.4,41.4,17.2,8.5,11.6
+CA,California,06029,Kern,12.8,35.6,18.8,6.3,10.4
+MD,Maryland,24011,Caroline,14.0,38.7,18.9,8.5,12.0
+OK,Oklahoma,40063,Hughes,16.1,47.3,20.8,10.2,12.9
+LA,Louisiana,22077,Pointe Coupee,17.5,42.1,20.3,9.5,11.1
+IN,Indiana,18125,Pike,13.5,41.7,17.6,8.9,11.1
+OH,Ohio,39147,Seneca,14.1,46.0,20.2,8.7,11.4
+IA,Iowa,19039,Clarke,13.7,41.7,15.7,8.2,10.0
+MN,Minnesota,27045,Fillmore,12.2,37.0,15.6,8.8,10.4
+FL,Florida,12119,Sumter,16.5,32.2,11.4,13.6,8.5
+OH,Ohio,39005,Ashland,14.0,40.0,19.8,9.3,11.1
+MS,Mississippi,28135,Tallahatchie,17.8,44.8,18.0,9.0,10.5
+NC,North Carolina,37047,Columbus,16.2,38.8,18.5,9.3,11.3
+NE,Nebraska,31105,Kimball,15.0,42.9,14.6,10.6,9.6
+OH,Ohio,39097,Madison,13.2,42.1,20.2,8.0,11.3
+NJ,New Jersey,34015,Gloucester,10.1,36.4,15.4,6.5,10.1
+TX,Texas,48425,Somervell,12.3,33.8,15.2,7.3,9.2
+CA,California,06067,Sacramento,11.4,34.1,17.3,6.0,10.9
+FL,Florida,12089,Nassau,12.0,32.8,14.9,8.4,9.1
+MI,Michigan,26157,Tuscola,13.4,39.4,18.6,9.2,11.9
+GA,Georgia,13295,Walker,13.3,41.5,19.2,8.1,11.3
+OR,Oregon,41045,Malheur,13.4,37.8,20.8,8.4,12.0
+PA,Pennsylvania,42101,Philadelphia,14.6,34.2,19.2,7.1,11.6
+PA,Pennsylvania,42123,Warren,12.5,34.5,16.8,9.2,10.7
+WI,Wisconsin,55011,Buffalo,11.7,40.3,15.0,8.4,10.5
+TX,Texas,48233,Hutchinson,13.7,37.5,17.8,8.2,9.9
+AZ,Arizona,04011,Greenlee,12.0,32.5,17.7,6.5,10.0
+OH,Ohio,39077,Huron,13.9,41.8,17.7,8.6,10.7
+KY,Kentucky,21145,McCracken,15.3,41.5,17.1,9.4,11.3
+NE,Nebraska,31161,Sheridan,13.1,35.1,13.1,9.1,9.1
+TN,Tennessee,47133,Overton,15.1,38.0,20.7,9.2,11.5
+TX,Texas,48193,Hamilton,15.8,36.8,18.0,10.2,10.1
+UT,Utah,49023,Juab,9.5,34.0,16.8,5.8,11.3
+TX,Texas,48271,Kinney,18.2,40.2,16.6,9.8,9.0
+NH,New Hampshire,33005,Cheshire,10.4,31.1,16.5,7.8,11.3
+VA,Virginia,51175,Southampton,15.6,42.6,16.1,7.7,10.3
+IN,Indiana,18031,Decatur,11.7,41.6,17.5,7.4,11.0
+NY,New York,36077,Otsego,10.3,33.3,17.1,7.3,11.2
+SD,South Dakota,46039,Deuel,11.5,35.0,13.2,9.3,9.5
+OH,Ohio,39033,Crawford,15.6,43.9,20.5,10.3,11.8
+LA,Louisiana,22097,St. Landry,17.3,48.1,21.5,9.0,11.3
+TX,Texas,48497,Wise,13.2,41.0,18.5,7.5,10.0
+ND,North Dakota,38017,Cass,7.8,32.8,16.2,5.0,10.6
+MT,Montana,30073,Pondera,11.4,33.9,17.2,8.5,11.5
+KY,Kentucky,21105,Hickman,16.0,40.2,16.3,10.3,11.1
+NE,Nebraska,31149,Rock,12.9,40.2,12.9,9.4,9.1
+IA,Iowa,19015,Boone,10.7,38.6,14.6,6.6,9.8
+WV,West Virginia,54087,Roane,18.1,39.8,22.4,11.5,12.9
+KY,Kentucky,21125,Laurel,14.8,41.5,18.4,9.2,11.4
+MI,Michigan,26083,Keweenaw,12.5,33.3,13.2,9.9,10.3
+TN,Tennessee,47023,Chester,14.6,38.2,23.0,8.5,12.3
+TX,Texas,48297,Live Oak,16.7,40.5,17.9,9.4,9.5
+TX,Texas,48129,Donley,15.0,35.8,18.9,9.7,10.5
+FL,Florida,12027,DeSoto,17.5,43.1,18.8,11.6,10.3
+TX,Texas,48361,Orange,13.4,41.7,19.0,7.7,10.2
+PA,Pennsylvania,42037,Columbia,11.1,36.0,18.4,8.0,11.1
+SD,South Dakota,46093,Meade,8.2,32.7,13.7,6.4,9.3
+MN,Minnesota,27143,Sibley,11.4,40.6,15.5,7.5,9.8
+NC,North Carolina,37017,Bladen,16.8,38.6,16.3,9.5,10.6
+NE,Nebraska,31135,Perkins,12.5,38.7,14.0,8.9,9.5
+KS,Kansas,20041,Dickinson,12.8,38.6,15.5,8.1,10.6
+KS,Kansas,20135,Ness,14.0,37.1,15.5,9.4,10.6
+MA,Massachusetts,25009,Essex,9.7,30.2,15.4,6.8,11.1
+KS,Kansas,20009,Barton,13.2,40.8,15.7,8.0,10.5
+IN,Indiana,18095,Madison,13.3,39.3,18.1,8.1,11.6
+KY,Kentucky,21193,Perry,15.4,41.5,19.0,9.7,12.0
+TX,Texas,48153,Floyd,18.9,40.5,19.0,9.8,10.1
+TX,Texas,48417,Shackelford,13.3,37.5,17.5,8.2,10.1
+IA,Iowa,19069,Franklin,13.3,40.3,14.4,8.5,9.7
+MN,Minnesota,27055,Houston,11.8,38.2,15.0,7.8,10.0
+TX,Texas,48071,Chambers,11.9,39.1,18.5,6.2,9.9
+UT,Utah,49053,Washington,10.3,28.2,14.8,6.8,10.8
+PA,Pennsylvania,42007,Beaver,11.8,37.4,15.7,8.2,10.6
+KY,Kentucky,21053,Clinton,16.4,39.6,19.1,10.5,12.1
+IN,Indiana,18159,Tipton,12.5,36.2,15.9,8.5,10.6
+KY,Kentucky,21095,Harlan,17.9,45.0,20.9,11.2,12.7
+KS,Kansas,20125,Montgomery,14.7,44.8,17.4,9.6,11.3
+TX,Texas,48033,Borden,12.2,32.9,13.6,7.5,8.5
+MO,Missouri,29069,Dunklin,14.9,42.9,19.9,10.1,11.3
+TX,Texas,48143,Erath,11.8,37.3,21.1,7.0,10.2
+MN,Minnesota,27079,Le Sueur,11.6,39.0,16.5,7.6,10.2
+MO,Missouri,29189,St. Louis,12.1,33.1,16.1,7.3,10.4
+PA,Pennsylvania,42063,Indiana,10.9,37.7,17.5,7.9,11.1
+MI,Michigan,26045,Eaton,10.6,35.1,15.5,6.7,10.7
+CO,Colorado,08113,San Miguel,8.3,25.7,14.8,5.9,10.3
+CO,Colorado,08029,Delta,11.6,28.5,15.8,8.7,11.1
+LA,Louisiana,22017,Caddo,17.2,45.6,20.2,7.8,10.6
+IA,Iowa,19143,Osceola,13.1,39.3,14.5,8.2,10.1
+FL,Florida,12057,Hillsborough,12.0,31.4,16.8,6.5,9.9
+MO,Missouri,29171,Putnam,12.7,40.0,16.7,8.9,10.1
+LA,Louisiana,22119,Webster,19.0,45.5,21.6,10.0,11.4
+CO,Colorado,08103,Rio Blanco,9.2,27.4,17.4,6.6,11.2
+AL,Alabama,01057,Fayette,16.6,39.0,20.4,10.6,11.1
+NE,Nebraska,31041,Custer,12.7,38.5,13.8,9.0,9.2
+OK,Oklahoma,40001,Adair,17.6,43.5,22.5,10.7,14.3
+AL,Alabama,01077,Lauderdale,12.7,35.2,18.3,8.0,10.1
+MD,Maryland,24047,Worcester,14.3,35.3,14.9,8.7,10.7
+IL,Illinois,17003,Alexander,18.4,42.8,17.7,10.5,11.3
+OK,Oklahoma,40029,Coal,17.2,42.6,20.9,11.3,13.3
+AR,Arkansas,05097,Montgomery,18.2,39.8,18.9,12.3,11.0
+CO,Colorado,08059,Jefferson,8.2,25.1,15.5,5.7,10.8
+WV,West Virginia,54057,Mineral,15.1,42.8,19.9,9.2,11.6
+MO,Missouri,29035,Carter,14.4,40.1,19.5,10.0,11.3
+NV,Nevada,32005,Douglas,11.5,30.0,13.1,8.9,10.3
+IA,Iowa,19059,Dickinson,13.2,36.5,13.8,8.9,9.6
+ID,Idaho,16017,Bonner,11.7,26.9,15.2,8.8,10.8
+NE,Nebraska,31021,Burt,13.0,40.7,13.5,9.2,9.2
+GA,Georgia,13007,Baker,19.9,42.2,16.6,11.2,11.2
+MO,Missouri,29005,Atchison,13.7,39.1,17.3,10.0,10.4
+AK,Alaska,02050,Bethel,13.3,41.1,23.3,8.4,14.3
+WA,Washington,53029,Island,10.2,32.9,14.5,7.1,11.1
+GA,Georgia,13073,Columbia,12.0,36.3,16.9,6.5,10.2
+WI,Wisconsin,55041,Forest,14.1,42.9,16.6,10.0,11.5
+CA,California,06011,Colusa,12.9,32.0,18.3,7.3,10.6
+GA,Georgia,13037,Calhoun,17.6,46.6,19.6,8.4,11.1
+IL,Illinois,17193,White,14.5,38.0,18.1,9.9,10.9
+IL,Illinois,17067,Hancock,12.6,34.8,15.3,8.5,9.8
+VA,Virginia,51685,Manassas Park,13.8,38.0,17.8,5.4,9.7
+TX,Texas,48163,Frio,16.2,40.6,19.4,7.0,9.2
+GA,Georgia,13083,Dade,11.5,35.5,16.2,7.6,9.8
+WY,Wyoming,56027,Niobrara,13.1,36.6,17.6,9.2,11.4
+NM,New Mexico,35051,Sierra,16.7,32.1,15.7,12.5,11.1
+IN,Indiana,18179,Wells,12.5,40.7,18.3,7.9,11.1
+AL,Alabama,01043,Cullman,14.1,40.0,19.5,9.6,10.6
+MT,Montana,30039,Granite,11.9,32.5,14.6,9.5,10.7
+OK,Oklahoma,40035,Craig,17.4,43.6,21.0,11.3,13.7
+MN,Minnesota,27109,Olmsted,9.8,35.3,14.0,5.9,9.7
+AR,Arkansas,05051,Garland,15.3,37.6,18.1,10.0,10.6
+ND,North Dakota,38081,Sargent,11.5,35.8,14.5,8.3,10.3
+AR,Arkansas,05107,Phillips,22.2,50.7,21.8,11.1,12.8
+WA,Washington,53063,Spokane,10.2,33.7,18.6,6.2,12.5
+IA,Iowa,19049,Dallas,8.8,32.7,12.8,5.0,9.2
+OH,Ohio,39175,Wyandot,12.9,39.8,18.1,8.3,10.6
+VA,Virginia,51143,Pittsylvania,18.0,43.6,19.1,9.6,11.2
+SD,South Dakota,46102,Oglala Lakota,18.0,43.3,23.3,10.1,14.5
+IL,Illinois,17057,Fulton,13.5,39.4,17.3,8.7,10.5
+IN,Indiana,18061,Harrison,12.7,36.9,17.0,8.5,11.0
+TX,Texas,48007,Aransas,17.0,39.5,17.1,10.4,9.9
+SD,South Dakota,46067,Hutchinson,10.2,33.4,13.0,8.1,9.3
+AL,Alabama,01067,Henry,17.8,38.4,19.8,10.6,11.2
+MI,Michigan,26011,Arenac,14.1,38.6,17.5,10.1,11.9
+ND,North Dakota,38047,Logan,13.4,37.0,14.5,10.8,10.9
+NY,New York,36107,Tioga,11.0,35.5,15.1,8.0,10.3
+MO,Missouri,29151,Osage,10.5,36.4,17.3,7.3,10.0
+FL,Florida,12015,Charlotte,15.3,33.2,14.9,12.3,9.4
+WA,Washington,53007,Chelan,11.1,28.4,16.1,7.1,11.3
+AK,Alaska,02230,Skagway,9.4,34.2,15.0,7.1,10.1
+MS,Mississippi,28041,Greene,13.8,42.6,17.4,7.8,9.6
+KS,Kansas,20053,Ellsworth,13.6,39.1,15.3,9.0,10.2
+GA,Georgia,13159,Jasper,13.9,40.0,18.0,7.9,10.7
+TN,Tennessee,47031,Coffee,15.0,39.7,21.9,8.7,12.2
+TN,Tennessee,47069,Hardeman,17.1,47.5,20.6,8.5,11.7
+NC,North Carolina,37093,Hoke,13.0,35.9,18.2,6.2,11.0
+CA,California,06085,Santa Clara,10.7,22.2,13.1,4.9,8.5
+IA,Iowa,19113,Linn,11.3,36.8,14.6,6.0,10.1
+TX,Texas,48467,Van Zandt,14.3,36.2,19.3,8.9,10.8
+ID,Idaho,16027,Canyon,10.5,37.2,16.8,6.2,11.5
+GA,Georgia,13193,Macon,20.3,48.1,20.6,10.0,11.9
+VA,Virginia,51105,Lee,16.5,40.7,19.2,10.3,10.9
+KY,Kentucky,21075,Fulton,18.8,44.9,19.8,10.9,12.5
+CO,Colorado,08014,Broomfield,7.0,24.7,14.0,4.5,10.1
+NY,New York,36015,Chemung,11.9,34.2,16.5,8.6,11.3
+MT,Montana,30005,Blaine,13.3,41.4,19.4,8.8,12.3
+CA,California,06021,Glenn,12.6,33.6,18.7,7.4,10.8
+FL,Florida,12081,Manatee,14.2,33.1,16.1,9.8,9.4
+MN,Minnesota,27099,Mower,12.2,40.3,15.9,8.0,10.2
+TX,Texas,48207,Haskell,15.7,39.1,18.7,9.3,10.0
+AL,Alabama,01131,Wilcox,23.1,47.8,21.6,11.1,12.4
+TX,Texas,48291,Liberty,14.6,39.7,21.6,7.4,11.0
+NC,North Carolina,37057,Davidson,12.3,34.3,15.9,7.7,10.0
+TN,Tennessee,47007,Bledsoe,16.9,43.1,20.6,10.4,11.6
+TN,Tennessee,47095,Lake,17.1,44.7,22.6,9.2,11.8
+NC,North Carolina,37153,Richmond,14.8,39.2,17.3,8.3,10.7
+WI,Wisconsin,55081,Monroe,11.3,38.8,15.9,7.6,10.9
+TX,Texas,48081,Coke,17.8,39.0,18.6,11.2,10.4
+IA,Iowa,19177,Van Buren,13.9,40.9,15.0,8.7,10.0
+IA,Iowa,19123,Mahaska,11.6,42.2,15.0,7.3,9.8
+TX,Texas,48277,Lamar,14.8,38.3,19.4,8.6,10.9
+MO,Missouri,29141,Morgan,15.1,43.1,18.2,10.9,10.9
+SC,South Carolina,45029,Colleton,16.9,44.8,18.0,8.7,10.9
+VA,Virginia,51009,Amherst,15.4,35.7,17.4,8.7,10.8
+GA,Georgia,13095,Dougherty,17.7,43.6,19.3,8.4,12.4
+VT,Vermont,50025,Windham,8.6,25.4,15.1,7.4,12.0
+WY,Wyoming,56033,Sheridan,10.1,31.4,14.8,7.0,10.1
+WI,Wisconsin,55033,Dunn,9.9,39.3,18.0,6.8,11.0
+AZ,Arizona,04001,Apache,20.1,38.8,25.7,11.4,15.1
+LA,Louisiana,22127,Winn,16.4,43.4,20.3,9.2,10.6
+VA,Virginia,51103,Lancaster,18.5,38.8,14.4,10.6,10.1
+NC,North Carolina,37119,Mecklenburg,10.5,34.2,15.7,5.0,9.9
+NY,New York,36117,Wayne,10.8,37.2,16.2,7.4,10.9
+MI,Michigan,26127,Oceana,12.7,37.3,16.3,8.3,10.8
+IL,Illinois,17137,Morgan,12.6,36.9,17.2,8.0,10.4
+NE,Nebraska,31063,Frontier,12.8,39.2,14.3,9.5,9.6
+MS,Mississippi,28109,Pearl River,13.8,39.9,16.7,8.7,9.9
+OH,Ohio,39047,Fayette,15.8,40.9,21.5,9.7,11.9
+NM,New Mexico,35041,Roosevelt,11.2,31.9,18.4,6.8,11.0
+MT,Montana,30049,Lewis and Clark,8.2,30.7,13.8,6.3,10.6
+ID,Idaho,16061,Lewis,14.2,35.9,16.1,10.1,11.1
+OK,Oklahoma,40135,Sequoyah,16.8,41.2,21.1,10.9,13.4
+TX,Texas,48169,Garza,13.8,40.6,18.9,6.6,8.7
+GA,Georgia,13271,Telfair,17.8,45.7,18.5,9.4,10.4
+IA,Iowa,19079,Hamilton,12.1,35.4,13.4,7.7,9.4
+IA,Iowa,19197,Wright,14.3,41.4,14.8,9.4,9.8
+OK,Oklahoma,40093,Major,13.7,41.5,17.3,8.9,11.5
+LA,Louisiana,22089,St. Charles,12.7,37.6,18.8,6.7,10.4
+GA,Georgia,13147,Hart,14.1,35.6,16.2,8.5,10.2
+NY,New York,36013,Chautauqua,11.8,33.8,17.9,8.4,11.0
+OR,Oregon,41007,Clatsop,11.2,30.2,16.5,8.2,11.1
+NJ,New Jersey,34023,Middlesex,11.1,27.1,13.8,5.8,8.2
+OK,Oklahoma,40097,Mayes,15.5,43.0,20.1,10.1,13.1
+GA,Georgia,13213,Murray,12.9,38.1,18.4,8.1,10.6
+MD,Maryland,24033,Prince George's,14.5,36.5,14.8,5.6,10.7
+NE,Nebraska,31001,Adams,11.3,40.0,14.2,7.4,9.4
+KY,Kentucky,21169,Metcalfe,15.5,41.8,18.8,9.5,11.5
+KY,Kentucky,21065,Estill,16.5,43.0,19.3,10.3,11.8
+SC,South Carolina,45019,Charleston,10.6,28.7,13.3,5.8,8.9
+IN,Indiana,18117,Orange,13.7,41.3,18.1,8.8,11.4
+WV,West Virginia,54069,Ohio,13.7,37.1,18.0,8.5,11.2
+WI,Wisconsin,55003,Ashland,13.3,37.6,17.1,9.1,11.7
+SC,South Carolina,45055,Kershaw,14.0,36.7,16.8,7.4,10.2
+IL,Illinois,17171,Scott,11.8,35.4,15.4,7.8,9.8
+MD,Maryland,24001,Allegany,13.7,36.5,18.4,8.5,12.1
+OR,Oregon,41003,Benton,8.7,24.1,18.6,5.9,11.2
+MS,Mississippi,28009,Benton,17.0,43.9,16.6,9.3,10.7
+LA,Louisiana,22027,Claiborne,21.5,44.9,21.8,11.3,11.5
+TX,Texas,48045,Briscoe,20.8,43.3,19.3,12.8,10.6
+SC,South Carolina,45053,Jasper,16.3,37.2,16.2,8.4,10.1
+RI,Rhode Island,44001,Bristol,9.9,25.3,15.3,7.0,11.6
+HI,Hawaii,15007,Kauai,12.6,22.6,13.1,6.9,9.4
+TN,Tennessee,47125,Montgomery,11.2,42.2,21.3,5.3,11.6
+MI,Michigan,26097,Mackinac,15.2,38.2,15.8,10.5,11.5
+TX,Texas,48433,Stonewall,16.6,37.7,17.4,10.6,9.9
+MT,Montana,30069,Petroleum,11.8,32.5,14.0,9.7,10.4
+MN,Minnesota,27153,Todd,13.0,40.3,15.8,9.3,10.4
+OR,Oregon,41037,Lake,13.7,34.0,18.6,10.0,11.6
+OH,Ohio,39135,Preble,14.3,38.7,19.0,9.1,11.2
+MI,Michigan,26117,Montcalm,11.4,39.0,18.2,7.4,11.2
+IN,Indiana,18023,Clinton,12.8,39.0,16.8,8.0,10.6
+GA,Georgia,13137,Habersham,12.9,36.1,18.2,8.1,10.7
+WV,West Virginia,54079,Putnam,13.9,38.3,18.5,8.2,11.5
+NE,Nebraska,31169,Thayer,14.1,40.0,13.5,10.0,9.5
+NC,North Carolina,37037,Chatham,13.5,30.8,13.7,8.5,9.5
+IA,Iowa,19103,Johnson,8.4,28.4,14.9,4.7,9.3
+FL,Florida,12005,Bay,11.6,35.1,17.9,7.8,10.1
+MO,Missouri,29177,Ray,12.6,40.5,17.9,8.6,10.8
+KS,Kansas,20169,Saline,13.2,37.4,15.1,8.1,10.5
+TX,Texas,48489,Willacy,19.5,47.4,19.8,8.3,9.1
+KY,Kentucky,21035,Calloway,12.4,38.6,18.6,7.9,11.1
+TX,Texas,48257,Kaufman,12.2,37.9,19.3,6.0,10.4
+CO,Colorado,08079,Mineral,10.6,27.0,15.1,8.2,10.9
+CA,California,06075,San Francisco,9.9,17.6,13.1,4.7,8.5
+KY,Kentucky,21223,Trimble,13.8,39.1,17.0,8.4,10.9
+MN,Minnesota,27173,Yellow Medicine,12.0,39.3,15.6,8.2,10.1
+MN,Minnesota,27089,Marshall,11.7,41.8,15.2,8.1,9.8
+OR,Oregon,41071,Yamhill,10.7,34.2,18.3,6.9,11.1
+MN,Minnesota,27069,Kittson,12.6,38.3,15.0,8.9,10.3
+NC,North Carolina,37089,Henderson,12.4,33.6,14.2,8.7,9.4
+GA,Georgia,13265,Taliaferro,20.2,43.3,16.4,10.4,11.1
+WI,Wisconsin,55111,Sauk,11.5,39.6,17.1,8.1,11.3
+MO,Missouri,29217,Vernon,13.1,40.6,19.4,8.9,11.0
+IN,Indiana,18087,LaGrange,12.2,41.5,20.1,8.1,12.1
+PA,Pennsylvania,42109,Snyder,11.3,35.5,15.9,7.9,10.4
+ID,Idaho,16051,Jefferson,10.1,37.3,16.6,6.4,10.9
+IL,Illinois,17201,Winnebago,13.6,38.1,17.9,8.1,10.9
+KY,Kentucky,21189,Owsley,17.0,41.1,19.2,10.7,11.7
+SD,South Dakota,46029,Codington,10.7,39.6,14.0,8.2,9.2
+TN,Tennessee,47137,Pickett,18.9,39.6,20.8,12.5,12.2
+MI,Michigan,26003,Alger,12.9,34.3,16.2,9.1,11.0
+MO,Missouri,29113,Lincoln,10.6,41.7,18.3,6.9,10.4
+NC,North Carolina,37183,Wake,9.2,25.8,13.4,4.9,8.8
+IA,Iowa,19167,Sioux,10.2,32.6,14.3,6.4,9.2
+OK,Oklahoma,40049,Garvin,14.4,42.2,19.7,9.1,12.3
+VA,Virginia,51036,Charles City,19.8,41.9,17.2,9.3,11.4
+LA,Louisiana,22057,Lafourche,14.5,42.8,21.7,8.4,10.7
+IL,Illinois,17107,Logan,12.1,38.4,17.6,7.5,10.4
+OH,Ohio,39141,Ross,15.5,42.6,21.1,9.3,11.7
+NV,Nevada,32029,Storey,12.4,31.1,13.8,9.4,10.4
+TN,Tennessee,47171,Unicoi,16.3,36.6,21.0,10.1,11.8
+OH,Ohio,39111,Monroe,15.8,42.7,20.0,10.7,11.5
+MI,Michigan,26075,Jackson,11.7,39.3,18.0,7.8,11.7
+NY,New York,36043,Herkimer,11.4,37.8,16.3,8.2,10.8
+NH,New Hampshire,33013,Merrimack,9.7,30.7,15.8,6.7,11.5
+MI,Michigan,26053,Gogebic,14.5,37.9,16.6,10.6,11.6
+WY,Wyoming,56003,Big Horn,11.3,34.2,15.5,7.8,10.4
+VA,Virginia,51760,Richmond,13.6,35.1,19.6,5.8,11.3
+WA,Washington,53071,Walla Walla,10.8,31.4,18.0,7.0,12.2
+CT,Connecticut,09190,Western Connecticut,8.4,25.2,13.7,5.6,10.4
+KS,Kansas,20117,Marshall,13.4,41.5,16.4,8.8,10.8
+UT,Utah,49045,Tooele,9.3,39.3,17.8,4.8,11.1
+MO,Missouri,29099,Jefferson,11.1,39.5,17.8,7.4,10.4
+NJ,New Jersey,34037,Sussex,9.3,29.6,14.5,6.6,9.8
+KY,Kentucky,21045,Casey,18.0,41.6,19.9,12.1,12.4
+NC,North Carolina,37123,Montgomery,14.5,37.5,16.2,9.0,10.1
+TX,Texas,48321,Matagorda,17.5,40.9,19.0,9.1,10.3
+NM,New Mexico,35013,DoÃ±a Ana,12.4,34.1,16.8,6.8,10.6
+AR,Arkansas,05089,Marion,18.2,37.2,18.4,12.8,10.9
+IL,Illinois,17037,DeKalb,9.9,33.9,17.8,5.8,10.1
+VA,Virginia,51155,Pulaski,13.7,35.5,17.7,8.6,10.6
+VA,Virginia,51037,Charlotte,18.6,40.7,19.0,10.1,11.5
+MN,Minnesota,27025,Chisago,10.1,38.5,15.2,6.5,9.6
+SC,South Carolina,45083,Spartanburg,12.5,36.4,16.8,6.6,9.9
+MN,Minnesota,27119,Polk,11.3,38.5,14.3,7.3,10.0
+WA,Washington,53037,Kittitas,9.2,29.6,18.4,6.3,11.9
+LA,Louisiana,22013,Bienville,20.4,46.0,21.7,10.6,11.5
+TX,Texas,48105,Crockett,17.2,38.9,16.5,8.2,9.3
+KY,Kentucky,21139,Livingston,15.0,41.1,16.2,9.7,10.9
+KY,Kentucky,21233,Webster,15.3,38.4,18.4,9.2,11.3
+TX,Texas,48369,Parmer,16.7,39.6,18.9,8.2,9.9
+NC,North Carolina,37157,Rockingham,14.9,38.0,16.9,9.2,10.7
+MA,Massachusetts,25017,Middlesex,7.7,22.0,14.1,5.3,10.8
+NY,New York,36053,Madison,9.8,33.3,17.1,7.2,10.9
+IN,Indiana,18053,Grant,14.0,41.7,19.0,8.8,11.7
+KS,Kansas,20181,Sherman,13.6,39.3,16.6,8.9,10.9
+GA,Georgia,13029,Bryan,9.8,37.7,17.0,5.3,10.0
+TX,Texas,48335,Mitchell,14.2,40.3,19.4,7.3,9.3
+MO,Missouri,29027,Callaway,12.1,41.5,19.2,7.8,10.7
+AL,Alabama,01019,Cherokee,15.2,39.9,17.4,10.1,10.0
+MO,Missouri,29207,Stoddard,14.1,45.1,19.6,9.6,11.2
+TX,Texas,48339,Montgomery,12.0,35.8,18.1,6.7,9.9
+MS,Mississippi,28045,Hancock,14.7,36.2,16.6,9.6,10.2
+KY,Kentucky,21203,Rockcastle,16.4,40.8,19.9,10.4,12.1
+CA,California,06003,Alpine,11.7,29.3,15.8,8.0,10.3
+TN,Tennessee,47159,Smith,13.3,37.1,20.2,7.8,11.7
+WI,Wisconsin,55105,Rock,10.8,38.1,16.5,6.8,11.3
+NE,Nebraska,31033,Cheyenne,12.6,41.0,13.6,8.7,9.2
+MO,Missouri,29111,Lewis,12.9,38.3,20.3,9.0,11.0
+KY,Kentucky,21023,Bracken,14.6,37.9,17.6,9.0,11.4
+FL,Florida,12133,Washington,13.7,41.2,20.0,9.2,10.4
+NY,New York,36097,Schuyler,12.3,37.6,17.8,8.9,11.3
+TX,Texas,48403,Sabine,18.0,38.0,18.0,12.2,10.4
+TX,Texas,48213,Henderson,15.4,36.9,18.5,9.8,10.5
+AL,Alabama,01107,Pickens,17.2,43.8,19.2,9.5,11.0
+LA,Louisiana,22047,Iberville,16.0,45.7,20.8,7.9,11.0
+TX,Texas,48399,Runnels,15.2,37.7,17.4,8.5,9.7
+NE,Nebraska,31127,Nemaha,11.3,39.7,15.2,8.0,9.5
+FL,Florida,12071,Lee,14.0,30.6,15.4,10.1,9.2
+VA,Virginia,51075,Goochland,13.3,32.3,14.2,7.3,9.6
+TX,Texas,48025,Bee,15.7,42.6,18.8,7.5,9.2
+AR,Arkansas,05115,Pope,13.9,35.2,20.2,9.1,11.1
+WI,Wisconsin,55139,Winnebago,9.5,38.4,16.2,6.2,11.0
+WI,Wisconsin,55059,Kenosha,11.6,43.0,18.4,6.7,11.7
+ID,Idaho,16081,Teton,9.3,30.1,14.3,5.7,10.2
+AR,Arkansas,05059,Hot Spring,15.6,38.7,19.6,9.5,10.8
+IA,Iowa,19157,Poweshiek,11.5,40.6,15.4,7.3,9.7
+IL,Illinois,17027,Clinton,11.0,35.3,16.0,7.0,9.8
+LA,Louisiana,22007,Assumption,16.7,41.1,21.1,9.1,11.2
+NV,Nevada,32013,Humboldt,12.2,34.0,17.7,8.0,11.2
+IN,Indiana,18169,Wabash,13.2,36.7,16.8,9.0,10.9
+TX,Texas,48227,Howard,14.1,41.9,18.6,6.9,9.4
+GA,Georgia,13065,Clinch,16.5,45.1,21.1,9.2,12.1
+PA,Pennsylvania,42045,Delaware,10.8,30.9,14.9,6.1,10.3
+GA,Georgia,13225,Peach,14.3,41.6,18.0,7.1,11.2
+WV,West Virginia,54015,Clay,18.6,42.7,22.5,11.3,13.1
+KS,Kansas,20199,Wallace,13.9,39.9,14.8,9.1,10.1
+WI,Wisconsin,55023,Crawford,13.1,38.7,16.6,9.5,11.2
+WI,Wisconsin,55077,Marquette,14.4,41.3,16.5,10.6,11.4
+WV,West Virginia,54049,Marion,15.3,39.4,20.2,9.3,11.9
+IA,Iowa,19133,Monona,13.5,40.2,15.1,8.7,10.2
+MN,Minnesota,27163,Washington,8.3,31.1,12.5,5.2,9.4
+AZ,Arizona,04023,Santa Cruz,16.9,31.5,16.3,8.0,9.7
+FL,Florida,12013,Calhoun,14.1,43.7,19.0,10.0,10.3
+MO,Missouri,29165,Platte,10.5,39.9,16.2,6.4,10.4
+GA,Georgia,13167,Johnson,17.1,42.7,18.4,10.0,10.9
+CO,Colorado,08021,Conejos,13.8,30.3,16.7,8.2,11.0
+TN,Tennessee,47061,Grundy,15.8,38.0,20.7,9.7,11.6
+MO,Missouri,29017,Bollinger,14.1,41.4,19.7,9.9,11.5
+UT,Utah,49039,Sanpete,10.2,31.5,18.6,6.2,11.7
+NE,Nebraska,31055,Douglas,10.5,35.7,14.3,6.6,9.1
+IA,Iowa,19187,Webster,11.6,37.8,14.3,7.0,9.5
+MN,Minnesota,27027,Clay,8.8,33.9,16.8,5.5,10.4
+LA,Louisiana,22091,St. Helena,18.4,45.7,20.4,9.4,11.2
+WY,Wyoming,56041,Uinta,10.4,35.6,17.1,6.8,10.6
+VA,Virginia,51113,Madison,14.6,37.3,16.6,8.7,10.4
+KY,Kentucky,21067,Fayette,11.6,33.7,17.3,6.4,10.7
+FL,Florida,12037,Franklin,14.2,36.8,17.5,10.5,10.0
+KY,Kentucky,21175,Morgan,14.6,39.2,19.5,9.1,11.6
+ND,North Dakota,38063,Nelson,12.2,38.5,13.1,9.1,10.1
+WY,Wyoming,56045,Weston,12.4,35.2,15.7,8.0,10.1
+GA,Georgia,13201,Miller,16.9,40.9,18.9,10.4,11.3
+MN,Minnesota,27091,Martin,12.3,37.6,14.8,8.7,10.1
+AR,Arkansas,05025,Cleveland,17.2,40.9,20.9,10.9,11.4
+NC,North Carolina,37145,Person,14.9,40.6,17.2,8.7,10.8
+NC,North Carolina,37101,Johnston,12.1,36.8,16.8,6.5,10.1
+CA,California,06077,San Joaquin,12.1,33.7,16.7,5.9,10.1
+NE,Nebraska,31007,Banner,13.1,40.4,11.6,9.0,9.0
+WV,West Virginia,54013,Calhoun,20.1,44.5,21.3,12.9,12.6
+SC,South Carolina,45011,Barnwell,16.8,42.9,18.1,8.5,11.1
+MI,Michigan,26119,Montmorency,14.8,37.8,15.4,10.8,11.3
+KS,Kansas,20087,Jefferson,11.8,41.7,14.7,7.4,10.2
+AK,Alaska,02100,Haines,10.1,32.6,13.5,8.4,9.9
+ID,Idaho,16003,Adams,14.2,31.8,14.9,10.3,10.8
+IN,Indiana,18109,Morgan,13.1,38.3,18.2,8.3,11.3
+TX,Texas,48073,Cherokee,15.7,38.8,19.3,8.6,10.4
+VA,Virginia,51017,Bath,18.0,40.6,18.1,11.3,10.6
+ME,Maine,23007,Franklin,10.6,32.5,16.8,8.3,11.8
+WI,Wisconsin,55089,Ozaukee,9.6,34.0,13.8,6.8,10.1
+NE,Nebraska,31167,Stanton,12.1,38.0,13.6,8.0,9.1
+CA,California,06013,Contra Costa,11.2,28.6,14.5,6.0,9.5
+MS,Mississippi,28117,Prentiss,13.3,39.5,18.0,8.0,10.6
+GA,Georgia,13301,Warren,18.6,44.1,17.8,9.4,11.4
+IL,Illinois,17145,Perry,14.1,39.2,18.1,9.3,10.6
+VA,Virginia,51095,James City,13.5,33.6,13.5,8.2,9.6
+KS,Kansas,20023,Cheyenne,14.4,39.2,15.7,9.5,10.5
+IL,Illinois,17179,Tazewell,11.5,35.5,16.0,7.3,9.9
+SD,South Dakota,46111,Sanborn,10.8,34.9,12.1,8.5,9.2
+KY,Kentucky,21161,Mason,14.9,39.9,18.2,9.2,11.6
+GA,Georgia,13177,Lee,11.5,37.0,16.8,6.1,10.2
+MS,Mississippi,28043,Grenada,17.4,45.1,17.7,9.2,10.8
+PA,Pennsylvania,42133,York,10.3,34.8,16.3,6.8,10.4
+WV,West Virginia,54033,Harrison,15.6,40.5,19.5,9.5,11.8
+TN,Tennessee,47051,Franklin,15.1,38.4,20.8,8.9,11.8
+OH,Ohio,39071,Highland,15.0,43.1,21.0,9.3,11.7
+IL,Illinois,17091,Kankakee,12.7,39.7,16.8,7.3,10.3
+MS,Mississippi,28023,Clarke,17.2,44.4,16.7,9.8,10.4
+OH,Ohio,39017,Butler,12.9,36.1,19.8,7.8,11.4
+OK,Oklahoma,40127,Pushmataha,18.6,43.3,19.9,12.3,12.9
+OR,Oregon,41061,Union,11.2,34.5,19.3,8.0,12.0
+GA,Georgia,13279,Toombs,14.2,42.1,18.1,7.8,11.0
+NY,New York,36025,Delaware,12.7,35.7,15.9,9.1,10.7
+IL,Illinois,17081,Jefferson,12.8,38.6,17.1,8.1,10.4
+MO,Missouri,29201,Scott,14.5,43.4,19.0,8.8,11.1
+NE,Nebraska,31089,Holt,13.5,39.0,13.4,9.4,9.1
+GA,Georgia,13205,Mitchell,17.7,46.4,19.4,8.9,11.8
+TX,Texas,48177,Gonzales,16.2,39.1,18.4,8.4,9.9
+WV,West Virginia,54077,Preston,16.1,41.3,21.3,9.8,12.6
+NC,North Carolina,37091,Hertford,18.1,42.5,17.5,9.1,11.2
+NM,New Mexico,35025,Lea,12.5,35.1,18.7,6.4,11.2
+NJ,New Jersey,34031,Passaic,11.9,31.5,16.4,6.6,9.6
+OK,Oklahoma,40079,Le Flore,15.8,42.5,21.3,10.2,13.2
+MD,Maryland,24041,Talbot,13.1,31.4,14.0,9.0,10.9
+SC,South Carolina,45063,Lexington,11.8,39.4,15.2,6.7,9.5
+OH,Ohio,39127,Perry,14.5,43.1,20.5,8.8,11.4
+ND,North Dakota,38093,Stutsman,11.0,39.4,14.3,7.8,10.6
+MS,Mississippi,28087,Lowndes,15.5,43.6,16.6,7.6,10.2
+TX,Texas,48053,Burnet,14.4,41.4,17.0,8.8,9.7
+KY,Kentucky,21043,Carter,16.0,42.8,18.4,10.1,11.6
+MD,Maryland,24027,Howard,10.0,27.2,13.0,5.0,9.7
+ID,Idaho,16075,Payette,12.9,37.5,17.2,8.7,11.3
+OH,Ohio,39081,Jefferson,14.2,39.7,18.9,9.7,11.3
+TX,Texas,48283,La Salle,16.5,42.0,20.7,7.3,9.4
+NY,New York,36119,Westchester,9.8,26.7,13.4,6.2,9.3
+MT,Montana,30089,Sanders,13.3,35.3,15.4,10.3,11.0
+MT,Montana,30025,Fallon,9.2,33.4,15.8,6.8,10.8
+WA,Washington,53047,Okanogan,13.8,38.3,18.3,9.2,12.2
+TN,Tennessee,47085,Humphreys,16.1,38.2,21.0,10.0,12.2
+TX,Texas,48249,Jim Wells,18.2,42.1,18.5,8.2,9.4
+IL,Illinois,17165,Saline,13.8,39.6,18.4,8.8,10.9
+KY,Kentucky,21089,Greenup,15.1,43.7,17.4,9.6,11.5
+KS,Kansas,20161,Riley,7.7,30.7,21.1,4.6,11.0
+RI,Rhode Island,44009,Washington,9.8,24.0,13.6,7.1,11.5
+LA,Louisiana,22081,Red River,18.3,46.3,21.1,9.6,11.4
+GA,Georgia,13321,Worth,15.3,39.1,17.7,8.6,10.9
+NE,Nebraska,31177,Washington,10.4,38.5,12.6,7.2,8.9
+CA,California,06051,Mono,10.3,29.2,16.3,6.5,10.2
+IN,Indiana,18015,Carroll,12.9,38.7,17.3,8.3,11.0
+UT,Utah,49005,Cache,7.9,32.6,20.3,4.8,11.5
+AK,Alaska,02290,Yukon-Koyukuk,15.6,39.4,19.9,10.8,13.0
+MS,Mississippi,28033,DeSoto,12.2,40.0,15.8,6.3,9.9
+IL,Illinois,17051,Fayette,12.2,37.0,16.5,7.8,9.9
+IA,Iowa,19093,Ida,12.3,37.1,13.6,7.9,9.5
+NM,New Mexico,35053,Socorro,15.7,33.7,19.4,9.5,11.5
+WA,Washington,53027,Grays Harbor,12.9,36.9,17.7,8.5,12.1
+MN,Minnesota,27017,Carlton,10.9,41.3,15.7,7.2,10.1
+PA,Pennsylvania,42079,Luzerne,12.0,38.2,17.1,8.0,11.1
+TN,Tennessee,47149,Rutherford,11.8,33.6,21.1,5.9,11.8
+GA,Georgia,13009,Baldwin,14.3,37.6,19.6,7.3,11.2
+KY,Kentucky,21239,Woodford,12.9,35.6,13.8,8.0,10.2
+IL,Illinois,17101,Lawrence,13.3,37.7,18.4,8.5,10.5
+NJ,New Jersey,34001,Atlantic,12.1,33.0,15.3,7.3,9.9
+MI,Michigan,26061,Houghton,9.4,31.1,17.0,6.8,10.7
+KY,Kentucky,21005,Anderson,13.5,38.4,17.8,8.1,11.2
+TN,Tennessee,47041,DeKalb,16.4,42.2,21.9,9.7,12.3
+VA,Virginia,51660,Harrisonburg,10.0,34.8,22.4,5.0,11.0
+OH,Ohio,39161,Van Wert,13.3,42.0,18.7,8.6,10.9
+MO,Missouri,29209,Stone,15.8,39.8,16.3,11.5,10.4
+KY,Kentucky,21209,Scott,10.9,36.5,16.6,6.4,10.6
+KS,Kansas,20191,Sumner,12.9,39.7,16.7,8.0,10.6
+IN,Indiana,18005,Bartholomew,11.8,34.2,16.2,7.2,10.6
+GA,Georgia,13257,Stephens,14.1,37.5,17.6,8.8,11.0
+LA,Louisiana,22071,Orleans,14.9,38.1,19.5,6.8,10.9
+MS,Mississippi,28151,Washington,19.0,44.5,16.9,8.8,11.1
+MI,Michigan,26033,Chippewa,11.9,38.2,18.9,7.7,12.0
+TN,Tennessee,47179,Washington,13.7,36.3,20.7,8.6,12.1
+TX,Texas,48023,Baylor,13.8,35.4,16.6,8.7,9.6
+MI,Michigan,26129,Ogemaw,14.0,38.2,17.5,9.9,11.6
+WY,Wyoming,56011,Crook,11.5,31.5,14.7,7.9,10.2
+TX,Texas,48313,Madison,13.5,39.3,19.1,7.4,9.8
+MS,Mississippi,28097,Montgomery,20.8,45.4,18.1,11.7,11.3
+IN,Indiana,18079,Jennings,12.9,41.9,18.7,8.0,11.1
+PA,Pennsylvania,42117,Tioga,12.8,38.5,17.6,9.4,11.1
+MO,Missouri,29091,Howell,14.8,40.4,20.0,10.2,11.4
+MO,Missouri,29109,Lawrence,12.8,41.8,18.7,8.3,10.7
+VA,Virginia,51029,Buckingham,16.7,41.6,19.0,8.3,10.9
+VA,Virginia,51165,Rockingham,12.2,34.1,17.2,7.2,10.1
+MS,Mississippi,28107,Panola,18.3,46.0,18.2,9.4,11.2
+MN,Minnesota,27133,Rock,11.4,37.8,15.5,7.9,10.1
+TN,Tennessee,47115,Marion,15.1,40.7,19.6,8.8,11.7
+VA,Virginia,51047,Culpeper,13.6,38.4,17.8,7.0,10.4
+TX,Texas,48147,Fannin,13.6,37.9,18.3,8.0,9.9
+WI,Wisconsin,55021,Columbia,10.7,39.0,15.5,7.1,10.7
+MI,Michigan,26067,Ionia,10.7,38.8,17.4,6.9,11.1
+OK,Oklahoma,40041,Delaware,17.3,42.7,19.4,11.4,13.1
+SD,South Dakota,46049,Faulk,12.6,36.8,13.6,10.4,9.5
+NY,New York,36003,Allegany,10.7,32.7,18.1,7.8,10.9
+MA,Massachusetts,25025,Suffolk,9.3,27.0,18.8,5.2,11.8
+LA,Louisiana,22033,East Baton Rouge,12.8,36.4,20.5,6.1,10.4
+IL,Illinois,17115,Macon,12.9,36.5,17.3,7.6,10.4
+NE,Nebraska,31025,Cass,10.5,38.6,13.0,7.2,9.1
+NC,North Carolina,37165,Scotland,16.9,40.8,18.8,9.3,11.4
+MO,Missouri,29135,Moniteau,12.4,40.0,18.5,8.2,10.7
+VA,Virginia,51061,Fauquier,11.7,33.7,15.6,6.3,9.8
+OR,Oregon,41067,Washington,9.3,29.9,15.4,5.3,10.1
+SC,South Carolina,45075,Orangeburg,18.4,46.1,18.0,8.2,11.3
+ME,Maine,23027,Waldo,10.5,34.0,15.5,8.7,11.8
+NC,North Carolina,37081,Guilford,11.8,32.7,16.7,6.3,10.5
+TX,Texas,48113,Dallas,12.9,34.7,17.3,5.8,8.9
+TN,Tennessee,47071,Hardin,15.7,37.3,19.4,9.4,11.3
+KY,Kentucky,21131,Leslie,17.5,44.6,18.8,11.0,12.0
+KY,Kentucky,21111,Jefferson,13.5,37.0,16.2,7.3,10.8
+GA,Georgia,13139,Hall,13.1,34.9,17.7,7.7,10.2
+KS,Kansas,20189,Stevens,14.3,39.9,16.6,7.8,10.5
+AR,Arkansas,05123,St. Francis,18.8,44.5,21.8,9.6,12.0
+KS,Kansas,20043,Doniphan,11.7,37.7,17.1,7.4,11.0
+TN,Tennessee,47151,Scott,15.9,41.4,22.4,9.4,11.9
+ND,North Dakota,38029,Emmons,12.7,36.4,13.2,9.7,10.2
+TN,Tennessee,47135,Perry,16.0,38.7,21.0,10.0,11.8
+IN,Indiana,18045,Fountain,12.9,39.1,17.6,8.3,11.1
+TX,Texas,48083,Coleman,16.6,38.3,17.0,10.3,10.0
+NM,New Mexico,35005,Chaves,13.1,41.4,17.6,7.7,10.9
+AL,Alabama,01027,Clay,16.6,39.5,20.0,10.4,11.0
+NC,North Carolina,37111,McDowell,13.9,33.5,18.2,9.5,11.0
+AR,Arkansas,05035,Crittenden,17.4,41.3,21.8,8.2,12.4
+NC,North Carolina,37185,Warren,19.1,41.1,16.7,10.3,11.0
+KY,Kentucky,21015,Boone,11.7,38.6,16.1,6.6,10.3
+NY,New York,36045,Jefferson,10.0,36.3,19.2,6.6,11.2
+AR,Arkansas,05033,Crawford,14.7,39.7,19.3,9.3,10.8
+VT,Vermont,50011,Franklin,8.6,31.3,15.8,6.5,12.1
+NY,New York,36089,St. Lawrence,11.4,35.7,18.4,7.8,11.2
+WI,Wisconsin,55131,Washington,10.0,37.7,14.4,7.0,10.8
+ID,Idaho,16033,Clark,13.3,35.3,16.5,8.1,10.8
+MS,Mississippi,28053,Humphreys,23.7,50.6,19.5,11.1,12.3
+VA,Virginia,51083,Halifax,19.1,42.8,18.0,10.0,11.2
+TX,Texas,48483,Wheeler,16.1,39.4,18.2,9.7,10.1
+OH,Ohio,39015,Brown,14.3,42.9,20.3,9.4,11.6
+TN,Tennessee,47105,Loudon,15.8,35.8,17.9,9.8,11.0
+MO,Missouri,29510,St. Louis,12.4,36.8,18.6,6.8,11.6
+TX,Texas,48345,Motley,15.6,35.5,15.5,10.0,9.3
+MI,Michigan,26027,Cass,12.5,35.2,17.1,8.4,11.4
+NE,Nebraska,31119,Madison,11.7,40.0,14.5,7.2,9.6
+WI,Wisconsin,55031,Douglas,10.7,40.5,15.8,7.3,10.8
+NE,Nebraska,31129,Nuckolls,12.5,37.6,12.3,9.4,8.9
+WI,Wisconsin,55119,Taylor,12.5,41.0,16.5,8.9,11.0
+NC,North Carolina,37175,Transylvania,12.6,31.8,13.2,9.1,9.2
+AL,Alabama,01083,Limestone,12.8,36.4,17.7,7.2,10.1
+IN,Indiana,18161,Union,13.0,40.4,18.0,8.3,11.5
+WI,Wisconsin,55051,Iron,13.9,37.7,13.7,10.6,10.4
+WV,West Virginia,54023,Grant,17.6,40.9,21.0,11.4,12.2
+PA,Pennsylvania,42053,Forest,13.6,39.7,17.0,9.3,10.1
+OK,Oklahoma,40015,Caddo,15.2,40.7,21.0,9.2,12.4
+FL,Florida,12099,Palm Beach,13.2,29.6,15.3,9.6,9.3
+CO,Colorado,08041,El Paso,8.3,27.7,17.2,5.3,11.0
+TX,Texas,48463,Uvalde,16.6,40.4,18.3,7.9,9.5
+WI,Wisconsin,55069,Lincoln,12.4,41.0,15.6,8.9,11.1
+GA,Georgia,13233,Polk,13.2,41.7,18.4,7.5,10.7
+IL,Illinois,17017,Cass,13.1,38.4,16.6,7.9,10.0
+NV,Nevada,32021,Mineral,15.7,34.4,17.1,11.2,11.8
+MN,Minnesota,27155,Traverse,12.6,37.8,14.3,8.9,9.9
+MT,Montana,30055,McCone,10.0,33.0,14.5,8.3,10.1
+SD,South Dakota,46015,Brule,11.6,36.3,14.4,8.7,10.0
+MO,Missouri,29081,Harrison,14.1,42.1,18.1,9.8,10.6
+AR,Arkansas,05045,Faulkner,11.8,36.3,19.7,6.7,10.5
+MN,Minnesota,27035,Crow Wing,11.7,37.8,14.5,7.9,10.0
+TX,Texas,48219,Hockley,15.4,41.1,18.9,8.0,10.0
+TX,Texas,48449,Titus,15.8,39.9,19.4,8.1,10.2
+MS,Mississippi,28063,Jefferson,22.1,51.7,17.6,9.6,11.6
+AK,Alaska,02066,Copper River,11.3,33.1,15.3,8.4,10.7
+NY,New York,36055,Monroe,10.2,35.6,15.0,6.0,10.6
+FL,Florida,12045,Gulf,13.5,38.4,17.1,9.4,10.0
+CA,California,06101,Sutter,12.9,31.6,18.3,7.2,10.5
+NC,North Carolina,37199,Yancey,13.9,32.8,15.0,10.1,9.8
+UT,Utah,49019,Grand,12.3,31.1,16.5,7.6,11.3
+MN,Minnesota,27005,Becker,11.7,39.0,13.9,7.9,9.6
+AZ,Arizona,04015,Mohave,15.7,36.2,17.6,11.5,10.8
+CA,California,06115,Yuba,11.2,32.5,19.6,6.4,11.1
+VA,Virginia,51600,Fairfax,11.8,32.1,14.8,5.4,9.0
+MD,Maryland,24017,Charles,13.2,43.4,16.2,5.9,12.0
+IA,Iowa,19003,Adams,13.2,38.3,14.1,8.5,9.8
+AL,Alabama,01005,Barbour,18.9,43.3,19.7,10.5,11.2
+OK,Oklahoma,40141,Tillman,17.0,42.5,18.2,10.4,12.0
+NM,New Mexico,35031,McKinley,17.2,37.3,25.1,9.4,15.2
+KY,Kentucky,21183,Ohio,14.6,40.6,18.5,9.2,11.5
+KS,Kansas,20097,Kiowa,11.1,34.1,14.6,7.0,10.0
+MI,Michigan,26017,Bay,11.3,37.3,15.8,7.7,10.8
+TX,Texas,48355,Nueces,16.5,43.6,19.2,7.4,9.6
+TX,Texas,48043,Brewster,15.0,35.8,14.3,8.4,8.8
+TX,Texas,48473,Waller,11.9,39.4,19.2,5.8,10.0
+IL,Illinois,17073,Henry,11.1,34.3,15.4,7.1,9.7
+NJ,New Jersey,34007,Camden,11.3,32.7,16.1,6.3,10.0
+FL,Florida,12079,Madison,17.1,36.3,20.4,10.4,11.1
+OK,Oklahoma,40151,Woods,11.3,38.4,19.3,7.6,11.3
+IA,Iowa,19029,Cass,13.7,44.5,15.7,8.6,10.4
+CA,California,06037,Los Angeles,12.3,26.2,16.0,5.4,9.1
+ND,North Dakota,38103,Wells,12.4,37.1,12.6,9.6,10.1
+GA,Georgia,13243,Randolph,23.6,47.3,19.9,12.5,12.5
+CT,Connecticut,09130,Lower Connecticut River Valley,9.4,30.3,14.8,6.6,11.3
+NE,Nebraska,31079,Hall,12.2,37.7,14.7,7.4,9.3
+VA,Virginia,51127,New Kent,11.8,38.1,15.2,6.1,9.7
+KS,Kansas,20063,Gove,12.6,39.5,15.5,8.3,10.4
+GA,Georgia,13309,Wheeler,16.3,47.1,19.6,9.1,10.8
+MO,Missouri,29157,Perry,12.9,37.5,17.1,9.2,10.4
+IL,Illinois,17121,Marion,13.3,38.2,18.1,8.4,10.8
+OH,Ohio,39025,Clermont,12.8,40.3,18.2,8.1,10.5
+IN,Indiana,18133,Putnam,11.7,38.8,18.2,7.5,10.9
+NE,Nebraska,31113,Logan,10.0,37.1,12.2,6.7,8.6
+NY,New York,36033,Franklin,12.0,36.7,17.6,8.8,11.5
+KY,Kentucky,21119,Knott,17.8,42.5,20.6,11.7,12.7
+OH,Ohio,39063,Hancock,12.8,36.9,17.8,8.0,10.3
+TX,Texas,48447,Throckmorton,15.8,37.3,16.4,10.4,9.8
+LA,Louisiana,22111,Union,17.2,43.5,20.0,9.8,10.9
+WA,Washington,53017,Douglas,11.5,37.5,17.2,7.1,11.2
+MI,Michigan,26107,Mecosta,12.1,32.4,19.2,8.6,11.8
+GA,Georgia,13019,Berrien,14.6,38.8,18.8,9.0,11.2
+KY,Kentucky,21081,Grant,12.6,37.9,18.7,7.5,11.4
+SD,South Dakota,46011,Brookings,7.1,34.2,15.7,4.9,9.3
+MS,Mississippi,28127,Simpson,16.0,41.6,17.2,9.1,10.7
+ID,Idaho,16011,Bingham,10.8,41.0,16.7,6.8,11.2
+KY,Kentucky,21153,Magoffin,18.6,45.3,20.0,11.7,12.3
+SD,South Dakota,46079,Lake,10.2,34.7,11.7,7.8,8.9
+ME,Maine,23017,Oxford,12.4,37.4,17.2,9.7,12.6
+IL,Illinois,17155,Putnam,12.0,34.4,14.7,8.0,9.5
+VA,Virginia,51197,Wythe,13.9,38.4,17.2,8.3,10.6
+TN,Tennessee,47021,Cheatham,12.9,38.3,18.5,7.3,10.8
+SD,South Dakota,46091,Marshall,10.4,32.8,12.0,8.0,9.0
+UT,Utah,49029,Morgan,9.0,32.0,16.5,5.5,10.8
+NE,Nebraska,31015,Boyd,14.1,39.5,12.6,10.3,8.9
+OH,Ohio,39089,Licking,12.8,36.1,19.1,7.9,11.1
+MO,Missouri,29061,Daviess,13.9,37.1,19.1,10.0,11.1
+OR,Oregon,41023,Grant,13.6,30.2,17.4,10.6,11.7
+KY,Kentucky,21063,Elliott,16.7,42.5,18.4,11.2,11.4
+NC,North Carolina,37007,Anson,16.4,42.7,17.8,8.6,10.9
+LA,Louisiana,22105,Tangipahoa,14.0,42.0,21.0,7.4,10.9
+TX,Texas,48241,Jasper,16.6,40.4,19.8,9.9,10.9
+OK,Oklahoma,40113,Osage,15.5,40.3,18.4,9.8,12.3
+MT,Montana,30033,Garfield,10.8,32.0,16.2,8.6,11.3
+WV,West Virginia,54003,Berkeley,13.6,40.9,18.8,7.3,11.3
+GA,Georgia,13287,Turner,17.8,43.2,19.8,9.8,11.9
+TX,Texas,48185,Grimes,15.6,41.4,18.3,8.5,10.0
+KS,Kansas,20127,Morris,13.6,40.0,15.2,8.9,10.4
+TX,Texas,48275,Knox,16.6,39.4,17.9,9.5,9.9
+ME,Maine,23013,Knox,10.4,27.8,14.5,8.8,11.2
+IN,Indiana,18149,Starke,13.3,40.0,17.9,8.6,11.2
+IA,Iowa,19007,Appanoose,14.5,43.2,14.6,9.3,9.9
+ID,Idaho,16067,Minidoka,12.4,34.3,17.0,7.5,10.8
+SC,South Carolina,45041,Florence,14.5,38.9,17.2,7.1,10.4
+ND,North Dakota,38009,Bottineau,12.2,39.1,14.3,8.8,10.5
+SD,South Dakota,46121,Todd,16.4,43.6,22.9,9.7,14.8
+TX,Texas,48009,Archer,13.5,36.4,17.0,8.7,9.9
+IL,Illinois,17131,Mercer,12.5,36.9,15.7,8.3,9.9
+IN,Indiana,18039,Elkhart,13.1,42.0,17.7,7.9,10.8
+IA,Iowa,19195,Worth,12.4,40.0,13.7,7.9,9.7
+NE,Nebraska,31153,Sarpy,10.3,38.5,12.8,5.5,8.6
+KS,Kansas,20073,Greenwood,15.6,40.2,15.9,10.6,11.0
+VA,Virginia,51183,Sussex,16.5,44.1,18.1,7.4,10.7
+OH,Ohio,39153,Summit,13.0,39.0,17.7,7.8,11.0
+OR,Oregon,41051,Multnomah,8.7,29.2,18.7,5.9,10.9
+OK,Oklahoma,40023,Choctaw,17.1,45.3,20.0,10.6,13.1
+KS,Kansas,20033,Comanche,12.9,37.9,14.5,8.5,10.1
+MI,Michigan,26091,Lenawee,11.5,42.1,17.2,7.6,11.6
+NC,North Carolina,37029,Camden,11.2,35.1,16.1,6.8,9.8
+CO,Colorado,08105,Rio Grande,10.9,26.0,15.1,6.9,10.5
+VA,Virginia,51683,Manassas,12.4,35.5,16.1,5.1,9.4
+LA,Louisiana,22041,Franklin,17.7,44.8,21.6,9.7,11.4
+TX,Texas,48409,San Patricio,15.7,43.1,18.2,7.3,9.5
+MT,Montana,30097,Sweet Grass,10.4,32.0,13.8,8.3,10.1
+GA,Georgia,13049,Charlton,14.7,42.1,18.6,8.4,10.3
+ND,North Dakota,38019,Cavalier,11.9,35.9,13.0,9.1,10.0
+KS,Kansas,20151,Pratt,12.6,37.4,16.1,8.1,10.4
+IN,Indiana,18103,Miami,13.2,41.8,18.5,8.3,11.1
+NE,Nebraska,31143,Polk,12.3,39.9,14.1,8.7,9.2
+MO,Missouri,29051,Cole,10.6,36.4,16.2,6.8,10.1
+MI,Michigan,26037,Clinton,9.6,36.2,15.0,6.4,10.6
+IL,Illinois,17043,DuPage,10.9,29.5,12.8,5.7,8.5
+NV,Nevada,32033,White Pine,12.2,33.3,17.0,8.6,10.9
+SD,South Dakota,46101,Moody,11.0,32.8,13.1,8.1,9.3
+PA,Pennsylvania,42015,Bradford,12.2,34.7,16.3,8.9,10.7
+WY,Wyoming,56019,Johnson,12.3,31.5,13.9,8.8,10.0
+GA,Georgia,13075,Cook,15.2,40.6,19.2,8.2,11.4
+TX,Texas,48305,Lynn,17.0,40.3,19.2,9.1,10.2
+OK,Oklahoma,40087,McClain,12.5,38.3,18.2,8.0,12.0
+GA,Georgia,13253,Seminole,17.5,41.7,17.1,10.0,11.1
+LA,Louisiana,22063,Livingston,11.9,37.5,20.1,6.9,10.0
+NV,Nevada,32011,Eureka,13.3,35.1,16.3,8.9,10.9
+PA,Pennsylvania,42093,Montour,12.0,35.3,16.2,8.4,10.7
+PA,Pennsylvania,42059,Greene,12.0,35.6,17.5,8.7,10.9
+GA,Georgia,13085,Dawson,11.1,35.0,14.7,7.3,9.5
+SD,South Dakota,46057,Hamlin,8.8,33.8,13.6,6.5,8.9
+VA,Virginia,51173,Smyth,15.9,40.5,20.2,9.9,11.2
+NE,Nebraska,31049,Deuel,14.2,39.2,12.6,9.8,9.0
+ND,North Dakota,38083,Sheridan,13.3,35.4,12.5,11.1,10.1
+NE,Nebraska,31085,Hayes,15.5,39.8,13.6,11.9,9.5
+NC,North Carolina,37135,Orange,8.8,24.5,13.5,5.1,8.9
+TX,Texas,48063,Camp,16.3,39.4,18.7,8.8,10.5
+KY,Kentucky,21217,Taylor,13.6,37.4,18.2,8.5,11.2
+OK,Oklahoma,40033,Cotton,16.1,42.3,19.7,10.5,12.7
+WV,West Virginia,54097,Upshur,16.8,40.7,21.8,10.6,12.4
+TX,Texas,48121,Denton,10.3,31.3,15.3,5.0,8.8
+TX,Texas,48385,Real,20.4,41.1,17.9,12.5,10.5
+MA,Massachusetts,25001,Barnstable,10.7,25.7,13.2,9.0,11.0
+IA,Iowa,19067,Floyd,12.8,42.6,14.6,8.3,9.8
+AR,Arkansas,05109,Pike,15.3,36.9,19.5,9.8,10.9
+MS,Mississippi,28161,Yalobusha,18.1,42.9,17.4,9.8,10.7
+AL,Alabama,01065,Hale,19.3,44.5,19.4,9.7,11.5
+AL,Alabama,01069,Houston,15.3,37.2,19.5,8.8,11.0
+MI,Michigan,26081,Kent,10.2,33.4,16.2,6.0,11.2
+AR,Arkansas,05073,Lafayette,21.2,42.7,20.8,12.4,12.0
+WI,Wisconsin,55061,Kewaunee,10.9,39.3,15.4,7.7,10.5
+TX,Texas,48091,Comal,12.0,39.3,15.8,6.8,9.4
+NE,Nebraska,31183,Wheeler,14.0,38.4,12.7,10.3,9.1
+VA,Virginia,51720,Norton,15.2,41.6,20.8,8.7,11.3
+CO,Colorado,08037,Eagle,7.8,23.2,15.4,5.0,10.4
+MO,Missouri,29127,Marion,12.2,35.6,18.0,8.1,10.5
+NC,North Carolina,37071,Gaston,12.5,36.7,16.9,7.6,10.5
+AL,Alabama,01091,Marengo,19.1,46.2,19.4,9.9,11.3
+IA,Iowa,19131,Mitchell,12.1,44.1,15.1,7.5,9.7
+AR,Arkansas,05099,Nevada,18.8,41.4,20.2,10.7,11.6
+IN,Indiana,18093,Lawrence,13.8,39.7,18.1,9.3,11.6
+CO,Colorado,08067,La Plata,8.2,24.9,15.1,5.9,10.9
+IL,Illinois,17185,Wabash,13.5,37.2,16.8,8.9,10.3
+AL,Alabama,01129,Washington,17.4,41.4,20.0,10.2,11.0
+TX,Texas,48155,Foard,18.6,39.4,18.9,11.6,10.6
+ND,North Dakota,38073,Ransom,11.2,37.9,13.6,7.9,10.1
+MI,Michigan,26137,Otsego,12.5,34.4,18.3,9.0,11.7
+MO,Missouri,29223,Wayne,15.5,41.9,17.9,11.3,10.7
+TX,Texas,48419,Shelby,16.7,40.8,20.2,9.0,11.0
+ID,Idaho,16041,Franklin,10.0,32.8,17.4,6.7,10.9
+AR,Arkansas,05137,Stone,18.1,36.9,20.2,12.7,11.2
+CO,Colorado,08101,Pueblo,11.7,31.2,16.9,6.9,11.1
+WI,Wisconsin,55123,Vernon,11.9,40.1,16.3,8.5,11.2
+AL,Alabama,01035,Conecuh,20.4,44.4,18.6,11.2,11.0
+GA,Georgia,13113,Fayette,12.2,31.2,13.9,6.4,9.5
+VA,Virginia,51153,Prince William,12.0,33.6,16.0,5.1,9.4
+MN,Minnesota,27117,Pipestone,12.1,39.0,15.5,8.5,10.1
+TN,Tennessee,47189,Wilson,12.2,37.2,18.3,6.5,10.6
+AR,Arkansas,05075,Lawrence,15.6,41.0,22.2,10.5,11.6
+SD,South Dakota,46027,Clay,7.4,34.9,18.2,5.6,10.5
+MT,Montana,30063,Missoula,7.3,28.2,17.6,5.6,10.8
+FL,Florida,12107,Putnam,16.5,39.2,19.3,11.3,10.7
+IN,Indiana,18069,Huntington,12.8,38.7,16.7,7.9,10.9
+PA,Pennsylvania,42029,Chester,9.2,29.6,13.3,5.9,9.7
+IL,Illinois,17009,Brown,11.8,40.3,17.8,6.9,9.8
+ID,Idaho,16063,Lincoln,11.7,36.4,17.5,7.0,11.0
+LA,Louisiana,22079,Rapides,15.6,41.8,20.9,7.7,10.8
+IA,Iowa,19057,Des Moines,12.8,36.5,14.9,7.8,10.1
+ID,Idaho,16019,Bonneville,9.9,35.0,16.4,6.3,10.9
+KS,Kansas,20029,Cloud,13.5,40.9,16.8,8.6,10.7
+KS,Kansas,20171,Scott,13.4,40.2,16.9,8.4,10.8
+AR,Arkansas,05129,Searcy,19.0,40.9,20.4,13.0,11.5
+NY,New York,36007,Broome,10.3,31.4,17.6,7.3,10.9
+AR,Arkansas,05013,Calhoun,16.0,38.4,19.6,9.2,10.9
+WI,Wisconsin,55043,Grant,11.0,38.6,17.5,7.9,10.9
+TX,Texas,48405,San Augustine,20.1,42.3,19.3,12.1,11.1
+GA,Georgia,13071,Colquitt,15.3,40.1,19.6,8.2,11.1
+WA,Washington,53031,Jefferson,12.2,25.8,13.5,9.2,11.2
+KY,Kentucky,21025,Breathitt,15.9,43.4,19.9,10.0,12.1
+IL,Illinois,17195,Whiteside,12.3,34.9,15.8,7.8,9.8
+CA,California,06009,Calaveras,13.4,29.6,16.2,9.3,10.6
+NC,North Carolina,37049,Craven,13.7,35.4,16.7,8.0,10.5
+GA,Georgia,13027,Brooks,18.5,42.3,18.9,10.0,11.4
+OH,Ohio,39007,Ashtabula,15.1,42.9,19.8,9.8,11.8
+VA,Virginia,51077,Grayson,17.5,42.2,19.4,10.9,11.0
+VA,Virginia,51690,Martinsville,18.1,44.3,20.4,8.2,12.0
+OR,Oregon,41031,Jefferson,12.4,34.8,18.3,8.1,11.5
+IN,Indiana,18067,Howard,13.1,41.4,18.0,8.2,11.4
+NY,New York,36109,Tompkins,7.7,29.6,18.2,5.4,10.6
+AL,Alabama,01045,Dale,15.6,44.3,18.9,9.0,10.7
+MT,Montana,30031,Gallatin,6.2,22.6,16.2,4.8,10.2
+NJ,New Jersey,34017,Hudson,9.8,30.9,14.0,5.0,9.0
+MN,Minnesota,27147,Steele,11.0,37.0,14.3,7.3,9.7
+AL,Alabama,01089,Madison,12.1,35.3,16.4,6.6,9.9
+UT,Utah,49025,Kane,12.6,36.3,15.5,8.2,11.2
+UT,Utah,49021,Iron,9.4,31.8,18.1,5.6,11.1
+IA,Iowa,19105,Jones,12.1,39.2,13.7,7.8,9.3
+LA,Louisiana,22021,Caldwell,16.2,38.8,21.1,9.3,10.7
+TX,Texas,48001,Anderson,14.3,39.9,18.1,7.6,9.6
+TX,Texas,48265,Kerr,16.2,33.9,16.5,10.4,9.7
+VA,Virginia,51057,Essex,19.2,39.1,18.9,9.5,11.7
+OK,Oklahoma,40111,Okmulgee,16.2,43.9,20.6,10.0,13.1
+IN,Indiana,18147,Spencer,12.4,35.6,16.5,8.2,10.7
+WA,Washington,53053,Pierce,9.8,35.9,18.0,5.6,12.3
+MT,Montana,30041,Hill,10.5,34.4,18.3,7.6,11.9
+TN,Tennessee,47119,Maury,12.5,40.9,19.4,6.7,11.0
+SD,South Dakota,46061,Hanson,9.9,33.9,13.7,7.4,9.7
+WI,Wisconsin,55075,Marinette,13.6,41.9,16.3,10.0,11.3
+CO,Colorado,08081,Moffat,10.3,29.7,18.7,7.3,11.5
+NV,Nevada,32007,Elko,10.1,35.8,17.3,6.2,10.7
+MT,Montana,30105,Valley,11.2,35.6,15.5,8.6,11.0
+WI,Wisconsin,55065,Lafayette,11.3,39.0,15.6,8.1,10.7
+NC,North Carolina,37075,Graham,13.8,33.7,16.9,9.9,10.5
+TX,Texas,48299,Llano,16.2,36.9,15.2,10.8,9.6
+ND,North Dakota,38049,McHenry,11.6,37.4,13.8,8.3,10.2
+TN,Tennessee,47169,Trousdale,12.1,38.4,21.2,6.5,11.0
+TX,Texas,48087,Collingsworth,16.5,39.7,18.6,9.0,10.3
+MN,Minnesota,27145,Stearns,10.4,37.0,16.9,6.7,10.5
+IN,Indiana,18089,Lake,13.7,38.3,16.5,7.7,10.5
+IA,Iowa,19169,Story,7.6,30.8,15.9,4.6,9.4
+IA,Iowa,19071,Fremont,12.0,35.9,13.5,7.7,9.6
+ID,Idaho,16049,Idaho,13.6,32.1,15.9,10.5,11.0
+IN,Indiana,18025,Crawford,15.0,41.4,18.7,9.7,11.6
+ID,Idaho,16053,Jerome,12.1,39.9,17.3,7.3,10.9
+CO,Colorado,08091,Ouray,10.2,25.1,13.9,7.7,10.6
+MO,Missouri,29101,Johnson,9.5,38.0,20.2,6.2,10.9
+UT,Utah,49055,Wayne,12.3,33.0,16.4,7.9,11.3
+WA,Washington,53073,Whatcom,9.8,27.4,17.2,6.5,12.1
+KS,Kansas,20137,Norton,12.3,39.9,15.7,7.7,10.2
+MS,Mississippi,28001,Adams,20.0,43.6,16.5,10.4,10.6
+AL,Alabama,01119,Sumter,18.7,42.4,21.8,8.6,12.1
+NJ,New Jersey,34039,Union,10.5,28.3,13.9,5.7,9.0
+NE,Nebraska,31091,Hooker,12.3,38.1,13.0,9.1,9.2
+SD,South Dakota,46071,Jackson,15.5,39.0,18.9,10.4,12.3
+TX,Texas,48383,Reagan,14.6,39.6,17.2,6.1,8.8
+NC,North Carolina,37147,Pitt,11.4,35.4,16.3,6.1,10.4
+MO,Missouri,29071,Franklin,11.7,39.1,17.3,8.0,10.4
+VT,Vermont,50019,Orleans,10.1,33.0,16.2,8.6,12.1
+LA,Louisiana,22019,Calcasieu,15.2,43.0,20.0,7.5,10.6
+CO,Colorado,08071,Las Animas,13.7,30.9,16.7,8.9,11.0
+CA,California,06035,Lassen,11.2,32.7,18.8,7.3,10.7
+TX,Texas,48341,Moore,16.2,38.8,19.8,7.8,10.1
+MI,Michigan,26047,Emmet,11.0,31.2,14.8,7.8,10.7
+MA,Massachusetts,25015,Hampshire,8.8,25.2,18.3,6.4,12.0
+GA,Georgia,13317,Wilkes,17.1,43.4,17.2,9.2,10.7
+MO,Missouri,29007,Audrain,13.6,40.2,20.8,8.9,11.6
+VA,Virginia,51011,Appomattox,15.3,42.3,19.2,8.4,11.3
+CO,Colorado,08027,Custer,12.5,27.4,13.9,9.6,10.8
+OK,Oklahoma,40003,Alfalfa,13.3,38.7,16.4,8.4,10.8
+AL,Alabama,01055,Etowah,15.4,41.4,19.6,9.5,10.9
+WA,Washington,53009,Clallam,11.9,33.5,15.6,8.9,12.0
+GA,Georgia,13051,Chatham,12.5,35.5,16.3,6.2,10.4
+IL,Illinois,17089,Kane,11.3,37.5,14.3,5.9,9.1
+MS,Mississippi,28051,Holmes,21.7,52.2,19.4,9.5,12.1
+OK,Oklahoma,40057,Harmon,17.1,43.3,17.0,10.0,11.5
+AK,Alaska,02060,Bristol Bay,10.9,32.1,16.0,8.0,11.3
+GA,Georgia,13005,Bacon,14.5,41.2,20.2,8.4,11.6
+LA,Louisiana,22049,Jackson,17.3,40.3,21.0,9.8,11.0
+MO,Missouri,29037,Cass,10.9,35.3,16.6,7.2,10.0
+AL,Alabama,01025,Clarke,18.5,44.0,19.7,9.8,11.5
+OK,Oklahoma,40121,Pittsburg,15.0,41.0,19.7,9.7,12.9
+NJ,New Jersey,34021,Mercer,10.0,30.6,14.5,6.0,9.4
+WV,West Virginia,54059,Mingo,19.3,41.8,23.2,11.7,13.0
+NE,Nebraska,31027,Cedar,11.8,39.9,13.0,8.5,8.7
+GA,Georgia,13115,Floyd,13.6,39.7,18.9,8.2,10.9
+KS,Kansas,20093,Kearny,14.5,42.7,17.3,8.2,10.6
+WI,Wisconsin,55137,Waushara,13.5,41.5,16.4,9.6,10.7
+FL,Florida,12121,Suwannee,14.3,44.6,18.7,10.1,10.5
+AL,Alabama,01109,Pike,13.1,37.7,20.7,6.8,10.7
+OR,Oregon,41021,Gilliam,13.2,31.2,16.3,10.2,11.3
+ID,Idaho,16039,Elmore,10.4,35.6,18.2,6.4,10.8
+ND,North Dakota,38075,Renville,11.0,37.4,14.2,7.9,10.3
+SC,South Carolina,45017,Calhoun,16.6,38.2,16.7,8.7,10.6
+NE,Nebraska,31103,Keya Paha,14.4,38.3,11.8,10.9,8.8
+CT,Connecticut,09150,Northeastern Connecticut,10.3,32.6,17.2,7.0,12.4
+PA,Pennsylvania,42095,Northampton,10.9,33.0,16.1,7.1,10.2
+WI,Wisconsin,55005,Barron,12.5,39.5,16.2,9.2,11.2
+VA,Virginia,51145,Powhatan,12.1,36.8,15.3,6.9,9.8
+MI,Michigan,26077,Kalamazoo,9.5,34.1,18.8,6.0,11.9
+PA,Pennsylvania,42125,Washington,11.2,38.0,16.5,7.9,11.1
+NY,New York,36071,Orange,10.3,37.0,15.9,6.0,10.4
+MN,Minnesota,27111,Otter Tail,13.9,37.6,16.1,9.7,10.6
+WI,Wisconsin,55057,Juneau,13.0,39.4,16.9,9.1,11.2
+MI,Michigan,26159,Van Buren,12.9,39.6,18.6,8.7,12.2
+IL,Illinois,17029,Coles,11.7,37.1,19.0,7.4,10.7
+IN,Indiana,18177,Wayne,14.2,39.1,19.4,8.8,11.9
+AR,Arkansas,05065,Izard,15.4,35.9,19.0,10.3,10.6
+TX,Texas,48427,Starr,20.5,46.8,21.3,8.3,10.1
+IN,Indiana,18029,Dearborn,11.5,35.5,15.4,7.4,10.2
+GA,Georgia,13223,Paulding,10.9,39.1,18.2,5.6,11.1
+MT,Montana,30071,Phillips,10.7,39.2,16.0,8.3,11.2
+VA,Virginia,51680,Lynchburg,10.9,36.1,20.4,5.5,10.7
+WV,West Virginia,54017,Doddridge,15.8,43.3,20.4,9.9,11.7
+NE,Nebraska,31155,Saunders,10.7,36.2,13.4,7.1,9.2
+KY,Kentucky,21127,Lawrence,16.0,40.3,18.3,10.1,11.7
+KY,Kentucky,21225,Union,15.0,39.5,18.7,8.9,11.5
+MI,Michigan,26013,Baraga,13.1,37.9,16.8,8.9,11.4
+ND,North Dakota,38011,Bowman,12.2,36.9,14.9,9.0,10.8
+MN,Minnesota,27033,Cottonwood,12.8,38.0,15.7,8.4,10.2
+WY,Wyoming,56005,Campbell,9.3,35.5,17.0,6.0,10.5
+AL,Alabama,01099,Monroe,19.0,42.5,19.4,10.0,11.3
+TN,Tennessee,47025,Claiborne,14.8,40.6,21.7,8.9,12.0
+TX,Texas,48469,Victoria,15.1,38.7,18.8,7.7,10.0
+TX,Texas,48457,Tyler,15.4,39.4,18.3,9.8,10.1
+GA,Georgia,13157,Jackson,11.7,41.9,17.4,6.6,10.2
+OH,Ohio,39021,Champaign,13.8,40.0,19.3,8.9,11.3
+KY,Kentucky,21195,Pike,15.6,41.2,19.2,9.7,11.9
+FL,Florida,12029,Dixie,15.7,43.0,20.1,11.3,10.6
+TX,Texas,48363,Palo Pinto,14.4,36.5,18.4,8.5,10.0
+OK,Oklahoma,40067,Jefferson,16.6,45.2,19.6,10.8,12.4
+NV,Nevada,32510,Carson City,12.1,32.3,16.8,8.3,11.1
+KY,Kentucky,21191,Pendleton,14.7,40.4,18.1,9.2,11.3
+CA,California,06099,Stanislaus,11.3,34.5,17.9,5.9,10.6
+TN,Tennessee,47055,Giles,15.4,37.9,19.8,9.1,11.5
+NC,North Carolina,37011,Avery,12.5,32.6,16.1,8.9,9.8
+KS,Kansas,20059,Franklin,11.3,34.3,15.5,7.0,10.5
+TX,Texas,48065,Carson,12.4,34.2,16.4,7.7,9.5
+IA,Iowa,19027,Carroll,12.1,41.4,14.8,7.7,9.8
+AR,Arkansas,05139,Union,16.3,41.1,18.5,8.9,10.8
+SD,South Dakota,46125,Turner,10.1,34.1,12.8,7.7,9.3
+MI,Michigan,26051,Gladwin,13.8,38.0,16.5,9.8,11.5
+FL,Florida,12059,Holmes,13.9,36.1,20.0,9.9,10.3
+IN,Indiana,18011,Boone,10.3,35.8,16.2,6.3,10.2
+WI,Wisconsin,55083,Oconto,13.1,40.8,15.9,9.0,11.0
+MS,Mississippi,28123,Scott,18.3,45.9,18.1,9.6,11.2
+TN,Tennessee,47089,Jefferson,14.1,38.9,19.2,8.5,11.2
+KS,Kansas,20115,Marion,12.5,37.9,15.0,8.5,10.3
+MT,Montana,30077,Powell,10.5,33.0,16.7,8.0,10.5
+MA,Massachusetts,25011,Franklin,9.7,25.9,14.5,7.5,10.8
+TX,Texas,48097,Cooke,13.6,37.1,17.9,8.2,9.9
+OK,Oklahoma,40031,Comanche,12.5,42.9,20.0,7.1,12.2
+SC,South Carolina,45081,Saluda,15.7,39.0,16.4,8.7,10.0
+SC,South Carolina,45003,Aiken,13.0,36.8,17.2,7.9,10.4
+MN,Minnesota,27081,Lincoln,12.4,37.6,15.1,9.0,10.0
+NE,Nebraska,31039,Cuming,12.4,38.8,13.8,8.8,9.2
+GA,Georgia,13307,Webster,19.2,42.9,17.9,10.8,11.3
+AK,Alaska,02180,Nome,12.8,37.1,23.8,8.0,13.9
+AR,Arkansas,05095,Monroe,20.7,43.0,20.0,11.6,11.9
+IL,Illinois,17151,Pope,15.1,37.2,14.9,10.4,9.9
+TN,Tennessee,47161,Stewart,14.7,37.0,19.3,8.7,11.2
+IN,Indiana,18131,Pulaski,13.8,41.0,17.9,9.2,11.2
+KS,Kansas,20179,Sheridan,12.1,37.0,13.6,7.9,9.8
+IL,Illinois,17015,Carroll,13.0,35.6,15.1,8.7,9.4
+ME,Maine,23031,York,10.2,29.8,15.7,7.9,11.8
+SC,South Carolina,45057,Lancaster,12.7,35.9,15.5,7.4,9.8
+OH,Ohio,39069,Henry,13.9,42.7,19.2,8.8,10.8
+SC,South Carolina,45087,Union,16.9,42.9,19.4,9.3,11.4
+PA,Pennsylvania,42131,Wyoming,12.4,35.7,17.3,9.1,11.0
+WI,Wisconsin,55103,Richland,12.4,41.1,15.1,9.1,10.8
+TN,Tennessee,47183,Weakley,12.9,38.0,21.6,7.7,11.8
+CA,California,06001,Alameda,9.9,19.6,14.1,5.1,8.9
+MD,Maryland,24031,Montgomery,10.6,24.2,12.5,5.1,9.4
+TX,Texas,48393,Roberts,13.5,36.0,16.6,8.6,9.5
+OH,Ohio,39149,Shelby,13.6,37.7,19.7,8.6,11.3
+KS,Kansas,20021,Cherokee,14.2,42.3,17.1,9.1,11.0
+GA,Georgia,13035,Butts,13.0,40.2,18.4,7.0,10.5
+TX,Texas,48309,McLennan,13.6,37.3,19.8,7.1,10.3
+AR,Arkansas,05121,Randolph,15.7,37.2,21.0,11.0,11.4
+IA,Iowa,19081,Hancock,11.8,35.7,13.9,7.7,9.7
+AR,Arkansas,05003,Ashley,18.6,41.9,19.8,11.0,11.4
+IL,Illinois,17169,Schuyler,13.8,39.7,16.1,9.0,9.9
+TX,Texas,48027,Bell,13.1,38.4,19.6,6.1,10.2
+NY,New York,36047,Kings,11.6,26.9,14.9,6.2,10.2
+MS,Mississippi,28011,Bolivar,17.6,45.2,16.2,8.3,10.8
+MI,Michigan,26099,Macomb,11.6,36.9,18.1,7.4,11.7
+TN,Tennessee,47097,Lauderdale,17.1,44.5,22.0,8.8,12.4
+CA,California,06065,Riverside,11.3,33.7,16.2,6.0,10.0
+OK,Oklahoma,40037,Creek,14.1,39.4,18.9,8.8,12.0
+TX,Texas,48235,Irion,14.4,35.9,16.8,8.4,9.7
+OR,Oregon,41039,Lane,10.3,31.0,20.3,7.4,12.3
+OH,Ohio,39079,Jackson,15.0,44.3,20.2,9.7,12.0
+CO,Colorado,08057,Jackson,12.9,28.9,16.4,10.0,11.6
+OR,Oregon,41009,Columbia,11.2,37.2,18.8,8.0,11.9
+SD,South Dakota,46041,Dewey,15.2,40.9,19.9,9.4,13.0
+TX,Texas,48199,Hardin,13.1,37.7,18.7,7.7,10.2
+SD,South Dakota,46103,Pennington,9.9,34.6,14.0,7.7,9.2
+NC,North Carolina,37005,Alleghany,15.7,36.2,16.4,11.1,10.2
+TN,Tennessee,47127,Moore,14.7,36.7,18.4,9.1,11.1
+WA,Washington,53065,Stevens,12.6,32.5,15.9,8.8,11.7
+IN,Indiana,18171,Warren,12.8,36.3,17.2,8.5,10.8
+WV,West Virginia,54089,Summers,18.7,42.9,20.8,11.7,12.7
+TX,Texas,48225,Houston,17.5,40.2,18.0,9.9,10.2
+SD,South Dakota,46119,Sully,11.0,36.6,12.3,8.7,9.0
+LA,Louisiana,22005,Ascension,12.1,37.4,18.2,6.3,9.9
+FL,Florida,12111,St. Lucie,14.8,34.1,16.8,9.2,10.1
+MO,Missouri,29179,Reynolds,15.2,40.5,19.3,10.9,11.3
+NM,New Mexico,35017,Grant,15.6,33.7,15.9,10.1,10.5
+KY,Kentucky,21033,Caldwell,14.8,38.0,16.6,8.9,11.0
+GA,Georgia,13063,Clayton,14.9,45.6,19.0,5.8,11.5
+TX,Texas,48499,Wood,15.1,35.2,16.3,9.8,9.8
+AK,Alaska,02130,Ketchikan Gateway,9.9,34.5,14.9,6.9,10.4
+MO,Missouri,29079,Grundy,14.1,39.0,18.6,10.5,10.9
+VA,Virginia,51177,Spotsylvania,13.1,38.6,16.9,6.1,10.2
+KY,Kentucky,21107,Hopkins,16.1,41.1,18.2,9.9,11.7
+IN,Indiana,18075,Jay,14.8,42.1,19.2,9.7,11.6
+MN,Minnesota,27067,Kandiyohi,11.8,36.4,15.0,7.6,10.2
+OH,Ohio,39105,Meigs,16.7,49.0,21.5,11.1,11.9
+PA,Pennsylvania,42023,Cameron,15.4,37.9,16.8,11.5,11.0
+MO,Missouri,29211,Sullivan,15.1,39.7,18.6,9.7,10.6
+KS,Kansas,20201,Washington,12.9,39.5,15.1,8.7,10.2
+KY,Kentucky,21003,Allen,14.7,42.4,18.3,9.1,11.3
+PA,Pennsylvania,42077,Lehigh,11.6,34.0,16.6,7.0,10.6
+NC,North Carolina,37083,Halifax,18.6,41.2,17.5,9.9,11.4
+WA,Washington,53001,Adams,12.6,37.8,19.4,7.0,11.7
+PA,Pennsylvania,42001,Adams,10.9,36.5,16.6,7.6,10.3
+VA,Virginia,51750,Radford,8.3,33.1,24.7,4.5,11.6
+MO,Missouri,29015,Benton,16.0,38.2,17.1,11.6,10.7
+MT,Montana,30007,Broadwater,11.5,32.5,16.1,9.2,10.9
+PA,Pennsylvania,42107,Schuylkill,12.5,39.0,17.9,8.7,10.9
+CA,California,06087,Santa Cruz,10.0,28.2,16.9,6.0,10.2
+WI,Wisconsin,55113,Sawyer,13.1,40.9,15.5,9.3,11.1
+MO,Missouri,29115,Linn,14.1,41.3,19.4,9.8,11.0
+FL,Florida,12083,Marion,15.6,38.4,17.0,11.0,9.9
+GA,Georgia,13127,Glynn,13.9,35.4,15.5,7.9,10.2
+AK,Alaska,02090,Fairbanks North Star,7.2,31.8,16.6,4.9,10.0
+ID,Idaho,16029,Caribou,10.4,33.0,15.6,7.2,10.5
+AL,Alabama,01015,Calhoun,14.5,37.7,18.7,8.2,10.2
+NE,Nebraska,31133,Pawnee,14.4,38.5,13.5,11.0,9.7
+TX,Texas,48289,Leon,16.6,37.1,18.4,10.5,10.3
+LA,Louisiana,22059,LaSalle,13.1,39.6,20.7,7.6,10.1
+CO,Colorado,08001,Adams,9.6,34.2,18.7,5.0,11.3
+OH,Ohio,39143,Sandusky,14.8,42.1,19.0,9.1,10.9
+VA,Virginia,51035,Carroll,15.1,38.7,18.4,9.5,10.8
+NH,New Hampshire,33011,Hillsborough,9.0,30.1,15.0,5.8,11.4
+VA,Virginia,51735,Poquoson,11.2,33.7,15.0,6.7,9.4
+IN,Indiana,18077,Jefferson,12.8,38.0,18.6,8.2,11.7
+DE,Delaware,10001,Kent,12.8,38.9,16.4,6.6,11.9
+GA,Georgia,13245,Richmond,15.2,43.7,19.5,6.8,11.6
+IA,Iowa,19179,Wapello,13.9,41.6,15.8,7.8,10.2
+AL,Alabama,01079,Lawrence,16.1,41.1,20.2,9.7,11.2
+IL,Illinois,17105,Livingston,12.2,37.7,16.9,7.8,10.2
+KY,Kentucky,21097,Harrison,13.8,39.9,17.2,8.5,10.9
+NM,New Mexico,35007,Colfax,15.0,35.0,15.5,9.7,10.5
+GA,Georgia,13093,Dooly,17.2,43.6,16.9,8.9,10.6
+VA,Virginia,51071,Giles,13.9,36.6,18.1,8.2,10.4
+UT,Utah,49047,Uintah,10.7,34.6,18.8,6.1,11.9
+WY,Wyoming,56035,Sublette,10.8,30.1,14.0,7.7,9.9
+AZ,Arizona,04003,Cochise,13.9,32.6,17.8,9.3,10.3
+IL,Illinois,17039,De Witt,12.0,36.6,16.5,7.7,10.1
+CO,Colorado,08115,Sedgwick,13.9,29.5,16.2,11.3,11.7
+LA,Louisiana,22015,Bossier,13.2,44.6,20.1,6.9,10.4
+SD,South Dakota,46031,Corson,16.1,45.7,19.1,10.5,12.4
+CO,Colorado,08051,Gunnison,6.4,22.8,15.7,4.6,10.4
+NE,Nebraska,31069,Garden,15.3,41.2,13.9,11.4,9.6
+WI,Wisconsin,55035,Eau Claire,8.9,34.1,18.1,6.0,11.0
+VA,Virginia,51157,Rappahannock,15.1,35.6,16.5,8.9,10.2
+CA,California,06043,Mariposa,14.2,31.8,17.0,10.7,11.1
+MO,Missouri,29173,Ralls,13.9,40.5,17.3,9.4,10.5
+IL,Illinois,17005,Bond,12.6,36.6,19.4,8.1,10.8
+VA,Virginia,51101,King William,14.0,39.2,17.9,7.2,10.7
+MN,Minnesota,27121,Pope,12.1,37.9,15.4,8.5,10.3
+MS,Mississippi,28073,Lamar,12.5,39.6,16.6,7.1,9.8
+FL,Florida,12049,Hardee,15.5,39.3,20.6,9.6,10.3
+OK,Oklahoma,40129,Roger Mills,15.2,40.4,17.7,10.4,11.9
+NC,North Carolina,37155,Robeson,17.4,41.5,20.4,9.8,12.3
+MI,Michigan,26149,St. Joseph,12.5,37.2,19.0,8.6,12.3
+IA,Iowa,19145,Page,13.1,43.6,14.7,8.3,9.6
+OH,Ohio,39041,Delaware,10.2,32.8,15.8,6.0,9.3
+LA,Louisiana,22121,West Baton Rouge,14.2,40.7,20.2,6.9,10.7
+KS,Kansas,20001,Allen,13.4,40.5,17.9,8.6,11.3
+NE,Nebraska,31023,Butler,10.7,38.9,12.7,7.5,8.7
+OK,Oklahoma,40095,Marshall,16.2,42.7,19.3,10.4,12.3
+GA,Georgia,13179,Liberty,11.6,44.1,19.9,5.2,11.2
+VA,Virginia,51005,Alleghany,15.7,40.7,17.9,9.6,10.5
+IA,Iowa,19041,Clay,11.7,40.0,14.0,7.6,9.6
+OK,Oklahoma,40099,Murray,14.9,44.3,18.4,9.8,12.0
+FL,Florida,12131,Walton,11.8,31.5,16.9,8.2,9.7
+NY,New York,36095,Schoharie,11.7,36.7,17.9,8.6,11.5
+MS,Mississippi,28137,Tate,14.3,39.9,17.1,7.7,10.2
+PA,Pennsylvania,42031,Clarion,11.3,34.5,18.5,8.3,11.0
+GA,Georgia,13215,Muscogee,15.4,41.6,18.5,6.8,10.8
+ND,North Dakota,38067,Pembina,12.5,34.3,13.6,9.1,10.3
+VT,Vermont,50009,Essex,11.5,33.0,15.5,9.9,12.4
+KY,Kentucky,21171,Monroe,14.9,39.2,17.6,9.3,11.2
+TX,Texas,48215,Hidalgo,18.5,46.8,20.4,7.7,9.8
+IL,Illinois,17069,Hardin,14.7,37.9,16.6,9.8,10.3
+TX,Texas,48435,Sutton,19.1,41.4,17.6,9.5,9.5
+IN,Indiana,18119,Owen,14.5,40.4,17.9,9.2,11.2
+MN,Minnesota,27047,Freeborn,13.4,40.3,15.7,9.0,10.2
+TX,Texas,48161,Freestone,15.8,39.3,17.9,9.1,10.1
+TX,Texas,48171,Gillespie,14.6,33.0,15.6,9.5,9.5
+WV,West Virginia,54067,Nicholas,17.5,40.0,20.2,10.9,12.1
+WY,Wyoming,56025,Natrona,10.7,37.9,17.1,6.6,10.8
+IA,Iowa,19135,Monroe,11.3,37.2,14.5,6.8,9.6
+FL,Florida,12091,Okaloosa,10.9,33.4,17.3,6.8,9.6
+WI,Wisconsin,55013,Burnett,14.3,42.2,15.1,10.2,11.0
+MO,Missouri,29145,Newton,12.1,36.8,17.7,7.9,10.4
+HI,Hawaii,15009,Maui,12.3,24.0,13.7,6.7,10.1
+RI,Rhode Island,44003,Kent,10.7,33.0,15.5,6.6,11.8
+OH,Ohio,39169,Wayne,12.3,39.4,18.6,8.1,11.0
+GA,Georgia,13297,Walton,13.0,35.8,17.4,7.2,10.8
+SC,South Carolina,45051,Horry,13.9,34.6,15.4,8.4,9.5
+TX,Texas,48201,Harris,14.3,35.2,18.7,6.3,9.1
+IA,Iowa,19051,Davis,12.2,40.1,15.3,8.0,10.2
+AZ,Arizona,04012,La Paz,19.7,33.7,16.7,14.9,11.0
+IL,Illinois,17025,Clay,13.5,38.4,17.7,8.9,10.7
+OH,Ohio,39133,Portage,11.8,37.3,19.0,7.2,10.8
+WI,Wisconsin,55049,Iowa,10.5,39.7,14.5,7.3,10.5
+FL,Florida,12003,Baker,11.8,37.8,19.3,7.5,10.1
+MT,Montana,30061,Mineral,11.7,35.3,15.5,9.0,10.9
+ND,North Dakota,38003,Barnes,10.7,36.5,13.7,7.6,10.3
+UT,Utah,49003,Box Elder,9.5,31.8,17.3,5.5,11.4
+PA,Pennsylvania,42043,Dauphin,12.2,34.1,17.1,7.5,11.0
+NM,New Mexico,35045,San Juan,13.8,38.1,21.4,8.9,13.4
+NE,Nebraska,31151,Saline,13.3,40.8,14.2,8.3,9.4
+ID,Idaho,16083,Twin Falls,10.2,36.2,16.7,6.7,10.8
+AR,Arkansas,05057,Hempstead,17.5,40.8,19.8,9.4,11.6
+IA,Iowa,19017,Bremer,10.8,38.4,14.6,6.7,9.4
+NC,North Carolina,37035,Catawba,12.0,33.8,15.9,7.5,9.8
+CA,California,06053,Monterey,11.9,32.3,17.9,6.5,10.5
+LA,Louisiana,22095,St. John the Baptist,17.0,43.9,20.0,7.6,11.3
+IN,Indiana,18055,Greene,14.0,40.4,18.8,8.9,11.5
+TN,Tennessee,47033,Crockett,16.1,39.1,20.8,8.9,12.0
+IL,Illinois,17049,Effingham,10.7,35.2,15.3,6.9,9.6
+TX,Texas,48465,Val Verde,16.8,40.8,18.2,7.5,9.2
+AK,Alaska,02220,Sitka,9.7,32.5,15.5,6.9,10.5
+NY,New York,36065,Oneida,11.1,38.1,16.7,7.7,11.0
+GA,Georgia,13191,McIntosh,19.1,42.2,16.6,11.2,11.0
+IA,Iowa,19115,Louisa,14.4,45.0,15.4,8.4,10.4
+IN,Indiana,18003,Allen,12.6,38.1,17.6,7.3,10.8
+GA,Georgia,13267,Tattnall,14.3,46.0,19.0,7.9,10.6
+AL,Alabama,01133,Winston,15.5,36.8,17.6,10.6,10.1
+WV,West Virginia,54081,Raleigh,17.1,39.8,20.9,10.4,13.2
+CA,California,06107,Tulare,13.1,37.6,19.5,6.4,10.6
+CO,Colorado,08013,Boulder,6.7,18.0,15.6,4.9,10.2
+SD,South Dakota,46095,Mellette,16.4,42.3,18.9,11.4,12.3
+VA,Virginia,51580,Covington,14.7,38.5,19.0,7.9,11.1
+NY,New York,36017,Chenango,12.6,37.5,17.0,9.0,11.0
+MN,Minnesota,27019,Carver,8.3,33.7,13.1,5.7,9.3
+UT,Utah,49013,Duchesne,10.8,33.1,18.5,6.6,11.9
+TX,Texas,48137,Edwards,22.8,41.8,18.1,13.1,10.3
+KY,Kentucky,21069,Fleming,15.8,41.1,19.2,9.7,11.7
+KS,Kansas,20011,Bourbon,13.6,41.9,18.2,8.6,11.4
+WV,West Virginia,54025,Greenbrier,17.4,42.8,20.1,10.7,12.4
+LA,Louisiana,22069,Natchitoches,15.3,42.6,22.5,8.1,11.3
+KS,Kansas,20149,Pottawatomie,10.1,31.2,14.7,6.4,10.0
+VA,Virginia,51107,Loudoun,10.2,29.4,13.4,4.5,8.7
+IL,Illinois,17059,Gallatin,14.8,38.5,17.7,10.0,10.6
+KS,Kansas,20051,Ellis,9.5,38.8,16.6,6.2,10.7
+MN,Minnesota,27057,Hubbard,12.4,39.6,14.5,8.8,10.0
+PA,Pennsylvania,42087,Mifflin,13.0,38.3,18.1,9.3,11.2
+MO,Missouri,29143,New Madrid,15.0,41.6,19.7,9.5,11.5
+IN,Indiana,18141,St. Joseph,12.5,37.1,17.5,7.3,11.3
+TX,Texas,48035,Bosque,16.4,36.7,18.1,10.4,10.4
+MS,Mississippi,28115,Pontotoc,13.1,43.2,16.8,7.6,10.0
+TX,Texas,48245,Jefferson,16.9,38.0,18.6,7.8,10.4
+KS,Kansas,20107,Linn,14.2,38.9,16.0,9.0,10.8
+KY,Kentucky,21055,Crittenden,15.4,40.9,17.3,10.0,11.2
+PA,Pennsylvania,42013,Blair,12.7,36.0,17.9,9.2,11.2
+TX,Texas,48279,Lamb,17.5,41.1,19.0,8.8,10.1
+MI,Michigan,26121,Muskegon,13.2,42.8,18.9,7.9,11.9
+PA,Pennsylvania,42065,Jefferson,12.6,35.7,17.4,9.3,11.0
+TX,Texas,48057,Calhoun,15.2,36.2,15.7,7.9,8.9
+IL,Illinois,17143,Peoria,12.0,35.0,16.9,6.7,10.3
+AR,Arkansas,05087,Madison,15.4,36.0,20.6,10.1,10.9
+VA,Virginia,51620,Franklin,18.3,46.5,18.8,8.3,11.8
+CA,California,06023,Humboldt,10.7,32.1,19.7,7.3,11.6
+LA,Louisiana,22125,West Feliciana,14.9,41.8,17.6,7.2,9.3
+MN,Minnesota,27131,Rice,9.9,33.9,15.6,6.2,9.7
+TN,Tennessee,47063,Hamblen,14.4,38.5,20.5,8.1,11.3
+WA,Washington,53039,Klickitat,12.7,32.9,16.2,8.7,11.9
+AZ,Arizona,04021,Pinal,14.0,38.4,18.5,8.1,11.0
+FL,Florida,12017,Citrus,15.2,33.8,15.1,12.0,9.6
+SC,South Carolina,45023,Chester,15.1,42.0,18.0,8.4,10.9
+VA,Virginia,51041,Chesterfield,12.4,37.8,15.7,5.7,10.0
+GA,Georgia,13149,Heard,13.5,41.3,18.5,8.3,11.0
+VA,Virginia,51187,Warren,13.2,38.4,18.3,7.5,10.5
+KS,Kansas,20085,Jackson,13.1,43.3,16.1,8.0,10.8
+KY,Kentucky,21133,Letcher,16.0,40.6,18.2,10.3,11.6
+NC,North Carolina,37121,Mitchell,12.9,34.2,15.7,9.0,9.9
+TX,Texas,48371,Pecos,16.5,42.3,17.9,7.3,8.9
+NM,New Mexico,35043,Sandoval,11.9,30.9,16.9,7.2,11.3
+KY,Kentucky,21235,Whitley,13.8,40.8,20.0,8.6,11.9
+TX,Texas,48107,Crosby,17.6,40.7,18.7,8.9,10.0
+NE,Nebraska,31065,Furnas,13.5,40.6,13.9,9.8,9.5
+KS,Kansas,20045,Douglas,9.1,34.8,18.9,5.3,10.8
+IL,Illinois,17177,Stephenson,13.9,41.5,16.6,8.8,10.5
+GA,Georgia,13269,Taylor,18.5,42.6,19.8,10.0,12.1
+LA,Louisiana,22113,Vermilion,14.5,39.2,20.1,8.2,10.4
+SD,South Dakota,46005,Beadle,12.2,34.8,14.4,9.3,9.7
+TX,Texas,48491,Williamson,10.4,30.1,15.3,5.3,9.0
+KS,Kansas,20187,Stanton,14.7,42.4,16.8,8.2,10.6
+OH,Ohio,39061,Hamilton,14.2,38.2,19.5,7.9,12.0
+SD,South Dakota,46109,Roberts,14.6,42.4,15.1,10.9,10.8
+MD,Maryland,24009,Calvert,11.0,34.4,15.1,6.0,10.6
+AR,Arkansas,05037,Cross,16.8,38.5,20.2,9.8,11.4
+NY,New York,36023,Cortland,9.9,31.7,17.7,6.8,11.2
+MN,Minnesota,27161,Waseca,10.4,40.9,16.1,7.0,10.1
+VA,Virginia,51027,Buchanan,17.8,44.3,21.0,10.8,11.6
+TN,Tennessee,47019,Carter,16.6,41.5,20.9,10.2,11.9
+NC,North Carolina,37069,Franklin,13.3,38.3,16.4,7.5,10.2
+GA,Georgia,13021,Bibb,15.7,48.1,18.5,7.9,11.6
+WA,Washington,53015,Cowlitz,11.7,39.3,18.7,7.3,12.8
+MS,Mississippi,28143,Tunica,19.8,50.2,20.3,8.7,12.3
+SC,South Carolina,45065,McCormick,18.2,36.5,13.7,10.2,9.6
+TX,Texas,48401,Rusk,13.8,39.5,18.0,7.4,9.9
+SD,South Dakota,46077,Kingsbury,10.8,33.8,12.3,8.8,9.0
+MO,Missouri,29221,Washington,13.3,39.4,19.4,9.1,11.1
+NE,Nebraska,31087,Hitchcock,13.5,42.9,14.1,9.9,9.5
+OR,Oregon,41005,Clackamas,9.5,29.0,15.8,6.6,10.5
+KS,Kansas,20139,Osage,13.1,40.1,15.9,8.3,10.5
+OK,Oklahoma,40077,Latimer,17.2,45.2,21.3,11.6,13.3
+MD,Maryland,24039,Somerset,14.6,42.1,19.5,8.3,12.5
+IN,Indiana,18139,Rush,13.1,41.3,17.8,8.3,11.0
+IA,Iowa,19073,Greene,13.0,41.0,14.1,8.5,9.7
+OH,Ohio,39013,Belmont,15.1,42.6,20.0,9.5,11.4
+TX,Texas,48481,Wharton,15.7,40.7,18.6,8.0,10.1
+IL,Illinois,17079,Jasper,11.8,35.0,15.5,7.7,9.9
+KY,Kentucky,21099,Hart,16.4,38.7,19.7,10.0,12.1
+TX,Texas,48051,Burleson,15.7,38.5,17.6,9.1,10.1
+IL,Illinois,17197,Will,10.9,36.7,15.0,5.4,9.3
+MI,Michigan,26025,Calhoun,12.5,39.0,18.2,7.7,11.8
+TN,Tennessee,47103,Lincoln,14.8,40.5,19.4,8.6,11.4
+KY,Kentucky,21143,Lyon,15.2,38.8,15.1,9.6,10.1
+CO,Colorado,08065,Lake,7.9,26.5,14.4,4.9,9.8
+MS,Mississippi,28085,Lincoln,16.0,43.1,18.0,8.6,10.5
+MO,Missouri,29087,Holt,14.2,39.1,18.4,10.3,10.9
+TX,Texas,48191,Hall,18.1,40.1,17.5,10.4,9.9
+IA,Iowa,19155,Pottawattamie,12.8,42.5,15.5,7.5,10.2
+WI,Wisconsin,55121,Trempealeau,11.2,39.3,15.7,7.2,10.5
+OH,Ohio,39083,Knox,11.8,34.3,19.1,7.2,10.7
+IN,Indiana,18163,Vanderburgh,11.9,38.8,17.6,7.3,11.2
+MT,Montana,30087,Rosebud,12.5,39.2,19.9,8.4,12.6
+OK,Oklahoma,40013,Bryan,14.1,40.8,19.9,9.2,12.7
+GA,Georgia,13135,Gwinnett,12.5,33.7,15.6,5.3,9.5
+IA,Iowa,19185,Wayne,13.8,38.7,16.1,9.3,10.5
+OH,Ohio,39039,Defiance,13.9,41.9,18.6,8.9,11.1
+SD,South Dakota,46013,Brown,9.1,35.3,12.8,6.9,8.9
+KY,Kentucky,21041,Carroll,15.0,40.5,19.1,9.0,11.5
+LA,Louisiana,22123,West Carroll,16.5,40.8,21.3,10.0,11.0
+CA,California,06073,San Diego,9.9,25.3,15.8,5.5,9.3
+IL,Illinois,17023,Clark,11.6,35.4,15.5,7.5,9.8
+VA,Virginia,51650,Hampton,14.4,41.6,18.0,6.2,10.9
+GA,Georgia,13011,Banks,12.9,37.0,19.8,7.9,11.1
+KS,Kansas,20193,Thomas,10.9,33.0,16.3,7.1,10.4
+CO,Colorado,08121,Washington,10.2,26.6,15.8,7.8,10.9
+PA,Pennsylvania,42085,Mercer,11.6,34.8,17.1,8.4,11.2
+AR,Arkansas,05047,Franklin,15.8,40.2,21.0,10.3,11.1
+KY,Kentucky,21237,Wolfe,20.2,45.1,22.0,13.1,13.1
+UT,Utah,49037,San Juan,15.1,37.0,20.7,8.3,13.3
+WV,West Virginia,54045,Logan,18.5,41.2,23.2,11.4,13.1
+ID,Idaho,16021,Boundary,12.6,31.0,15.6,8.8,11.0
+NH,New Hampshire,33019,Sullivan,11.5,32.4,16.4,8.4,11.9
+TX,Texas,48135,Ector,13.4,40.1,19.2,6.0,9.6
+OR,Oregon,41069,Wheeler,15.6,34.1,17.3,12.1,11.8
+KY,Kentucky,21011,Bath,13.6,38.4,17.6,8.5,11.1
+TX,Texas,48455,Trinity,16.9,38.6,17.1,10.5,10.1
+MS,Mississippi,28065,Jefferson Davis,20.2,43.3,16.3,10.3,10.9
+TX,Texas,48217,Hill,15.7,36.8,18.6,9.5,10.4
+ND,North Dakota,38061,Mountrail,11.8,40.2,15.8,7.2,11.4
+CO,Colorado,08107,Routt,8.1,25.2,14.7,5.8,10.5
+PA,Pennsylvania,42115,Susquehanna,11.4,32.9,14.6,8.4,10.0
+MS,Mississippi,28149,Warren,15.7,41.8,16.3,8.0,10.5
+WY,Wyoming,56043,Washakie,12.3,38.8,15.8,8.5,10.7
+TX,Texas,48021,Bastrop,13.9,40.1,17.0,7.5,9.5
+OH,Ohio,39113,Montgomery,14.2,41.0,19.9,8.3,11.1
+CA,California,06079,San Luis Obispo,9.6,26.6,16.6,6.5,10.2
+AL,Alabama,01007,Bibb,15.1,41.4,20.2,8.8,10.7
+NE,Nebraska,31141,Platte,11.3,36.0,14.1,7.3,9.1
+MN,Minnesota,27097,Morrison,11.4,39.9,15.2,8.1,10.0
+WA,Washington,53025,Grant,11.8,41.4,18.5,6.9,12.2
+SD,South Dakota,46055,Haakon,11.8,34.9,12.9,9.6,9.4
+MI,Michigan,26035,Clare,14.3,42.7,17.5,9.9,11.8
+MO,Missouri,29023,Butler,13.6,41.1,19.4,9.4,11.1
+CO,Colorado,08043,Fremont,11.2,29.3,16.1,8.1,10.7
+IA,Iowa,19121,Madison,10.4,38.8,12.8,6.4,9.2
+KY,Kentucky,21215,Spencer,12.8,37.9,16.6,7.6,11.0
+GA,Georgia,13237,Putnam,16.3,41.7,16.4,9.7,10.7
+WV,West Virginia,54011,Cabell,15.2,40.3,23.4,9.1,13.0
+OK,Oklahoma,40047,Garfield,12.7,41.8,19.1,8.3,11.9
+GA,Georgia,13101,Echols,13.2,41.9,18.1,6.9,10.3
+OK,Oklahoma,40149,Washita,14.0,40.7,18.6,9.1,12.0
+GA,Georgia,13087,Decatur,16.2,39.8,18.5,8.5,11.3
+CA,California,06109,Tuolumne,11.9,30.4,15.7,8.4,10.5
+AK,Alaska,02122,Kenai Peninsula,9.7,32.5,14.3,7.7,10.0
+IL,Illinois,17113,McLean,10.0,34.0,17.7,6.0,10.1
+NE,Nebraska,31077,Greeley,12.2,37.1,13.5,8.7,9.1
+KS,Kansas,20065,Graham,14.8,38.5,14.0,9.8,10.3
+AR,Arkansas,05111,Poinsett,16.6,40.6,22.5,10.5,12.1
+TX,Texas,48337,Montague,13.9,37.2,17.4,8.8,9.9
+WA,Washington,53059,Skamania,11.9,36.5,16.1,8.2,11.7
+NC,North Carolina,37163,Sampson,15.7,38.3,17.1,8.9,10.6
+AL,Alabama,01071,Jackson,15.6,38.9,20.2,10.3,10.9
+NM,New Mexico,35015,Eddy,12.6,39.1,17.8,7.0,10.9
+OH,Ohio,39049,Franklin,11.8,36.1,18.0,6.4,10.4
+VA,Virginia,51093,Isle of Wight,14.7,39.3,16.3,7.6,10.4
+IL,Illinois,17123,Marshall,13.3,36.5,16.8,9.0,10.3
+TN,Tennessee,47153,Sequatchie,16.5,39.1,21.9,10.3,12.1
+NY,New York,36087,Rockland,11.6,31.4,15.8,6.6,10.4
+MO,Missouri,29155,Pemiscot,16.5,43.5,20.4,9.7,12.0
+ND,North Dakota,38027,Eddy,12.8,39.3,14.7,9.3,11.0
+MS,Mississippi,28021,Claiborne,19.6,49.2,19.0,8.9,11.9
+GA,Georgia,13171,Lamar,13.3,40.9,18.7,7.3,11.1
+KY,Kentucky,21163,Meade,12.6,38.2,17.3,7.4,10.9
+MT,Montana,30053,Lincoln,12.5,30.7,16.4,9.7,11.1
+WV,West Virginia,54031,Hardy,18.1,43.0,20.9,10.9,12.2
+OH,Ohio,39019,Carroll,16.1,40.8,20.1,10.7,11.2
+IN,Indiana,18047,Franklin,11.8,37.9,16.1,8.0,10.6
+NC,North Carolina,37113,Macon,14.1,31.0,14.2,10.4,9.5
+KY,Kentucky,21079,Garrard,15.6,40.2,17.9,9.7,11.6
+OR,Oregon,41059,Umatilla,11.7,37.3,19.5,7.7,11.4
+GA,Georgia,13207,Monroe,13.1,37.6,16.6,7.7,10.4
+IL,Illinois,17157,Randolph,12.8,37.3,16.6,8.2,10.0
+VA,Virginia,51195,Wise,15.3,41.5,20.0,9.1,11.0
+WV,West Virginia,54075,Pocahontas,19.5,44.1,20.8,12.4,11.9
+PA,Pennsylvania,42051,Fayette,13.2,34.7,17.9,9.0,11.3
+VT,Vermont,50017,Orange,8.6,26.8,14.5,7.0,11.9
+MO,Missouri,29199,Scotland,13.2,38.6,19.3,9.6,10.9
+NM,New Mexico,35023,Hidalgo,15.6,34.1,16.6,9.0,10.6
+VA,Virginia,51820,Waynesboro,13.3,37.7,18.0,7.3,10.5
+NE,Nebraska,31013,Box Butte,12.2,40.1,14.2,7.9,9.3
+TX,Texas,48179,Gray,15.1,40.4,19.4,8.5,10.0
+OH,Ohio,39103,Medina,13.3,36.7,16.9,8.4,10.5
+MI,Michigan,26143,Roscommon,15.3,35.3,15.6,11.2,11.3
+GA,Georgia,13077,Coweta,11.1,44.4,15.9,6.1,9.9
+NV,Nevada,32019,Lyon,12.2,36.0,17.0,8.8,11.2
+LA,Louisiana,22103,St. Tammany,13.4,35.4,18.5,7.8,9.8
+OH,Ohio,39125,Paulding,14.7,39.5,20.1,9.5,11.5
+MD,Maryland,24019,Dorchester,15.4,41.4,17.1,8.7,12.1
+MD,Maryland,24029,Kent,12.8,37.7,14.1,8.6,10.8
+ID,Idaho,16073,Owyhee,12.5,34.4,16.6,8.1,10.9
+AR,Arkansas,05101,Newton,16.7,39.2,19.6,11.3,11.0
+GA,Georgia,13289,Twiggs,17.6,42.2,16.9,9.4,11.0
+KS,Kansas,20109,Logan,13.6,38.7,16.3,9.1,10.8
+TX,Texas,48281,Lampasas,15.2,38.6,18.1,8.6,10.1
+MS,Mississippi,28129,Smith,16.6,41.7,17.9,9.8,10.4
+WV,West Virginia,54001,Barbour,16.1,40.2,21.9,9.7,12.3
+IA,Iowa,19009,Audubon,13.3,41.1,14.7,8.7,9.9
+SC,South Carolina,45001,Abbeville,15.2,38.4,16.6,8.6,10.2
+UT,Utah,49011,Davis,9.0,30.1,16.3,4.5,10.8
+IL,Illinois,17167,Sangamon,11.5,37.9,16.3,6.7,10.3
+IL,Illinois,17133,Monroe,10.2,33.2,14.2,6.6,9.5
+TX,Texas,48255,Karnes,14.6,40.0,18.4,7.1,9.2
+TN,Tennessee,47083,Houston,14.5,37.7,20.2,8.8,11.6
+HI,Hawaii,15001,Hawaii,11.9,25.6,14.5,7.4,10.5
+NC,North Carolina,37027,Caldwell,13.1,35.2,16.7,8.6,10.2
+MS,Mississippi,28035,Forrest,13.1,41.7,17.4,6.8,10.4
+KS,Kansas,20075,Hamilton,12.5,40.0,15.8,6.8,10.1
+ND,North Dakota,38091,Steele,11.5,36.2,13.1,8.6,10.0
+FL,Florida,12105,Polk,14.6,40.9,18.3,8.6,10.2
+CO,Colorado,08019,Clear Creek,8.5,25.9,13.9,6.3,10.2
+VA,Virginia,51115,Mathews,15.7,33.8,14.7,9.7,9.8
+TN,Tennessee,47147,Robertson,12.7,38.0,20.1,7.0,11.6
+NE,Nebraska,31057,Dundy,12.9,40.3,13.7,8.9,9.5
+MI,Michigan,26089,Leelanau,11.9,31.3,12.0,8.9,10.1
+OH,Ohio,39159,Union,9.3,37.8,16.6,5.5,10.1
+OR,Oregon,41049,Morrow,13.5,37.0,19.9,8.3,11.6
+LA,Louisiana,22039,Evangeline,17.4,45.9,23.7,9.9,11.6
+IL,Illinois,17103,Lee,13.3,37.6,16.8,8.4,10.2
+CA,California,06045,Mendocino,12.6,29.0,16.5,8.3,10.7
+GA,Georgia,13199,Meriwether,16.8,40.7,18.7,9.0,11.6
+TN,Tennessee,47039,Decatur,17.5,41.7,20.6,10.8,11.8
+AR,Arkansas,05001,Arkansas,17.2,40.9,20.9,10.0,11.5
+IA,Iowa,19043,Clayton,13.3,40.6,14.1,8.7,9.5
+MO,Missouri,29049,Clinton,11.3,38.0,17.8,7.7,10.3
+KY,Kentucky,21173,Montgomery,14.1,42.7,19.2,8.6,11.8
+IN,Indiana,18101,Martin,13.9,39.5,18.8,9.5,11.4
+VA,Virginia,51610,Falls Church,9.8,30.8,13.2,4.9,8.9
+TX,Texas,48209,Hays,10.9,33.4,18.2,5.5,9.4
+NC,North Carolina,37197,Yadkin,13.7,36.0,16.8,9.5,10.3
+WV,West Virginia,54109,Wyoming,19.3,46.6,23.2,11.8,12.9
+IL,Illinois,17041,Douglas,11.9,36.4,17.7,7.6,10.3
+GA,Georgia,13259,Stewart,15.4,42.4,18.6,7.5,10.1
+TX,Texas,48319,Mason,15.1,35.0,15.2,9.9,9.3
+OK,Oklahoma,40139,Texas,14.5,41.0,18.5,7.7,11.3
+KS,Kansas,20099,Labette,13.8,43.1,16.7,8.4,10.8
+MN,Minnesota,27049,Goodhue,10.4,36.4,14.5,6.8,9.8
+FL,Florida,12043,Glades,17.5,38.9,18.6,12.6,10.2
+AR,Arkansas,05023,Cleburne,16.0,35.9,18.5,11.0,10.8
+VA,Virginia,51163,Rockbridge,14.4,31.3,16.6,9.1,10.1
+MS,Mississippi,28139,Tippah,14.3,41.7,18.0,8.6,10.4
+SC,South Carolina,45031,Darlington,15.2,41.2,17.7,7.7,10.8
+LA,Louisiana,22061,Lincoln,12.6,38.1,23.6,6.6,11.3
+VA,Virginia,51049,Cumberland,16.1,38.3,17.4,8.4,10.9
+AR,Arkansas,05067,Jackson,16.1,40.6,22.2,9.5,11.6
+KY,Kentucky,21047,Christian,12.6,39.5,20.0,6.9,11.5
+PA,Pennsylvania,42021,Cambria,12.6,36.6,16.9,9.1,10.7
+TX,Texas,48079,Cochran,19.2,43.3,21.2,9.6,10.7
+TX,Texas,48145,Falls,16.8,42.3,19.8,8.9,10.9
+NC,North Carolina,37133,Onslow,8.5,29.3,17.4,4.9,9.7
+FL,Florida,12069,Lake,14.9,34.2,16.3,9.7,10.1
+IN,Indiana,18111,Newton,13.7,41.6,18.1,8.8,11.2
+ID,Idaho,16001,Ada,8.7,28.8,15.2,5.7,10.0
+KS,Kansas,20157,Republic,14.2,38.3,14.7,9.8,10.4
+GA,Georgia,13141,Hancock,21.1,47.1,17.9,10.5,11.5
+ME,Maine,23005,Cumberland,9.1,29.5,15.3,7.2,11.7
+IA,Iowa,19065,Fayette,13.4,38.9,15.6,8.7,10.0
+IA,Iowa,19091,Humboldt,13.3,43.2,14.9,8.3,9.9
+MO,Missouri,29133,Mississippi,16.3,44.4,21.5,10.1,11.9
+TX,Texas,48115,Dawson,16.3,41.9,20.0,7.9,9.8
+CA,California,06015,Del Norte,13.5,33.9,19.6,9.0,11.6
+KY,Kentucky,21109,Jackson,17.2,42.5,20.5,11.1,12.4
+VA,Virginia,51730,Petersburg,18.8,46.2,18.9,7.2,12.1
+TN,Tennessee,47167,Tipton,13.8,39.7,20.3,7.3,11.7
+TX,Texas,48085,Collin,9.9,29.2,13.5,4.7,8.5
+NY,New York,36031,Essex,11.4,35.9,15.6,8.6,10.8
+MO,Missouri,29125,Maries,13.9,38.7,19.2,9.9,11.2
+IN,Indiana,18155,Switzerland,13.6,39.8,17.8,8.8,10.8
+NE,Nebraska,31185,York,10.5,38.3,12.9,7.4,9.2
+NM,New Mexico,35003,Catron,19.0,32.2,15.7,14.4,11.2
+PA,Pennsylvania,42105,Potter,13.2,38.1,16.4,9.4,10.5
+AL,Alabama,01097,Mobile,15.4,42.1,19.5,8.7,10.9
+GA,Georgia,13277,Tift,14.9,41.6,18.7,7.8,11.0
+IN,Indiana,18027,Daviess,13.1,38.0,19.8,8.8,11.7
+ID,Idaho,16009,Benewah,13.0,34.3,16.5,9.1,11.5
+KY,Kentucky,21017,Bourbon,15.5,40.6,17.2,9.4,11.2
+NH,New Hampshire,33009,Grafton,9.6,28.4,15.7,7.4,11.5
+ID,Idaho,16055,Kootenai,9.9,34.4,15.0,7.0,11.2
+IA,Iowa,19129,Mills,12.2,40.9,14.6,7.5,9.6
+TX,Texas,48381,Randall,11.0,33.4,17.8,6.2,9.5
+IL,Illinois,17187,Warren,13.0,36.9,17.7,8.1,10.4
+MO,Missouri,29063,DeKalb,11.6,42.3,17.2,8.0,10.0
+AL,Alabama,01127,Walker,15.8,43.1,20.6,10.1,11.0
+VA,Virginia,51085,Hanover,12.7,38.1,16.7,6.8,10.1
+MO,Missouri,29229,Wright,14.8,41.1,19.3,10.3,11.2
+IL,Illinois,17087,Johnson,12.3,36.0,16.1,7.8,9.6
+NC,North Carolina,37139,Pasquotank,13.0,35.3,16.6,7.1,10.3
+SD,South Dakota,46069,Hyde,10.5,34.4,13.7,8.4,9.9
+KY,Kentucky,21061,Edmonson,15.6,42.9,18.3,10.0,11.3
+CO,Colorado,08099,Prowers,11.9,30.8,19.1,7.6,11.8
+AL,Alabama,01037,Coosa,18.1,42.9,18.0,10.5,10.6
+KY,Kentucky,21151,Madison,11.3,34.5,17.7,6.8,11.1
+WI,Wisconsin,55125,Vilas,13.7,35.2,14.6,10.2,10.8
+IA,Iowa,19163,Scott,11.1,39.1,14.2,6.6,9.8
+TX,Texas,48273,Kleberg,14.6,38.8,19.8,6.6,9.5
+IN,Indiana,18013,Brown,13.9,37.4,15.8,9.0,10.8
+CO,Colorado,08073,Lincoln,10.3,30.1,16.6,7.4,10.7
+WA,Washington,53045,Mason,11.9,37.6,16.9,8.2,11.9
+MT,Montana,30023,Deer Lodge,11.1,32.8,15.4,8.5,10.8
+SD,South Dakota,46025,Clark,11.0,37.4,12.7,8.8,9.2
+LA,Louisiana,22083,Richland,17.4,43.1,21.4,9.4,11.2
+MA,Massachusetts,25013,Hampden,12.7,35.4,19.7,8.1,12.9
+AR,Arkansas,05077,Lee,20.0,44.9,21.3,10.3,11.6
+OH,Ohio,39031,Coshocton,15.3,40.3,19.9,10.1,11.5
+NE,Nebraska,31175,Valley,12.6,40.0,13.0,9.4,9.0
+MN,Minnesota,27169,Winona,9.4,32.2,16.0,6.4,10.0
+IN,Indiana,18017,Cass,14.3,40.2,17.8,9.1,11.3
+WI,Wisconsin,55067,Langlade,12.8,39.9,15.5,9.2,11.2
+OK,Oklahoma,40119,Payne,10.0,34.8,21.9,6.5,12.6
+IA,Iowa,19193,Woodbury,12.4,38.0,16.0,6.7,10.0
+GA,Georgia,13053,Chattahoochee,7.5,38.1,21.8,3.7,10.0
+KS,Kansas,20163,Rooks,11.8,37.6,15.0,7.9,10.3
+AK,Alaska,02282,Yakutat,13.2,33.2,16.1,9.5,10.9
+MO,Missouri,29163,Pike,13.5,43.3,18.5,9.2,10.4
+OK,Oklahoma,40021,Cherokee,15.4,42.7,21.3,9.5,13.5
+ND,North Dakota,38041,Hettinger,11.5,36.7,14.8,8.6,10.9
+MT,Montana,30011,Carter,11.9,33.4,15.7,9.5,10.8
+TX,Texas,48127,Dimmit,23.7,49.0,20.8,10.9,10.2
+FL,Florida,12011,Broward,14.1,31.9,16.2,7.9,9.7
+VA,Virginia,51139,Page,14.5,40.4,17.8,9.0,10.5
+MT,Montana,30095,Stillwater,9.7,32.6,13.9,7.2,10.0
+TX,Texas,48415,Scurry,14.6,38.7,19.0,7.6,9.9
+NC,North Carolina,37099,Jackson,11.4,30.6,17.6,7.7,10.3
+KS,Kansas,20129,Morton,14.2,38.4,15.5,8.6,10.4
+MI,Michigan,26039,Crawford,14.2,38.2,17.3,10.4,11.9
+WY,Wyoming,56017,Hot Springs,14.0,38.8,15.0,10.0,10.7
+IN,Indiana,18081,Johnson,11.9,42.3,16.7,6.7,10.9
+TX,Texas,48307,McCulloch,16.6,38.7,17.9,9.7,10.0
+TN,Tennessee,47177,Warren,15.9,39.2,22.5,9.5,12.3
+MN,Minnesota,27105,Nobles,13.1,40.1,16.3,8.0,10.0
+OK,Oklahoma,40085,Love,14.5,43.2,18.1,9.1,11.8
+NJ,New Jersey,34009,Cape May,12.1,31.4,15.0,9.0,9.8
+VT,Vermont,50027,Windsor,8.6,25.6,13.2,7.1,11.4
+NV,Nevada,32009,Esmeralda,15.9,34.8,15.6,11.9,11.1
+SD,South Dakota,46089,McPherson,12.4,37.1,11.9,10.5,9.1
+MI,Michigan,26069,Iosco,15.3,37.9,16.2,10.8,11.5
+WI,Wisconsin,55019,Clark,11.3,42.9,17.1,8.0,11.3
+SD,South Dakota,46047,Fall River,14.4,36.7,13.0,10.9,9.9
+TX,Texas,48391,Refugio,18.7,40.6,16.9,9.8,9.5
+MO,Missouri,29093,Iron,14.7,40.0,18.1,10.4,11.0
+GA,Georgia,13043,Candler,16.3,44.0,19.5,9.6,11.5
+MA,Massachusetts,25023,Plymouth,10.1,30.4,16.6,7.6,11.7
+VA,Virginia,51059,Fairfax,10.7,27.2,13.0,4.9,8.3
+MS,Mississippi,28163,Yazoo,17.1,45.6,18.6,8.1,10.6
+OK,Oklahoma,40055,Greer,14.0,41.2,19.6,9.0,11.7
+CO,Colorado,08035,Douglas,6.9,21.4,13.5,4.6,10.3
+KY,Kentucky,21207,Russell,17.6,40.1,20.1,11.5,12.5
+CT,Connecticut,09120,Greater Bridgeport,9.9,28.3,15.7,5.9,11.2
+VA,Virginia,51125,Nelson,15.6,35.0,15.8,9.2,10.3
+VA,Virginia,51019,Bedford,12.8,34.8,16.6,7.5,10.0
+KS,Kansas,20207,Woodson,14.8,38.6,16.5,10.0,10.9
+TX,Texas,48329,Midland,11.2,38.3,16.8,5.4,9.1
+OR,Oregon,41029,Jackson,12.0,35.5,19.4,8.4,11.9
+TX,Texas,48263,Kent,14.4,33.7,15.7,9.2,9.5
+NE,Nebraska,31111,Lincoln,14.5,39.6,14.9,9.9,10.0
+WV,West Virginia,54051,Marshall,16.3,42.5,20.0,10.2,12.2
+WI,Wisconsin,55063,La Crosse,9.3,33.1,16.3,6.3,10.7
+TX,Texas,48445,Terry,17.6,42.2,20.1,8.7,10.1
+AL,Alabama,01101,Montgomery,17.1,44.2,19.3,7.8,11.4
+KY,Kentucky,21117,Kenton,11.7,34.7,16.1,6.9,10.6
+MO,Missouri,29029,Camden,14.4,34.2,16.0,10.2,10.3
+TX,Texas,48089,Colorado,15.8,38.9,17.1,9.0,9.8
+AK,Alaska,02013,Aleutians East,12.8,31.7,13.2,6.0,8.0
+CA,California,06025,Imperial,15.4,38.0,18.1,6.9,10.2
+IL,Illinois,17153,Pulaski,17.2,42.6,18.0,9.5,11.2
+OH,Ohio,39095,Lucas,14.5,42.2,20.6,8.6,11.5
+NJ,New Jersey,34029,Ocean,10.9,32.5,15.3,8.2,9.5
+NC,North Carolina,37191,Wayne,13.9,38.6,17.1,7.6,10.4
+NE,Nebraska,31121,Merrick,12.1,39.9,13.6,8.4,9.5
+TN,Tennessee,47049,Fentress,17.1,40.3,21.4,10.5,12.1
+MS,Mississippi,28059,Jackson,13.2,38.4,15.9,7.4,9.7
+OK,Oklahoma,40065,Jackson,13.6,42.0,18.7,7.9,11.5
+NM,New Mexico,35029,Luna,17.6,37.8,19.1,10.2,11.4
+MI,Michigan,26135,Oscoda,15.2,37.3,16.9,11.4,11.8
+MS,Mississippi,28099,Neshoba,16.7,42.0,19.7,9.6,11.2
+MT,Montana,30075,Powder River,12.1,32.8,16.4,9.5,11.2
+WI,Wisconsin,55129,Washburn,12.6,35.4,15.3,8.9,11.1
+TX,Texas,48327,Menard,18.1,37.2,14.8,11.3,9.2
+AR,Arkansas,05131,Sebastian,15.1,35.7,20.2,9.3,11.5
+WI,Wisconsin,55029,Door,12.6,36.7,14.4,9.2,10.7
+VA,Virginia,51540,Charlottesville,11.1,32.8,20.1,5.7,10.9
+VA,Virginia,51775,Salem,11.6,33.6,16.9,6.4,10.0
+IA,Iowa,19001,Adair,12.9,41.6,14.3,8.3,9.6
+AR,Arkansas,05141,Van Buren,18.4,37.0,20.1,12.5,11.3
+FL,Florida,12019,Clay,11.5,35.7,17.0,7.0,9.6
+ME,Maine,23019,Penobscot,10.6,38.4,18.0,7.7,13.5
+SD,South Dakota,46097,Miner,11.4,35.5,12.7,9.2,9.1
+TX,Texas,48351,Newton,18.7,42.1,20.8,11.3,11.2
+ME,Maine,23015,Lincoln,11.0,31.7,14.7,9.5,11.6
+GA,Georgia,13107,Emanuel,15.1,42.6,20.0,8.2,11.5
+AL,Alabama,01033,Colbert,14.6,40.6,18.5,8.9,10.4
+KY,Kentucky,21087,Green,17.3,42.4,19.2,11.0,11.7
+ID,Idaho,16065,Madison,5.1,29.0,25.7,3.4,12.2
+FL,Florida,12097,Osceola,13.4,31.3,17.1,6.6,9.3
+IN,Indiana,18037,Dubois,12.5,38.1,17.1,7.9,10.6
+GA,Georgia,13231,Pike,11.3,34.7,16.6,7.0,10.2
+NY,New York,36079,Putnam,10.2,30.5,14.6,6.5,10.0
+IA,Iowa,19099,Jasper,11.1,39.0,14.3,7.0,9.6
+NJ,New Jersey,34019,Hunterdon,9.8,26.8,12.9,7.3,9.3
+WV,West Virginia,54065,Morgan,15.7,38.9,18.3,9.8,11.5
+SD,South Dakota,46137,Ziebach,15.1,44.2,20.6,9.3,12.9
+MI,Michigan,26059,Hillsdale,12.4,36.6,17.6,8.5,11.3
+MI,Michigan,26005,Allegan,11.0,31.8,16.7,7.3,11.1
+GA,Georgia,13151,Henry,12.8,39.6,16.3,5.4,10.8
+SC,South Carolina,45039,Fairfield,19.6,41.0,18.2,9.6,11.5
+PA,Pennsylvania,42061,Huntingdon,11.5,35.0,17.1,8.1,10.4
+AR,Arkansas,05031,Craighead,12.7,36.9,21.3,7.9,11.2
+OR,Oregon,41019,Douglas,13.0,34.6,19.3,9.3,11.8
+NC,North Carolina,37177,Tyrrell,16.2,37.0,15.1,9.5,10.0
+OH,Ohio,39167,Washington,15.0,44.1,19.0,9.6,10.8
+MN,Minnesota,27003,Anoka,9.9,36.4,14.5,5.9,9.8
+NY,New York,36001,Albany,9.1,32.2,15.6,5.7,10.3
+NV,Nevada,32031,Washoe,10.8,29.6,16.4,6.9,10.9
+WY,Wyoming,56013,Fremont,12.1,37.7,16.1,7.8,10.9
+FL,Florida,12035,Flagler,14.5,33.1,15.0,10.5,9.3
+NC,North Carolina,37019,Brunswick,14.2,31.1,13.9,9.9,9.8
+KY,Kentucky,21181,Nicholas,14.7,40.7,18.9,9.2,11.5
+GA,Georgia,13165,Jenkins,17.4,44.1,20.5,9.2,11.6
+ID,Idaho,16047,Gooding,12.6,36.9,17.4,8.2,11.2
+NE,Nebraska,31005,Arthur,11.7,38.3,13.9,8.7,9.4
+SC,South Carolina,45009,Bamberg,18.0,42.9,17.5,9.0,11.2
+MO,Missouri,29107,Lafayette,12.0,38.8,18.0,8.3,10.7
+TX,Texas,48353,Nolan,16.7,41.3,19.4,9.0,10.2
+TN,Tennessee,47113,Madison,15.2,38.7,19.7,7.7,11.7
+KS,Kansas,20123,Mitchell,13.0,39.1,16.2,8.8,10.9
+TX,Texas,48041,Brazos,9.7,32.8,19.0,5.0,9.5
+TX,Texas,48149,Fayette,14.6,35.1,15.5,8.9,9.2
+VA,Virginia,51171,Shenandoah,14.7,37.9,17.6,8.8,10.5
+IA,Iowa,19035,Cherokee,13.5,40.1,14.2,8.7,9.6
+NE,Nebraska,31047,Dawson,13.6,41.1,14.8,8.2,9.2
+ND,North Dakota,38105,Williams,8.8,37.7,15.8,5.5,10.6
+FL,Florida,12077,Liberty,13.6,41.0,19.9,8.7,10.2
+LA,Louisiana,22031,De Soto,16.3,40.2,19.6,8.8,10.9
+MO,Missouri,29187,St. Francois,12.2,40.0,18.6,8.0,10.5
+MI,Michigan,26105,Mason,12.4,38.9,15.4,8.7,11.0
+NE,Nebraska,31165,Sioux,16.2,39.7,14.0,12.4,9.6
+MD,Maryland,24510,Baltimore,14.3,38.1,19.4,6.2,12.3
+WV,West Virginia,54095,Tyler,17.0,41.7,19.9,10.4,12.1
+WI,Wisconsin,55091,Pepin,11.7,39.3,15.7,8.4,10.8
+MN,Minnesota,27041,Douglas,12.0,38.0,14.9,8.4,10.2
+IL,Illinois,17093,Kendall,9.5,37.0,14.7,4.8,9.3
+TN,Tennessee,47077,Henderson,16.0,43.0,20.9,9.2,11.7
+MA,Massachusetts,25003,Berkshire,10.9,28.6,17.2,8.6,11.5
+SC,South Carolina,45073,Oconee,14.3,32.1,15.8,9.4,9.6
+GA,Georgia,13315,Wilcox,15.3,41.0,17.3,8.8,10.2
+KS,Kansas,20035,Cowley,13.1,41.1,17.5,8.2,11.1
+AL,Alabama,01063,Greene,24.9,50.4,20.3,11.5,12.4
+TX,Texas,48301,Loving,12.8,35.7,16.1,6.7,7.7
+OH,Ohio,39023,Clark,15.0,41.5,19.7,9.6,11.5
+MS,Mississippi,28003,Alcorn,14.8,42.4,16.8,9.2,10.2
+MN,Minnesota,27085,McLeod,10.9,40.2,15.6,7.4,10.3
+PA,Pennsylvania,42003,Allegheny,11.0,31.7,15.6,7.1,10.5
+NC,North Carolina,37085,Harnett,12.2,39.5,17.5,6.8,10.4
+TN,Tennessee,47141,Putnam,11.9,36.8,20.9,7.0,11.7
+IN,Indiana,18091,LaPorte,14.0,39.7,18.0,8.4,10.9
+MO,Missouri,29117,Livingston,12.0,38.3,18.0,8.2,10.7
+NH,New Hampshire,33001,Belknap,11.0,30.9,16.3,8.2,11.6
+WI,Wisconsin,55115,Shawano,12.3,45.6,16.0,8.6,10.7
+FL,Florida,12031,Duval,12.7,33.0,18.1,6.9,10.0
+NC,North Carolina,37013,Beaufort,15.7,38.4,16.2,9.6,10.7
+NY,New York,36039,Greene,10.9,32.2,15.8,7.7,10.6
+IL,Illinois,17033,Crawford,12.0,36.8,16.9,7.6,10.2
+MI,Michigan,26049,Genesee,12.5,39.0,17.2,7.3,11.5
+VA,Virginia,51033,Caroline,14.6,42.3,17.8,7.3,11.0
+TX,Texas,48067,Cass,15.9,38.3,19.2,9.4,10.8
+OH,Ohio,39137,Putnam,12.5,40.1,17.4,8.0,10.4
+IN,Indiana,18009,Blackford,14.7,37.7,17.9,10.1,11.3
+LA,Louisiana,22053,Jefferson Davis,13.9,42.4,20.2,8.1,10.6
+WY,Wyoming,56007,Carbon,11.6,36.2,15.5,7.6,10.2
+SD,South Dakota,46127,Union,9.6,32.8,12.1,7.3,8.9
+IL,Illinois,17007,Boone,12.4,39.5,17.2,7.1,10.2
+WA,Washington,53075,Whitman,8.1,26.7,21.5,4.9,12.7
+MO,Missouri,29103,Knox,14.0,38.0,19.7,10.2,11.2
+NC,North Carolina,37179,Union,10.8,31.7,14.4,6.2,9.3
+IL,Illinois,17119,Madison,10.9,35.3,16.0,6.7,10.1
+NM,New Mexico,35009,Curry,10.6,34.0,17.9,6.5,10.9
+KY,Kentucky,21057,Cumberland,17.9,43.2,18.4,11.6,11.7
+NE,Nebraska,31093,Howard,11.5,37.5,13.2,8.1,9.0
+SD,South Dakota,46033,Custer,13.0,38.5,11.0,10.2,9.1
+TX,Texas,48037,Bowie,14.6,40.8,18.8,8.1,10.3
+MA,Massachusetts,25005,Bristol,11.3,33.1,17.2,7.9,12.3
+AR,Arkansas,05085,Lonoke,13.1,38.4,19.9,7.8,10.9
+MI,Michigan,26103,Marquette,10.3,30.7,17.6,7.4,11.3
+WA,Washington,53041,Lewis,11.9,40.5,17.5,7.7,12.3
+MN,Minnesota,27075,Lake,12.6,35.0,14.0,8.9,9.9
+PA,Pennsylvania,42067,Juniata,12.3,36.0,17.1,8.8,10.8
+SC,South Carolina,45079,Richland,11.9,32.7,17.5,5.4,10.7
+NC,North Carolina,37127,Nash,14.6,42.0,16.5,7.9,10.6
+VA,Virginia,51043,Clarke,12.9,33.8,15.5,7.5,9.7
+OK,Oklahoma,40025,Cimarron,13.9,38.3,15.4,9.1,10.7
+MO,Missouri,29001,Adair,10.2,36.7,19.2,7.2,10.7
+NC,North Carolina,37161,Rutherford,14.4,36.9,17.7,9.4,10.6
+SC,South Carolina,45005,Allendale,19.9,44.3,17.8,8.9,11.3
+KY,Kentucky,21115,Johnson,16.3,42.5,20.2,10.3,12.2
+TX,Texas,48373,Polk,17.3,41.1,18.8,8.7,10.0
+MO,Missouri,29043,Christian,10.8,37.0,18.0,7.2,10.3
+TX,Texas,48109,Culberson,20.3,42.7,18.0,9.6,9.7
+IA,Iowa,19147,Palo Alto,12.2,40.8,14.0,7.7,9.7
+NV,Nevada,32001,Churchill,11.2,33.3,17.0,7.6,11.0
+AL,Alabama,01023,Choctaw,20.3,46.0,19.3,11.1,11.3
+MS,Mississippi,28049,Hinds,17.5,46.3,18.4,7.6,11.7
+MO,Missouri,29039,Cedar,15.4,41.5,19.3,11.4,11.2
+IN,Indiana,18057,Hamilton,9.1,28.5,13.2,5.2,9.7
+AK,Alaska,02063,Chugach,9.2,31.0,14.2,6.4,9.9
+MO,Missouri,29203,Shannon,15.2,41.8,19.6,10.9,11.4
+AR,Arkansas,05127,Scott,16.7,38.3,20.0,11.1,11.1
+KY,Kentucky,21199,Pulaski,15.8,39.5,18.8,10.0,11.6
+KS,Kansas,20177,Shawnee,13.0,39.4,15.5,6.8,11.4
+LA,Louisiana,22051,Jefferson,15.0,39.7,19.0,7.9,10.4
+FL,Florida,12129,Wakulla,12.0,38.0,18.4,7.4,9.8
+TN,Tennessee,47163,Sullivan,15.2,40.7,19.4,8.8,11.4
+VA,Virginia,51079,Greene,13.0,37.1,17.5,7.3,10.3
+NE,Nebraska,31029,Chase,13.0,38.2,14.1,8.9,9.5
+NM,New Mexico,35001,Bernalillo,10.3,27.7,15.8,6.5,10.4
+WV,West Virginia,54061,Monongalia,10.9,34.2,21.1,6.2,12.1
+WI,Wisconsin,55135,Waupaca,11.0,36.8,15.7,7.7,10.5
+VA,Virginia,51790,Staunton,13.6,39.5,18.3,7.8,10.8
+TX,Texas,48395,Robertson,15.4,37.7,17.6,8.3,10.0
+KY,Kentucky,21027,Breckinridge,17.4,40.4,19.3,10.8,11.7
+TX,Texas,48407,San Jacinto,16.1,37.9,18.2,9.6,10.2
+NE,Nebraska,31123,Morrill,12.6,38.6,13.2,8.8,9.1
+ND,North Dakota,38077,Richland,10.3,39.8,14.4,7.4,10.6
+VA,Virginia,51700,Newport News,13.1,39.6,19.1,5.9,11.1
+CT,Connecticut,09160,Northwest Hills,10.7,30.4,14.9,7.5,11.7
+ND,North Dakota,38043,Kidder,12.1,37.3,14.1,8.8,10.3
+WI,Wisconsin,55045,Green,10.7,40.4,15.6,7.5,10.8
+GA,Georgia,13117,Forsyth,9.3,32.2,13.1,5.0,8.6
+ID,Idaho,16037,Custer,13.0,33.1,13.8,9.7,10.5
+MN,Minnesota,27113,Pennington,10.8,30.6,15.2,7.1,10.0
+ID,Idaho,16085,Valley,13.8,34.6,15.4,9.9,11.0
+VA,Virginia,51147,Prince Edward,12.9,38.9,21.3,6.4,11.0
+NY,New York,36103,Suffolk,10.0,29.8,15.0,6.6,9.9
+UT,Utah,49057,Weber,9.8,34.2,16.9,5.2,11.4
+VA,Virginia,51590,Danville,20.0,45.0,20.6,9.5,12.3
+MI,Michigan,26079,Kalkaska,13.3,36.1,18.3,9.3,12.0
+IL,Illinois,17031,Cook,11.9,32.8,15.0,5.8,9.2
+VA,Virginia,51053,Dinwiddie,15.6,38.6,18.3,7.7,10.9
+AR,Arkansas,05063,Independence,14.8,39.2,20.9,9.7,11.1
+GA,Georgia,13221,Oglethorpe,13.8,36.3,17.2,8.3,10.5
+WV,West Virginia,54027,Hampshire,18.4,42.7,20.5,11.6,12.3
+AL,Alabama,01087,Macon,20.2,46.0,20.7,9.3,12.1
+PA,Pennsylvania,42041,Cumberland,10.2,32.8,15.2,6.7,10.3
+IA,Iowa,19171,Tama,14.0,41.0,15.0,8.5,10.1
+TX,Texas,48119,Delta,14.1,36.5,16.9,8.7,10.0
+IA,Iowa,19137,Montgomery,13.5,39.6,15.4,8.5,10.0
+MI,Michigan,26015,Barry,10.3,34.1,15.3,7.1,10.7
+KS,Kansas,20203,Wichita,14.1,40.3,14.7,8.8,9.9
+MT,Montana,30035,Glacier,15.0,35.9,25.0,9.1,14.8
+VA,Virginia,51089,Henry,18.6,43.0,19.4,10.2,11.1
+VA,Virginia,51109,Louisa,13.6,39.2,16.6,7.6,10.4
+NC,North Carolina,37097,Iredell,11.4,34.0,15.8,6.7,9.9
+CO,Colorado,08011,Bent,12.9,32.7,17.8,8.5,10.6
+TN,Tennessee,47011,Bradley,13.3,38.9,19.3,7.5,11.4
+IA,Iowa,19109,Kossuth,13.1,36.4,13.9,9.0,9.7
+TX,Texas,48471,Walker,13.7,40.7,20.5,7.3,10.2
+MS,Mississippi,28037,Franklin,17.4,41.7,16.8,9.8,10.4
+GA,Georgia,13155,Irwin,15.4,40.2,18.8,8.8,11.1
+CA,California,06089,Shasta,11.7,28.8,17.3,7.8,11.1
+NY,New York,36019,Clinton,11.4,41.1,18.7,7.3,11.3
+WY,Wyoming,56037,Sweetwater,10.2,36.5,16.7,6.2,10.6
+TN,Tennessee,47057,Grainger,17.5,38.6,21.7,11.1,12.4
+IL,Illinois,17061,Greene,13.1,37.8,17.7,8.5,10.6
+TX,Texas,48203,Harrison,14.7,39.3,18.5,7.8,10.5
+NC,North Carolina,37053,Currituck,11.2,34.3,14.9,7.0,9.7
+MN,Minnesota,27001,Aitkin,14.1,35.3,14.0,10.0,9.9
+MT,Montana,30099,Teton,10.2,30.8,15.9,8.0,10.9
+GA,Georgia,13125,Glascock,13.7,37.5,18.1,8.5,10.8
+SC,South Carolina,45069,Marlboro,18.7,46.0,19.8,8.9,11.3
+KY,Kentucky,21179,Nelson,12.5,35.0,16.3,7.5,10.7
+TN,Tennessee,47099,Lawrence,15.3,41.4,21.0,9.3,12.1
+OH,Ohio,39087,Lawrence,15.6,44.9,21.3,9.6,12.0
+MS,Mississippi,28113,Pike,18.3,45.3,18.9,9.3,11.5
+OH,Ohio,39001,Adams,16.4,45.5,21.5,10.5,11.9
+WI,Wisconsin,55085,Oneida,12.0,38.1,13.8,8.4,10.4
+AZ,Arizona,04005,Coconino,9.9,25.2,19.6,6.2,11.1
+VT,Vermont,50021,Rutland,9.2,30.3,15.1,7.8,13.0
+WI,Wisconsin,55037,Florence,14.6,41.2,16.1,10.5,11.4
+ME,Maine,23003,Aroostook,13.7,41.6,17.0,10.4,12.9
+NC,North Carolina,37149,Polk,12.2,31.3,12.1,8.7,8.9
+FL,Florida,12085,Martin,13.1,26.5,14.6,10.4,9.4
+ID,Idaho,16007,Bear Lake,11.4,33.5,15.9,8.1,10.9
+KS,Kansas,20083,Hodgeman,12.5,36.4,13.8,8.4,9.9
+NE,Nebraska,31059,Fillmore,12.2,38.8,13.5,8.7,9.3
+GA,Georgia,13305,Wayne,14.6,41.6,19.1,8.4,11.2
+VA,Virginia,51133,Northumberland,18.0,37.6,14.5,10.9,10.1
+TX,Texas,48343,Morris,16.1,40.1,18.4,9.2,10.7
+MO,Missouri,29137,Monroe,14.6,41.1,17.7,10.4,10.5
+AK,Alaska,02185,North Slope,10.4,41.9,17.2,6.6,10.7
+NC,North Carolina,37115,Madison,12.3,31.8,15.9,8.5,9.9
+GA,Georgia,13189,McDuffie,15.6,43.6,17.9,8.2,11.2
+CA,California,06033,Lake,12.6,30.2,16.6,8.5,10.8
+VA,Virginia,51099,King George,12.4,35.7,16.9,6.3,10.2
+VA,Virginia,51013,Arlington,8.9,25.9,15.0,4.3,9.0
+IL,Illinois,17149,Pike,12.9,37.1,16.7,8.7,10.1
+NM,New Mexico,35037,Quay,16.1,35.3,17.0,10.4,11.2
+WA,Washington,53011,Clark,9.9,32.8,16.2,5.4,11.5
+LA,Louisiana,22085,Sabine,17.4,46.1,21.0,10.2,11.3
+OH,Ohio,39067,Harrison,15.3,41.4,19.7,10.1,11.6
+MN,Minnesota,27011,Big Stone,13.5,41.9,15.3,10.0,10.3
+NY,New York,36009,Cattaraugus,12.1,36.4,17.8,8.6,11.5
+NC,North Carolina,37043,Clay,14.3,32.5,14.6,10.3,10.0
+PA,Pennsylvania,42129,Westmoreland,10.6,31.2,14.7,7.5,10.2
+KS,Kansas,20173,Sedgwick,11.7,33.0,16.3,6.4,10.3
+NY,New York,36029,Erie,10.3,32.3,17.2,6.9,10.9
+IL,Illinois,17183,Vermilion,14.0,40.4,17.8,8.8,10.6
+KS,Kansas,20027,Clay,13.7,39.7,16.2,9.1,10.6
+GA,Georgia,13275,Thomas,15.1,38.9,17.2,8.1,11.0
+OK,Oklahoma,40123,Pontotoc,14.1,43.0,20.2,8.8,13.0
+ID,Idaho,16057,Latah,8.1,26.6,16.6,5.6,10.6
+SC,South Carolina,45059,Laurens,14.7,40.8,17.7,7.7,10.5
+GA,Georgia,13217,Newton,13.6,42.3,18.2,6.1,11.4
+MT,Montana,30109,Wibaux,11.4,34.2,16.4,8.9,10.9
+MS,Mississippi,28019,Choctaw,16.5,41.3,15.9,9.7,10.0
+OR,Oregon,41011,Coos,13.3,30.7,16.7,9.4,11.4
+MO,Missouri,29065,Dent,14.9,38.8,19.1,10.6,11.3
+TX,Texas,48173,Glasscock,11.9,34.7,15.0,6.2,8.7
+SC,South Carolina,45015,Berkeley,11.8,36.5,16.1,5.8,9.9
+IN,Indiana,18121,Parke,13.5,38.3,18.4,8.8,11.5
+NJ,New Jersey,34011,Cumberland,12.6,36.6,17.3,7.4,10.6
+MD,Maryland,24045,Wicomico,13.0,35.4,18.9,6.8,11.9
+KS,Kansas,20003,Anderson,13.6,36.2,17.1,8.8,11.2
+OK,Oklahoma,40153,Woodward,13.3,41.8,19.0,8.6,11.7
+CA,California,06063,Plumas,12.8,29.1,15.2,9.2,10.4
+LA,Louisiana,22023,Cameron,14.4,39.8,20.3,8.7,10.4
+TX,Texas,48437,Swisher,16.7,41.9,18.8,8.9,9.8
+WV,West Virginia,54007,Braxton,17.4,39.4,21.0,11.0,12.3
+MS,Mississippi,28091,Marion,16.8,43.9,18.5,9.4,11.0
+TN,Tennessee,47121,Meigs,14.8,38.3,19.2,9.0,11.4
+AZ,Arizona,04013,Maricopa,11.4,32.6,16.3,6.5,10.2
+OK,Oklahoma,40109,Oklahoma,12.5,39.1,18.7,7.2,12.4
+ME,Maine,23021,Piscataquis,13.1,36.7,16.2,10.3,12.3
+OH,Ohio,39131,Pike,16.1,40.7,21.6,10.4,12.4
+KY,Kentucky,21031,Butler,15.6,43.4,18.8,9.7,11.6
+MN,Minnesota,27149,Stevens,9.7,35.1,16.2,6.6,9.8
+PA,Pennsylvania,42119,Union,10.7,33.7,18.1,7.7,10.6
+VA,Virginia,51530,Buena Vista,13.6,38.1,22.1,8.2,11.6
+SC,South Carolina,45049,Hampton,17.7,43.7,18.5,8.7,11.0
+MO,Missouri,29181,Ripley,14.2,42.8,21.0,9.9,11.5
+OR,Oregon,41033,Josephine,13.7,32.5,18.9,10.0,11.9
+MI,Michigan,26113,Missaukee,12.6,38.4,18.0,8.9,11.6
+FL,Florida,12093,Okeechobee,15.2,39.7,20.1,10.2,10.4
+WI,Wisconsin,55015,Calumet,9.8,40.4,15.2,6.3,10.4
+IA,Iowa,19107,Keokuk,13.1,40.0,14.7,8.4,9.8
+MS,Mississippi,28101,Newton,16.1,43.5,18.5,8.9,10.9
+TX,Texas,48237,Jack,13.4,37.7,18.6,7.9,9.7
+NY,New York,36073,Orleans,10.7,36.3,16.7,7.4,10.8
+OH,Ohio,39053,Gallia,15.7,40.3,19.6,10.2,11.4
+TX,Texas,48267,Kimble,17.4,36.7,16.6,11.1,9.8
+TX,Texas,48501,Yoakum,15.9,40.0,20.2,7.5,10.1
+NE,Nebraska,31157,Scotts Bluff,13.0,41.3,14.3,7.9,9.3
+UT,Utah,49027,Millard,11.7,34.7,17.5,7.2,11.5
+NM,New Mexico,35019,Guadalupe,16.1,34.9,16.4,8.5,9.8
+IN,Indiana,18145,Shelby,13.4,40.0,18.3,8.4,11.5
+VA,Virginia,51179,Stafford,11.5,37.6,16.5,5.0,10.0
+KY,Kentucky,21227,Warren,12.0,35.4,17.5,6.6,10.8
+WV,West Virginia,54091,Taylor,16.4,40.7,21.6,10.2,12.6
+ND,North Dakota,38013,Burke,10.6,35.0,12.7,7.8,9.9
+MI,Michigan,26087,Lapeer,12.0,36.1,17.4,8.3,11.7
+TX,Texas,48133,Eastland,14.7,36.4,18.5,9.2,10.0
+MO,Missouri,29213,Taney,13.8,38.4,18.0,9.5,10.6
+MT,Montana,30093,Silver Bow,9.5,29.4,17.1,7.1,10.7
+TN,Tennessee,47027,Clay,18.1,39.7,20.3,11.4,11.5
+MN,Minnesota,27021,Cass,13.6,37.6,15.0,9.5,10.1
+ID,Idaho,16071,Oneida,11.0,31.8,14.9,7.7,10.4
+MI,Michigan,26041,Delta,12.2,35.6,16.2,8.6,11.2
+IN,Indiana,18001,Adams,14.4,39.3,20.2,9.5,11.9
+TX,Texas,48365,Panola,15.2,38.2,19.1,8.9,10.7
+KS,Kansas,20143,Ottawa,12.6,36.6,16.3,7.9,10.5
+IA,Iowa,19045,Clinton,12.0,40.5,15.4,7.8,10.2
+WA,Washington,53067,Thurston,10.3,33.5,17.2,5.7,11.6
+MN,Minnesota,27139,Scott,9.1,34.1,15.0,5.3,9.8
+TX,Texas,48139,Ellis,11.9,37.8,17.9,6.1,9.9
+NE,Nebraska,31131,Otoe,11.7,36.6,13.8,8.0,9.4
+KS,Kansas,20147,Phillips,14.2,37.3,16.0,9.6,10.6
+GA,Georgia,13261,Sumter,16.0,42.5,18.9,7.9,11.5
+OK,Oklahoma,40069,Johnston,15.5,42.8,21.0,10.0,13.0
+PA,Pennsylvania,42055,Franklin,11.5,38.9,17.3,7.8,10.4
+OK,Oklahoma,40083,Logan,12.9,42.1,18.3,7.9,12.0
+PA,Pennsylvania,42075,Lebanon,11.5,36.8,16.5,7.8,10.4
+SD,South Dakota,46053,Gregory,13.0,36.2,13.9,10.9,10.1
+DE,Delaware,10003,New Castle,13.1,37.7,15.3,6.2,10.8
+MS,Mississippi,28147,Walthall,17.5,41.3,16.9,9.3,10.8
+MN,Minnesota,27051,Grant,12.8,38.1,15.5,9.0,10.1
+KS,Kansas,20013,Brown,13.3,41.3,15.8,8.4,10.6
+OH,Ohio,39107,Mercer,13.3,37.5,18.4,9.0,10.8
+IN,Indiana,18099,Marshall,13.1,35.5,17.4,8.2,10.8
+NE,Nebraska,31037,Colfax,13.4,38.5,14.6,7.9,9.3
+VA,Virginia,51069,Frederick,13.3,37.8,17.7,7.2,10.4
+MT,Montana,30079,Prairie,16.3,36.4,16.6,13.5,11.8
+VA,Virginia,51065,Fluvanna,13.5,38.9,17.8,7.4,10.8
+PA,Pennsylvania,42089,Monroe,12.6,37.5,15.6,7.4,10.6
+AL,Alabama,01081,Lee,11.5,33.9,20.5,6.2,10.1
+PA,Pennsylvania,42011,Berks,11.5,34.8,16.2,7.6,10.4
+NC,North Carolina,37023,Burke,13.0,31.9,16.0,8.6,10.1
+OK,Oklahoma,40005,Atoka,15.5,42.7,20.5,10.2,12.5
+SD,South Dakota,46087,McCook,9.6,34.3,13.3,7.4,9.2
+TX,Texas,48059,Callahan,14.0,36.6,17.2,8.9,9.9
+CO,Colorado,08117,Summit,7.8,23.5,14.9,5.4,10.4
+KY,Kentucky,21135,Lewis,17.7,46.6,20.0,11.4,12.1
+TX,Texas,48015,Austin,14.7,35.8,17.4,8.4,9.9
+AL,Alabama,01053,Escambia,17.6,43.4,20.5,9.6,11.2
+MO,Missouri,29047,Clay,10.5,35.5,16.9,6.6,9.9
+MS,Mississippi,28157,Wilkinson,20.0,49.1,17.6,9.3,10.8
+KS,Kansas,20113,McPherson,11.1,34.1,15.6,7.2,10.3
+KY,Kentucky,21213,Simpson,13.5,41.3,17.4,7.8,11.2
+CO,Colorado,08025,Crowley,11.3,33.6,18.3,6.9,10.3
+AR,Arkansas,05093,Mississippi,17.6,42.9,22.3,9.0,12.1
+IL,Illinois,17111,McHenry,10.8,34.7,15.3,6.3,9.5
+FL,Florida,12061,Indian River,14.7,31.8,14.7,11.1,9.5
+VA,Virginia,51003,Albemarle,10.6,30.3,14.6,6.1,9.3
+GA,Georgia,13003,Atkinson,16.4,42.2,19.8,8.9,11.2
+VT,Vermont,50007,Chittenden,7.0,23.6,16.5,6.1,11.9
+MT,Montana,30059,Meagher,11.2,33.6,13.7,8.8,10.4
+AR,Arkansas,05149,Yell,16.3,38.6,20.5,10.3,11.0
+WI,Wisconsin,55109,St. Croix,8.7,34.4,13.8,6.2,10.4
+ND,North Dakota,38025,Dunn,10.8,37.7,14.4,7.3,10.5
+NE,Nebraska,31179,Wayne,9.4,33.0,14.0,6.5,9.1
+AL,Alabama,01111,Randolph,16.2,40.3,19.5,9.7,10.8
+ND,North Dakota,38069,Pierce,11.0,35.8,13.9,8.0,10.3
+AR,Arkansas,05005,Baxter,16.8,41.0,18.0,12.3,10.6
+IL,Illinois,17071,Henderson,13.5,36.7,15.2,9.3,9.8
+WA,Washington,53033,King,7.4,22.9,14.0,4.4,9.3
+NY,New York,36049,Lewis,11.2,36.0,16.8,8.0,10.9
+GA,Georgia,13025,Brantley,13.8,39.7,19.1,8.9,11.0
+TX,Texas,48167,Galveston,13.1,40.2,16.3,6.7,9.7
+AR,Arkansas,05119,Pulaski,14.1,38.1,18.6,7.7,10.8
+TN,Tennessee,47003,Bedford,13.6,41.2,21.3,7.4,11.5
+AR,Arkansas,05055,Greene,14.3,37.5,22.0,9.1,11.2
+WV,West Virginia,54019,Fayette,18.4,39.5,21.9,11.1,12.5
+MI,Michigan,26023,Branch,12.6,39.8,17.9,8.6,11.6
+TX,Texas,48479,Webb,15.4,41.0,17.7,5.8,8.8
+NM,New Mexico,35047,San Miguel,16.3,34.6,15.6,8.5,10.2
+MO,Missouri,29077,Greene,10.1,33.1,17.7,6.7,10.5
+OH,Ohio,39171,Williams,14.4,41.3,19.2,9.7,11.2
+IN,Indiana,18065,Henry,14.1,44.1,18.7,8.6,11.5
+GA,Georgia,13061,Clay,19.4,43.6,15.9,10.5,11.1
+WY,Wyoming,56031,Platte,13.0,32.1,15.6,9.3,10.7
+IN,Indiana,18175,Washington,13.3,42.2,18.4,8.4,11.5
+IN,Indiana,18165,Vermillion,13.1,40.6,18.9,8.4,11.6
+TX,Texas,48003,Andrews,13.5,39.3,19.3,6.4,9.9
+SD,South Dakota,46105,Perkins,10.3,32.3,11.4,8.3,8.9
+AL,Alabama,01047,Dallas,21.4,50.2,19.4,10.0,11.7
+KY,Kentucky,21001,Adair,14.5,36.8,17.8,9.1,11.1
+MO,Missouri,29147,Nodaway,10.9,38.8,20.9,7.8,11.0
+VA,Virginia,51678,Lexington,7.9,28.7,19.6,4.5,10.0
+OK,Oklahoma,40039,Custer,11.7,36.6,19.5,7.2,12.0
+PA,Pennsylvania,42033,Clearfield,13.0,37.2,17.4,9.3,10.9
+SD,South Dakota,46063,Harding,9.9,33.9,11.7,7.9,9.0
+WI,Wisconsin,55073,Marathon,10.1,35.9,15.0,7.3,10.3
+TN,Tennessee,47035,Cumberland,18.1,37.1,18.4,11.5,11.2
+VA,Virginia,51740,Portsmouth,15.4,45.0,19.3,6.7,11.3
+ND,North Dakota,38035,Grand Forks,8.5,34.5,16.6,5.7,10.9
+SD,South Dakota,46043,Douglas,11.3,34.6,13.2,9.3,9.6
+AL,Alabama,01017,Chambers,18.2,45.6,20.1,9.7,11.4
+NY,New York,36063,Niagara,11.3,34.8,17.0,8.0,11.1
+AK,Alaska,02070,Dillingham,13.2,37.3,20.8,8.6,13.0
+KY,Kentucky,21071,Floyd,15.7,40.1,19.3,9.5,11.9
+WA,Washington,53003,Asotin,12.2,34.6,17.3,8.4,12.3
+MO,Missouri,29013,Bates,12.8,38.2,18.3,8.7,10.6
+NE,Nebraska,31067,Gage,13.4,42.7,14.6,9.2,9.6
+OH,Ohio,39073,Hocking,16.1,43.1,21.4,11.1,11.9
+TN,Tennessee,47091,Johnson,16.9,39.5,20.0,10.5,11.4
+UT,Utah,49015,Emery,12.2,34.5,17.8,7.5,12.0
+ID,Idaho,16031,Cassia,10.7,38.0,16.7,6.7,10.6
+UT,Utah,49035,Salt Lake,9.1,32.8,16.7,4.8,11.0
+CO,Colorado,08089,Otero,14.5,31.1,18.6,9.5,11.8
+AR,Arkansas,05015,Carroll,16.5,35.7,17.7,10.7,10.4
+AL,Alabama,01117,Shelby,10.9,32.0,15.5,6.1,9.5
+KS,Kansas,20049,Elk,17.5,42.1,16.7,11.9,11.3
+FL,Florida,12113,Santa Rosa,10.9,31.5,16.9,7.2,9.6
+CA,California,06097,Sonoma,10.3,28.2,15.0,6.4,10.2
+CO,Colorado,08003,Alamosa,10.4,30.2,19.8,5.9,11.5
+VA,Virginia,51191,Washington,14.3,36.8,17.7,9.1,10.5
+SD,South Dakota,46073,Jerauld,12.4,36.1,12.6,9.9,9.3
+ND,North Dakota,38099,Walsh,13.1,38.1,15.0,9.3,10.5
+GA,Georgia,13091,Dodge,15.0,44.4,17.1,8.3,10.7
+GA,Georgia,13247,Rockdale,15.4,45.1,16.6,6.9,11.3
+TX,Texas,48247,Jim Hogg,21.8,44.1,18.1,9.7,9.1
+NJ,New Jersey,34003,Bergen,10.1,26.0,13.6,5.9,8.2
+CA,California,06041,Marin,9.8,23.5,12.2,6.4,9.3
+IL,Illinois,17141,Ogle,12.7,35.8,17.2,8.1,10.4
+MI,Michigan,26123,Newaygo,12.3,39.2,17.3,8.5,11.4
+TN,Tennessee,47065,Hamilton,13.3,33.0,18.2,7.1,11.0
+MS,Mississippi,28075,Lauderdale,16.5,38.8,17.2,8.7,10.5
+KS,Kansas,20079,Harvey,11.7,36.4,15.6,7.6,10.5
+SC,South Carolina,45025,Chesterfield,15.2,39.8,17.2,8.0,10.5
+MI,Michigan,26151,Sanilac,13.2,38.0,18.7,9.1,11.9
+OK,Oklahoma,40131,Rogers,12.4,41.0,17.5,7.8,11.5
+TX,Texas,48103,Crane,15.3,40.1,18.5,7.1,9.4
+OH,Ohio,39043,Erie,13.9,36.7,16.1,9.1,10.6
+NE,Nebraska,31101,Keith,13.6,36.7,12.8,9.8,9.0
+ME,Maine,23029,Washington,13.1,37.9,16.8,10.5,12.9
+KY,Kentucky,21165,Menifee,17.2,41.6,18.7,10.7,11.8
+GA,Georgia,13181,Lincoln,15.7,37.5,16.1,9.1,10.6
+SC,South Carolina,45089,Williamsburg,18.0,47.2,17.9,8.5,11.1
+OK,Oklahoma,40059,Harper,14.8,43.3,17.0,9.1,11.1
+TX,Texas,48311,McMullen,20.0,42.3,18.4,10.9,9.8
+OK,Oklahoma,40101,Muskogee,14.6,44.3,19.5,8.8,12.8
+MD,Maryland,24037,St. Mary's,11.9,35.5,16.6,6.3,11.0
+MT,Montana,30015,Chouteau,11.4,34.3,16.8,8.3,11.3
+IN,Indiana,18129,Posey,11.8,36.6,15.7,7.7,10.5
+CO,Colorado,08053,Hinsdale,10.7,25.7,13.3,8.4,10.4
+FL,Florida,12123,Taylor,15.2,42.9,18.9,10.3,10.3
+OR,Oregon,41041,Lincoln,14.2,31.9,17.2,10.1,11.9
+MO,Missouri,29057,Dade,15.5,44.4,19.1,10.9,11.2
+KS,Kansas,20019,Chautauqua,15.6,39.7,16.7,10.4,11.0
+NE,Nebraska,31011,Boone,12.0,34.5,13.6,9.1,9.3
+VA,Virginia,51169,Scott,16.6,38.5,19.3,10.5,11.1
+OH,Ohio,39151,Stark,13.3,38.1,17.2,8.7,10.7
+OH,Ohio,39101,Marion,14.7,44.9,20.5,9.1,11.5
+IA,Iowa,19083,Hardin,12.9,38.5,15.1,8.1,10.2
+IL,Illinois,17175,Stark,12.6,37.2,16.5,8.2,10.2
+FL,Florida,12051,Hendry,15.6,38.4,20.1,8.4,10.0
+NC,North Carolina,37003,Alexander,12.1,33.9,16.2,8.2,10.1
+PA,Pennsylvania,42097,Northumberland,12.5,37.9,17.3,8.8,10.7
+ND,North Dakota,38089,Stark,9.4,38.8,15.7,6.5,10.4
+ND,North Dakota,38055,McLean,11.3,35.9,12.5,8.2,10.3
+MI,Michigan,26153,Schoolcraft,15.8,37.6,17.6,11.5,12.2
+RI,Rhode Island,44005,Newport,9.7,26.5,13.1,7.0,10.7
+TX,Texas,48429,Stephens,14.8,38.1,18.8,8.9,9.7
+HI,Hawaii,15003,Honolulu,13.1,25.4,13.1,5.9,9.5
+TN,Tennessee,47129,Morgan,15.8,40.6,21.4,9.5,11.8
+MS,Mississippi,28083,Leflore,20.6,45.3,20.6,9.1,12.3
+MS,Mississippi,28079,Leake,18.1,45.2,17.6,9.8,11.0
+VA,Virginia,51510,Alexandria,10.2,30.1,14.4,4.5,9.1
+TX,Texas,48197,Hardeman,15.3,36.8,17.9,9.0,10.3
+ND,North Dakota,38005,Benson,15.1,41.5,19.4,9.6,13.1
+UT,Utah,49001,Beaver,10.5,32.3,16.6,6.3,10.9
+GA,Georgia,13299,Ware,14.8,39.2,19.0,8.8,11.4
+AK,Alaska,02150,Kodiak Island,9.6,30.3,15.3,5.9,9.8
+KY,Kentucky,21101,Henderson,13.4,40.2,16.7,7.8,10.8
+IN,Indiana,18035,Delaware,12.4,37.2,21.7,8.0,12.3
+CA,California,06055,Napa,11.6,28.4,15.9,7.1,10.0
+LA,Louisiana,22093,St. James,16.4,43.9,19.2,7.9,10.8
+MT,Montana,30029,Flathead,8.4,30.1,16.2,6.6,10.3
+SD,South Dakota,46117,Stanley,10.2,33.4,12.8,8.0,9.2
+IA,Iowa,19019,Buchanan,11.7,41.0,14.0,7.4,9.7
+CO,Colorado,08083,Montezuma,11.6,30.3,17.1,8.4,11.8
+LA,Louisiana,22003,Allen,14.3,41.1,20.9,8.0,10.5
+NC,North Carolina,37033,Caswell,15.9,35.8,16.1,9.2,10.5
+ND,North Dakota,38023,Divide,12.9,36.8,13.4,9.3,10.3
+OK,Oklahoma,40019,Carter,13.8,40.4,19.3,8.4,12.3
+VA,Virginia,51640,Galax,16.2,41.0,20.6,9.1,11.6
+OH,Ohio,39157,Tuscarawas,15.0,43.7,19.3,10.7,11.6
+OR,Oregon,41017,Deschutes,10.1,27.2,15.5,7.0,10.6
+PA,Pennsylvania,42025,Carbon,12.4,34.7,16.2,8.7,10.5
+LA,Louisiana,22037,East Feliciana,15.8,40.7,18.7,8.1,10.1
+AR,Arkansas,05079,Lincoln,15.1,39.5,21.0,8.3,10.8
+SD,South Dakota,46023,Charles Mix,12.8,37.7,14.7,9.3,10.4
+CO,Colorado,08109,Saguache,14.4,30.6,16.4,9.7,11.3
+MN,Minnesota,27065,Kanabec,12.0,37.8,16.2,8.2,10.3
+KY,Kentucky,21009,Barren,14.7,40.6,17.5,9.3,11.3
+PA,Pennsylvania,42083,McKean,11.8,35.9,16.3,8.4,10.7
+IL,Illinois,17047,Edwards,12.6,37.0,16.1,8.4,10.2
+MT,Montana,30085,Roosevelt,13.4,40.3,23.4,8.1,14.4
+OH,Ohio,39115,Morgan,15.4,42.0,19.0,10.2,11.4
+IN,Indiana,18107,Montgomery,13.6,42.2,18.4,9.1,11.3
+MO,Missouri,29055,Crawford,14.2,38.8,19.4,9.9,11.1
+NH,New Hampshire,33017,Strafford,9.8,31.8,18.0,6.2,11.6
+PA,Pennsylvania,42113,Sullivan,14.9,36.8,17.0,10.9,11.3
+TN,Tennessee,47175,Van Buren,17.0,39.4,20.5,10.6,11.7
+TX,Texas,48317,Martin,13.7,39.1,18.9,6.6,9.8
+GA,Georgia,13119,Franklin,13.4,36.2,19.3,8.3,11.1
+CT,Connecticut,09170,South Central Connecticut,10.8,31.3,16.4,6.2,12.4
+NE,Nebraska,31139,Pierce,10.8,41.1,13.6,7.6,9.2
+MI,Michigan,26095,Luce,14.5,38.8,17.2,10.3,11.5
+MO,Missouri,29186,Ste. Genevieve,13.1,37.0,17.6,9.2,10.5
+NC,North Carolina,37131,Northampton,20.0,40.3,15.3,10.9,10.9
+SD,South Dakota,46045,Edmunds,10.6,34.9,13.0,8.5,9.4
+NE,Nebraska,31045,Dawes,10.4,36.6,15.6,7.1,9.8
+OK,Oklahoma,40045,Ellis,14.7,40.9,17.2,9.9,11.4
+TX,Texas,48019,Bandera,15.9,35.9,15.3,9.9,9.4
+PA,Pennsylvania,42019,Butler,9.7,32.3,14.7,6.7,10.0
+GA,Georgia,13089,DeKalb,12.6,33.8,15.9,5.6,10.6
+IA,Iowa,19085,Harrison,12.8,40.1,15.7,7.7,10.3
+GA,Georgia,13045,Carroll,11.4,36.3,17.3,6.3,10.2
+AL,Alabama,01073,Jefferson,14.3,39.5,17.3,7.4,10.5
+KS,Kansas,20155,Reno,13.0,37.3,16.5,8.3,11.0
+WA,Washington,53057,Skagit,10.5,36.3,16.3,7.1,11.3
+TX,Texas,48389,Reeves,17.1,42.1,19.2,7.3,9.3
+KS,Kansas,20121,Miami,11.0,35.7,14.8,6.9,10.2
+KY,Kentucky,21205,Rowan,12.9,38.8,19.9,8.1,11.7
+AR,Arkansas,05113,Polk,16.3,36.6,19.8,10.7,10.9
+IA,Iowa,19089,Howard,12.6,37.6,14.3,8.2,9.8
+CO,Colorado,08033,Dolores,10.3,27.1,15.6,7.7,10.6
+LA,Louisiana,22067,Morehouse,19.1,44.2,22.2,9.8,12.0
+TX,Texas,48125,Dickens,16.8,37.0,16.6,10.2,9.8
+AR,Arkansas,05069,Jefferson,17.3,43.7,21.0,8.5,11.8
+MA,Massachusetts,25021,Norfolk,9.1,27.1,15.1,6.0,11.3
+OR,Oregon,41047,Marion,12.3,39.1,19.6,7.6,12.1
+CO,Colorado,08055,Huerfano,13.9,28.5,15.5,9.6,11.0
+AL,Alabama,01061,Geneva,15.9,38.6,18.6,10.3,10.5
+MO,Missouri,29123,Madison,12.5,37.7,18.0,8.7,10.5
+MN,Minnesota,27159,Wadena,12.4,42.6,16.4,8.3,10.5
+AL,Alabama,01103,Morgan,15.3,38.7,18.9,8.9,10.3
+MT,Montana,30051,Liberty,13.3,37.0,20.1,10.9,12.6
+IA,Iowa,19055,Delaware,11.6,40.1,13.5,7.5,9.4
+TN,Tennessee,47185,White,15.6,39.7,21.7,9.5,12.0
+WI,Wisconsin,55101,Racine,12.0,39.7,16.7,7.0,11.6
+MO,Missouri,29219,Warren,12.0,37.6,18.2,8.3,10.5
+MN,Minnesota,27129,Renville,12.6,38.1,16.0,8.6,10.4
+TX,Texas,48159,Franklin,12.6,34.0,15.2,7.7,9.2
+VA,Virginia,51810,Virginia Beach,12.2,33.1,15.8,5.7,9.5
+GA,Georgia,13033,Burke,15.8,45.0,18.4,7.8,11.3
+NY,New York,36093,Schenectady,10.2,34.0,16.1,6.5,10.7
+VT,Vermont,50015,Lamoille,8.2,25.5,16.9,6.9,12.3
+TX,Texas,48423,Smith,13.8,39.2,18.9,7.6,10.5
+IA,Iowa,19127,Marshall,12.4,40.2,14.9,7.3,9.6
+CA,California,06007,Butte,10.6,30.2,18.6,6.7,10.7
+ND,North Dakota,38033,Golden Valley,12.9,40.9,13.8,9.6,10.6
+MI,Michigan,26141,Presque Isle,14.5,35.6,15.9,10.9,11.2
+NC,North Carolina,37189,Watauga,9.2,29.8,17.6,6.4,9.9
+MO,Missouri,29085,Hickory,17.6,43.1,18.1,13.2,11.3
+AR,Arkansas,05143,Washington,11.3,32.3,19.5,6.8,10.8
+AL,Alabama,01039,Covington,14.6,43.8,18.6,9.2,10.4
+NE,Nebraska,31035,Clay,12.4,44.0,14.6,8.4,9.4
+GA,Georgia,13069,Coffee,14.7,41.3,19.2,7.6,11.0
+WY,Wyoming,56023,Lincoln,10.4,32.0,14.8,6.9,10.1
+MI,Michigan,26031,Cheboygan,13.9,37.1,16.0,10.2,11.5
+IN,Indiana,18183,Whitley,11.8,34.7,17.2,7.6,10.7
+OH,Ohio,39011,Auglaize,12.5,42.5,17.5,8.2,10.5
+IA,Iowa,19153,Polk,10.5,39.0,15.7,5.8,10.1
+NV,Nevada,32017,Lincoln,12.2,31.7,16.7,9.3,11.0
+TX,Texas,48487,Wilbarger,17.2,41.0,20.0,9.6,10.6
+IA,Iowa,19149,Plymouth,11.1,37.0,14.6,7.1,9.6
+MS,Mississippi,28155,Webster,14.4,40.0,17.0,8.5,10.2
+FL,Florida,12103,Pinellas,12.6,31.9,16.9,9.7,9.7
+IL,Illinois,17013,Calhoun,12.2,34.7,13.7,8.3,9.3
+WI,Wisconsin,55027,Dodge,11.8,40.7,17.2,7.6,10.7
+IN,Indiana,18073,Jasper,12.0,38.3,17.0,7.7,10.7
+ID,Idaho,16023,Butte,14.6,35.6,16.4,10.6,11.4
+TX,Texas,48223,Hopkins,13.8,37.2,17.9,8.1,10.1
+WV,West Virginia,54043,Lincoln,18.6,45.1,22.6,11.6,13.0
+CO,Colorado,08119,Teller,9.9,27.6,14.3,7.4,10.7
+MS,Mississippi,28067,Jones,14.9,43.0,16.1,8.3,10.0
+NY,New York,36059,Nassau,10.9,27.0,13.3,6.0,8.9
+CA,California,06047,Merced,13.3,34.0,20.3,6.6,11.1
+TX,Texas,48453,Travis,10.8,29.6,16.5,5.1,9.5
+UT,Utah,49043,Summit,9.0,23.7,13.3,5.2,10.4
+FL,Florida,12009,Brevard,12.6,32.2,15.6,8.2,9.5
+AZ,Arizona,04019,Pima,11.7,31.5,17.9,7.1,10.2
+CA,California,06105,Trinity,14.6,32.5,16.5,10.4,10.8
+CA,California,06111,Ventura,11.5,28.9,15.7,6.2,9.8
+AL,Alabama,01009,Blount,14.0,37.3,19.6,9.2,10.5
+CO,Colorado,08097,Pitkin,7.5,21.1,13.0,5.6,9.8
+OK,Oklahoma,40137,Stephens,14.2,42.2,18.5,9.4,12.2
+AR,Arkansas,05029,Conway,16.8,41.5,20.9,10.4,11.4
+SD,South Dakota,46083,Lincoln,7.8,32.7,11.7,5.3,8.8
+KS,Kansas,20057,Ford,14.1,38.1,17.6,6.7,10.7
+IA,Iowa,19021,Buena Vista,12.4,40.3,14.5,6.8,9.3
+NC,North Carolina,37195,Wilson,16.4,38.9,18.0,8.6,11.1
+AR,Arkansas,05049,Fulton,19.1,38.8,21.2,13.8,11.8
+MN,Minnesota,27095,Mille Lacs,12.1,43.0,17.2,7.8,10.7
+MI,Michigan,26163,Wayne,13.1,36.7,18.7,7.3,12.5
+FL,Florida,12041,Gilchrist,13.0,36.8,18.6,9.9,10.3
+NM,New Mexico,35035,Otero,12.0,37.7,18.7,7.2,11.4
+MO,Missouri,29021,Buchanan,12.6,39.9,18.3,7.9,11.0
+NE,Nebraska,31003,Antelope,11.9,39.7,13.1,8.4,9.0
+SC,South Carolina,45033,Dillon,19.4,42.1,21.6,10.0,12.4
+OK,Oklahoma,40107,Okfuskee,17.2,44.7,20.9,10.6,13.0
+GA,Georgia,13239,Quitman,20.9,43.3,16.2,11.8,11.3
+CO,Colorado,08045,Garfield,8.4,26.9,16.5,5.5,10.8
+FL,Florida,12075,Levy,14.2,38.6,17.8,10.6,10.3
+AK,Alaska,02110,Juneau,8.7,33.4,14.7,6.0,9.8
+OR,Oregon,41027,Hood River,10.7,30.7,16.6,6.5,10.5
+IA,Iowa,19033,Cerro Gordo,12.8,38.1,13.9,8.3,9.7
+CA,California,06017,El Dorado,10.3,24.7,14.4,6.9,9.8
+TX,Texas,48443,Terrell,17.2,35.2,12.9,9.2,8.1
+GA,Georgia,13099,Early,17.2,44.6,18.3,8.9,11.6
+MN,Minnesota,27039,Dodge,9.2,38.0,14.2,5.9,9.7
+NE,Nebraska,31075,Grant,11.8,37.0,12.1,8.5,8.8
+OH,Ohio,39051,Fulton,14.3,42.6,19.2,9.4,11.1
+TX,Texas,48095,Concho,19.1,38.9,18.2,11.2,10.4
+MO,Missouri,29153,Ozark,17.7,44.1,19.6,12.5,11.5
+TX,Texas,48359,Oldham,13.6,37.5,18.1,7.8,10.1
+LA,Louisiana,22115,Vernon,12.0,38.6,21.8,6.9,10.3
+KS,Kansas,20015,Butler,11.0,40.2,15.9,6.5,10.4
+GA,Georgia,13173,Lanier,16.0,41.2,19.5,9.4,11.5
+MS,Mississippi,28015,Carroll,19.1,41.7,17.1,11.7,10.7
+IN,Indiana,18137,Ripley,12.6,37.5,18.0,8.3,11.2
+SD,South Dakota,46107,Potter,11.6,33.9,11.9,9.5,9.1
+KY,Kentucky,21123,Larue,15.3,42.6,19.8,9.4,12.0
+NJ,New Jersey,34027,Morris,8.9,26.1,13.1,5.9,8.5
+IL,Illinois,17135,Montgomery,12.5,36.2,16.3,8.1,9.8
+SD,South Dakota,46007,Bennett,13.6,42.2,18.2,9.5,11.9
+IL,Illinois,17199,Williamson,12.3,38.4,17.2,7.6,10.2
+KY,Kentucky,21077,Gallatin,13.7,40.8,18.3,7.9,11.2
+WA,Washington,53013,Columbia,11.9,37.6,16.1,8.8,11.9
+MI,Michigan,26111,Midland,10.3,31.1,15.5,6.9,10.7
+NE,Nebraska,31109,Lancaster,9.5,32.0,14.1,6.1,9.2
+GA,Georgia,13023,Bleckley,13.1,41.2,18.0,7.8,10.8
+MD,Maryland,24005,Baltimore,12.4,32.9,15.4,6.3,11.3
+VA,Virginia,51193,Westmoreland,18.6,41.6,17.1,10.5,11.0
+OH,Ohio,39093,Lorain,14.1,39.5,19.6,8.5,11.0
+TX,Texas,48379,Rains,15.4,37.7,17.3,9.8,10.0
+NY,New York,36123,Yates,12.0,35.0,17.2,8.8,11.1
+WV,West Virginia,54073,Pleasants,15.1,41.7,20.8,9.2,12.0
+IA,Iowa,19075,Grundy,11.1,38.6,13.5,7.2,9.4
+KS,Kansas,20141,Osborne,13.7,37.8,15.0,9.4,10.4
+IL,Illinois,17077,Jackson,11.9,36.1,19.7,7.2,10.7
+UT,Utah,49033,Rich,11.2,32.4,16.4,7.0,11.0
+MS,Mississippi,28141,Tishomingo,14.5,39.9,17.1,9.3,10.1
+TX,Texas,48189,Hale,16.1,42.0,19.9,7.7,9.9
+GA,Georgia,13291,Union,15.5,36.9,15.3,10.8,10.3
+KY,Kentucky,21141,Logan,14.8,40.4,17.0,8.9,11.2
+ND,North Dakota,38097,Traill,10.4,37.1,14.4,7.3,10.3
+IN,Indiana,18043,Floyd,12.5,36.7,17.7,7.9,10.9
+SC,South Carolina,45045,Greenville,10.1,30.2,14.5,5.7,9.1
+TX,Texas,48287,Lee,15.9,38.9,18.1,9.0,10.3
+LA,Louisiana,22101,St. Mary,18.4,44.6,21.6,9.7,11.4
+WV,West Virginia,54103,Wetzel,16.8,37.1,21.3,10.7,12.6
+KS,Kansas,20131,Nemaha,10.8,33.3,15.7,7.4,10.1
+ND,North Dakota,38059,Morton,10.3,35.9,14.4,7.3,10.7
+MN,Minnesota,27061,Itasca,11.7,34.4,15.0,8.2,10.3
+OH,Ohio,39037,Darke,14.6,39.9,19.2,9.5,11.1
+MT,Montana,30021,Dawson,9.4,35.4,16.5,7.1,11.0
+AK,Alaska,02275,Wrangell,12.5,33.8,14.9,9.7,10.7
+TX,Texas,48253,Jones,14.7,42.4,19.5,8.0,9.6
+UT,Utah,49009,Daggett,13.6,34.0,15.2,9.0,11.0
+IA,Iowa,19011,Benton,12.3,42.1,14.9,7.8,10.2
+CO,Colorado,08075,Logan,10.4,29.3,18.4,7.4,11.2
+IA,Iowa,19191,Winneshiek,10.1,34.8,13.2,6.8,9.0
+NE,Nebraska,31173,Thurston,14.7,47.7,18.8,8.3,11.8
+TX,Texas,48049,Brown,14.5,37.9,17.9,8.6,10.0
+KS,Kansas,20077,Harper,16.1,42.0,17.9,10.3,11.3
+GA,Georgia,13055,Chattooga,14.3,38.9,19.2,9.1,11.1
+KY,Kentucky,21197,Powell,14.0,40.2,18.5,8.6,11.5
+NC,North Carolina,37077,Granville,14.3,37.9,16.1,7.8,10.3
+GA,Georgia,13013,Barrow,11.4,40.1,17.7,6.1,10.2
+IL,Illinois,17055,Franklin,14.1,39.7,17.9,9.2,10.6
+SC,South Carolina,45071,Newberry,14.8,38.3,16.8,8.3,10.1
+IA,Iowa,19097,Jackson,13.1,41.9,14.6,8.3,10.1
+IN,Indiana,18059,Hancock,11.3,36.2,17.1,7.0,11.0
+IN,Indiana,18083,Knox,12.6,37.5,17.2,8.4,10.9
+MI,Michigan,26007,Alpena,13.1,38.5,17.2,9.3,11.4
+TN,Tennessee,47145,Roane,15.1,39.7,18.9,9.1,11.3
+OR,Oregon,41063,Wallowa,11.8,30.1,15.3,9.0,10.8
+KS,Kansas,20195,Trego,13.3,36.2,14.3,8.9,10.1
+OH,Ohio,39165,Warren,11.5,34.8,16.3,7.2,9.9
+OK,Oklahoma,40053,Grant,15.6,44.5,19.3,11.0,12.3
+VT,Vermont,50005,Caledonia,10.4,29.5,17.2,7.7,12.3
+MN,Minnesota,27073,Lac qui Parle,12.7,34.5,14.7,9.3,10.1
+TX,Texas,48413,Schleicher,17.1,39.1,17.7,9.1,9.6
+GA,Georgia,13153,Houston,11.3,39.1,16.5,5.7,10.1
+WY,Wyoming,56015,Goshen,10.9,33.8,15.0,7.7,10.4
+NM,New Mexico,35061,Valencia,13.5,35.1,16.5,7.2,10.3
+NC,North Carolina,37171,Surry,14.2,35.5,17.0,9.6,10.5
+FL,Florida,12021,Collier,13.5,25.9,14.0,10.4,8.9
+LA,Louisiana,22029,Concordia,18.1,41.5,21.8,9.6,11.4
+WV,West Virginia,54063,Monroe,17.3,40.6,20.2,10.8,12.0
+VA,Virginia,51051,Dickenson,16.0,42.5,19.1,10.3,11.0
+NM,New Mexico,35057,Torrance,15.4,34.5,18.3,9.7,11.3
+MI,Michigan,26057,Gratiot,10.5,34.6,16.0,6.8,10.8
+WA,Washington,53023,Garfield,12.8,37.0,15.8,8.5,11.7
+TN,Tennessee,47001,Anderson,14.3,38.9,18.3,8.7,11.1
+MI,Michigan,26071,Iron,14.9,37.6,16.2,10.9,11.6
+ID,Idaho,16045,Gem,11.4,31.4,15.3,8.1,10.8
+LA,Louisiana,22075,Plaquemines,14.1,40.1,19.7,7.4,10.2
+GA,Georgia,13079,Crawford,15.4,41.7,17.4,8.7,10.7
+WI,Wisconsin,55017,Chippewa,10.4,40.2,15.8,7.3,10.6
+UT,Utah,49049,Utah,6.7,28.7,16.2,3.7,10.4
+MO,Missouri,29095,Jackson,11.7,38.7,17.2,6.7,10.6
+IA,Iowa,19139,Muscatine,12.3,37.6,14.4,7.2,9.7
+TX,Texas,48151,Fisher,16.7,37.4,17.0,10.1,9.8
+VA,Virginia,51161,Roanoke,12.2,34.3,15.5,7.4,9.8
+MN,Minnesota,27137,St. Louis,11.0,35.9,16.6,7.3,10.4
+TN,Tennessee,47111,Macon,14.2,40.6,21.8,8.3,11.8
+MO,Missouri,29105,Laclede,13.6,44.3,19.8,9.1,11.2
+ID,Idaho,16087,Washington,13.6,37.6,15.7,9.5,11.2
+MN,Minnesota,27125,Red Lake,12.8,37.1,14.7,9.0,10.0
+MO,Missouri,29197,Schuyler,11.8,39.1,17.2,8.5,10.3
+PA,Pennsylvania,42039,Crawford,12.2,37.4,17.7,8.7,11.0
+KY,Kentucky,21049,Clark,14.0,40.2,17.7,8.4,11.2
+GA,Georgia,13283,Treutlen,16.5,42.8,19.6,9.6,11.4
+TN,Tennessee,47075,Haywood,20.3,44.0,21.4,9.6,12.8
+NC,North Carolina,37169,Stokes,13.1,33.3,16.3,8.9,10.2
+IL,Illinois,17095,Knox,13.7,37.9,17.7,8.8,10.4
+MO,Missouri,29131,Miller,12.8,39.5,18.1,8.5,10.5
+MN,Minnesota,27083,Lyon,11.0,45.1,15.9,6.9,10.1
+GA,Georgia,13143,Haralson,11.3,34.1,18.2,6.9,10.4
+TX,Texas,48117,Deaf Smith,17.6,42.9,21.1,8.2,10.4
+KS,Kansas,20037,Crawford,11.3,40.7,18.3,6.9,11.0
+KS,Kansas,20205,Wilson,13.6,39.9,15.9,8.7,10.6
+MO,Missouri,29031,Cape Girardeau,11.3,38.9,18.9,7.4,10.6
+NC,North Carolina,37063,Durham,10.3,32.2,14.1,5.1,9.5
+IN,Indiana,18049,Fulton,14.2,41.6,18.0,9.6,11.5
+WV,West Virginia,54053,Mason,16.0,44.1,21.2,9.8,12.5
+IA,Iowa,19063,Emmet,12.9,38.0,14.2,8.3,9.8
+TN,Tennessee,47155,Sevier,13.5,39.4,18.3,8.1,10.8
+AR,Arkansas,05039,Dallas,19.1,43.6,18.8,10.6,11.3
+AL,Alabama,01095,Marshall,13.3,38.3,19.0,8.2,10.4
+AL,Alabama,01031,Coffee,13.6,34.2,17.0,8.0,10.0
+NC,North Carolina,37067,Forsyth,12.1,31.6,15.6,6.7,10.1
+AR,Arkansas,05103,Ouachita,18.1,42.4,19.4,9.7,11.5
+CA,California,06027,Inyo,12.0,29.6,15.4,7.7,10.4
+TX,Texas,48029,Bexar,15.3,37.0,18.0,6.1,9.8
+IA,Iowa,19119,Lyon,10.7,38.0,14.3,7.0,9.4
+NE,Nebraska,31115,Loup,13.8,38.1,12.7,10.0,9.1
+AK,Alaska,02016,Aleutians West,10.7,30.1,13.6,5.0,8.2
+MO,Missouri,29227,Worth,14.8,39.4,17.3,10.9,10.4
+TX,Texas,48325,Medina,14.9,40.0,17.0,7.2,9.2
+VA,Virginia,51087,Henrico,12.8,35.4,15.8,6.2,10.2
+KS,Kansas,20185,Stafford,13.3,38.0,15.6,8.6,10.6
+AL,Alabama,01125,Tuscaloosa,12.2,39.5,21.0,6.5,10.8
+NY,New York,36101,Steuben,10.9,36.1,16.7,7.7,10.8
+MS,Mississippi,28057,Itawamba,12.8,37.0,17.5,8.3,10.1
+KY,Kentucky,21019,Boyd,14.8,40.9,17.2,9.0,11.0
+AR,Arkansas,05133,Sevier,15.9,41.4,20.5,8.7,10.9
+MI,Michigan,26133,Osceola,12.7,38.3,18.1,9.3,11.8
+WI,Wisconsin,55055,Jefferson,10.0,39.7,15.3,6.6,10.4
+WI,Wisconsin,55127,Walworth,9.9,32.2,15.3,6.8,10.3
+CO,Colorado,08063,Kit Carson,10.7,30.1,15.8,7.9,10.9
+NC,North Carolina,37021,Buncombe,9.9,26.3,14.0,6.9,9.4
+IL,Illinois,17189,Washington,11.5,35.8,15.5,7.6,9.5
+TN,Tennessee,47109,McNairy,16.3,43.2,21.4,9.6,12.2
+NY,New York,36111,Ulster,10.8,31.7,15.5,7.2,10.5
+TX,Texas,48349,Navarro,15.7,41.9,19.1,8.6,10.4
+GA,Georgia,13109,Evans,16.1,44.5,19.9,8.6,11.6
+IA,Iowa,19161,Sac,12.1,40.4,13.8,7.8,9.6
+MO,Missouri,29041,Chariton,13.1,36.1,15.7,9.7,9.9
+MN,Minnesota,27167,Wilkin,11.8,41.3,15.6,7.8,10.3
+PA,Pennsylvania,42049,Erie,11.6,36.5,17.4,8.2,10.7
+MT,Montana,30043,Jefferson,9.9,30.5,14.9,7.5,10.9
+LA,Louisiana,22011,Beauregard,13.2,36.8,20.3,7.6,10.6
+CO,Colorado,08017,Cheyenne,10.2,27.3,15.0,7.8,10.6
+GA,Georgia,13229,Pierce,13.6,40.1,17.7,8.5,10.7
+SD,South Dakota,46019,Butte,10.7,34.6,13.6,8.0,9.5
+FL,Florida,12095,Orange,11.6,32.6,17.4,6.0,9.9
+IL,Illinois,17021,Christian,12.3,36.4,16.5,8.1,9.8
+OK,Oklahoma,40011,Blaine,15.5,43.1,18.7,9.7,12.3
+AK,Alaska,02198,Prince of Wales-Hyder,13.9,38.3,17.0,10.1,11.9
+AZ,Arizona,04027,Yuma,15.5,40.5,17.5,8.7,9.8
+WV,West Virginia,54039,Kanawha,15.9,40.3,20.1,9.7,12.0
+MN,Minnesota,27031,Cook,12.5,35.4,12.7,8.6,9.7
+CA,California,06081,San Mateo,10.3,21.7,13.4,5.2,8.6
+MT,Montana,30013,Cascade,9.5,35.2,17.1,7.5,11.9
+TX,Texas,48459,Upshur,15.4,40.8,20.1,9.3,11.0
+FL,Florida,12001,Alachua,10.1,30.2,19.2,6.0,9.8
+GA,Georgia,13197,Marion,16.9,39.8,17.9,9.7,11.4
+TX,Texas,48295,Lipscomb,16.1,37.6,17.3,9.9,9.9
+VA,Virginia,51117,Mecklenburg,18.1,40.9,17.5,9.9,11.2
+TX,Texas,48231,Hunt,13.1,41.4,19.0,7.3,10.2
+IA,Iowa,19025,Calhoun,12.5,38.5,13.8,8.3,9.8
+MN,Minnesota,27009,Benton,9.3,37.4,15.6,5.6,10.0
+FL,Florida,12033,Escambia,12.2,32.0,19.4,8.0,10.4
+AR,Arkansas,05021,Clay,15.9,37.7,20.7,10.8,11.3
+VA,Virginia,51121,Montgomery,9.8,31.8,19.6,5.6,10.4
+SC,South Carolina,45007,Anderson,13.2,38.7,16.9,7.5,10.2
+MT,Montana,30107,Wheatland,12.4,35.3,16.4,9.6,11.2
+GA,Georgia,13163,Jefferson,18.6,44.2,20.0,9.2,12.3
+NC,North Carolina,37105,Lee,13.7,38.5,17.2,8.0,10.6
+MN,Minnesota,27103,Nicollet,9.8,35.5,15.9,6.3,9.8
+KS,Kansas,20101,Lane,13.9,39.8,15.5,9.1,10.6
+NC,North Carolina,37141,Pender,12.3,31.9,15.9,7.7,10.0
+TX,Texas,48077,Clay,13.8,34.7,16.3,8.7,9.6
+FL,Florida,12067,Lafayette,14.7,39.9,20.0,10.4,10.3
+AK,Alaska,02158,Kusilvak,15.6,45.5,26.2,9.3,14.9
+KS,Kansas,20091,Johnson,8.8,31.7,13.5,5.0,9.4
+NC,North Carolina,37107,Lenoir,17.2,40.1,17.1,9.5,11.0
+KY,Kentucky,21029,Bullitt,12.9,38.5,17.4,7.8,11.0
+KS,Kansas,20067,Grant,13.0,40.4,16.2,6.7,10.2
+WI,Wisconsin,55093,Pierce,9.5,33.5,17.1,6.4,11.0
+OK,Oklahoma,40147,Washington,14.8,41.3,19.0,9.7,12.4
+NE,Nebraska,31163,Sherman,14.1,39.5,13.9,10.5,9.4
+NE,Nebraska,31051,Dixon,13.4,40.6,14.1,9.2,9.4
+VA,Virginia,51137,Orange,13.6,36.6,17.3,7.5,10.4
+ME,Maine,23011,Kennebec,10.7,33.6,16.6,8.4,12.2
+OH,Ohio,39059,Guernsey,15.4,41.5,21.1,10.3,11.6
+CT,Connecticut,09110,Capitol,11.0,31.9,16.4,6.4,12.9
+TX,Texas,48331,Milam,15.3,37.2,17.6,8.8,9.9
+MS,Mississippi,28121,Rankin,12.0,36.3,15.9,7.0,9.7
+IL,Illinois,17125,Mason,13.0,35.6,15.5,8.7,10.1
+WV,West Virginia,54009,Brooke,16.0,39.2,19.3,9.8,11.7
+MO,Missouri,29161,Phelps,11.2,37.4,19.4,7.8,10.6
+GA,Georgia,13313,Whitfield,14.4,36.7,18.5,7.9,10.4
+ND,North Dakota,38053,McKenzie,9.6,35.7,17.8,5.9,11.2
+VA,Virginia,51091,Highland,15.3,33.2,13.2,10.3,9.2
+VA,Virginia,51021,Bland,13.9,39.8,16.7,8.6,9.8
+TN,Tennessee,47013,Campbell,15.6,39.3,20.8,9.6,11.8
+NY,New York,36037,Genesee,11.3,35.3,17.2,8.3,11.0
+OH,Ohio,39029,Columbiana,15.4,46.9,19.9,9.6,11.0
+CA,California,06057,Nevada,12.6,29.8,16.7,8.8,10.9
+TN,Tennessee,47017,Carroll,15.8,39.9,21.8,9.0,12.2
+OR,Oregon,41057,Tillamook,12.9,30.6,17.0,9.5,11.4
+MO,Missouri,29011,Barton,15.0,42.3,19.8,10.4,11.4
+KY,Kentucky,21085,Grayson,15.4,42.8,18.1,9.7,11.6
+PA,Pennsylvania,42103,Pike,12.4,34.0,14.8,8.2,10.1
+IN,Indiana,18153,Sullivan,13.1,38.2,18.7,8.5,11.1
+ID,Idaho,16015,Boise,12.5,31.9,13.9,8.9,10.5
+MS,Mississippi,28027,Coahoma,21.7,47.8,19.3,10.0,12.2
+IL,Illinois,17085,Jo Daviess,13.5,34.3,13.8,9.4,9.4
+TX,Texas,48181,Grayson,13.9,37.2,18.7,8.3,10.6
+NH,New Hampshire,33007,Coos,12.1,35.6,16.3,8.7,11.5
+NC,North Carolina,37051,Cumberland,11.6,38.2,17.2,5.7,10.0
+IN,Indiana,18113,Noble,11.9,36.2,16.6,7.5,10.8
+IL,Illinois,17159,Richland,12.6,37.4,16.3,8.5,10.1
+TN,Tennessee,47047,Fayette,16.2,37.4,17.3,8.4,11.3
+WI,Wisconsin,55007,Bayfield,13.0,37.6,14.5,9.3,10.9
+OK,Oklahoma,40075,Kiowa,17.2,45.6,19.8,11.1,12.5
+VA,Virginia,51025,Brunswick,18.3,44.7,18.3,8.6,11.1
+SC,South Carolina,45067,Marion,19.7,42.5,18.8,9.2,11.8
+GA,Georgia,13209,Montgomery,15.7,42.1,19.8,8.5,11.2
+KY,Kentucky,21187,Owen,14.5,38.7,17.6,9.1,11.2
+WA,Washington,53077,Yakima,12.7,41.3,19.2,7.0,12.3
+OK,Oklahoma,40117,Pawnee,14.1,40.7,18.5,9.3,12.0
+MD,Maryland,24021,Frederick,11.2,31.6,14.4,6.2,9.6
+MS,Mississippi,28093,Marshall,17.2,44.1,17.4,9.0,10.7
+NM,New Mexico,35028,Los Alamos,7.7,22.6,11.9,5.2,9.3
+OH,Ohio,39123,Ottawa,14.6,41.3,16.4,9.3,10.1
+CA,California,06071,San Bernardino,12.5,35.1,17.7,5.6,10.4
+OH,Ohio,39085,Lake,13.7,41.0,17.7,8.7,10.9
+ID,Idaho,16079,Shoshone,15.0,34.9,18.7,10.7,12.4
+MS,Mississippi,28131,Stone,14.8,41.1,18.4,8.9,10.6
+WV,West Virginia,54107,Wood,15.5,38.4,20.8,9.6,12.2
+TN,Tennessee,47081,Hickman,14.6,40.1,20.8,8.9,11.6
+GA,Georgia,13219,Oconee,10.0,33.4,13.7,6.0,9.2
+GA,Georgia,13133,Greene,16.3,38.4,14.6,10.1,10.1
+KY,Kentucky,21149,McLean,14.2,39.8,17.0,8.8,10.9
+FL,Florida,12086,Miami-Dade,15.3,30.5,16.3,7.7,9.0
+IN,Indiana,18019,Clark,11.8,41.2,17.9,7.1,11.3
+CA,California,06091,Sierra,13.6,31.3,15.6,9.6,10.5
+NC,North Carolina,37041,Chowan,16.3,39.0,15.5,9.8,10.6
+WA,Washington,53051,Pend Oreille,12.4,33.3,16.0,8.8,12.0
+WV,West Virginia,54083,Randolph,16.0,41.0,20.4,10.0,11.7
+IA,Iowa,19183,Washington,11.6,40.4,14.3,7.3,9.8
+OK,Oklahoma,40089,McCurtain,16.9,44.9,21.5,10.5,13.7
+AZ,Arizona,04007,Gila,16.5,33.8,18.5,11.1,11.3
+TX,Texas,48261,Kenedy,26.0,47.2,22.5,13.4,11.3
+KY,Kentucky,21039,Carlisle,15.4,40.6,18.1,9.7,11.3
+MS,Mississippi,28029,Copiah,17.6,45.8,17.0,8.9,10.7
+NY,New York,36081,Queens,12.3,24.7,13.7,5.8,8.6
+KS,Kansas,20165,Rush,13.9,36.8,15.4,9.3,10.7
+TX,Texas,48493,Wilson,14.6,42.5,17.1,7.3,9.4
